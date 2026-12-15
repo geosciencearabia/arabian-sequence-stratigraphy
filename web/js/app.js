@@ -16,7 +16,7 @@
   let selSub = null;
   const saveDisp = () => { disp.mfs = [...mfsOn]; store.set('display', disp); };
   const opts = () => ({lith: disp.lith, mfsOn, selSub, sel: ed.on ? ed.sel : null});
-  const saved = store.get('view2') || {};
+  const saved = store.get('view3') || {};   // view3: opens on the whole chart until you change it
   const state = {young: 0, old: null, isos: null, k: null, at: null};
   Object.assign(state, saved);
 
@@ -62,9 +62,25 @@
     return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" font-family="Arial, Helvetica, sans-serif">${defs || ''}${inner}</svg>`;
   }
 
+  // columns fit the screen width when the whole age range is in view and widen as you zoom in, up to their normal width
+  function fitSpec() {
+    const sp = spec(), c = sp.col;
+    const axisW = c.era + c.per + c.epo + c.stg + c.ma + c.apm + c.mfs;
+    const nSub = Math.max(1, state.isos.reduce((n, iso) => n + C.subsOf(D, iso).length, 0));
+    const fitSub = Math.max(1, (vp.clientWidth - axisW - 1) / nSub);
+    const ratio = G && state.k ? Math.max(1, state.k / kFit()) : 1;
+    return Object.assign({}, sp, {subMin: Math.min(sp.subMin, fitSub * ratio)});
+  }
+  // keep the same columns in the middle of the screen when the column width changes
+  function keepX(fn) {
+    const w0 = G ? G.bodyW : 0, mid = vp.scrollLeft + (vp.clientWidth - (G ? G.axisW : 0)) / 2;
+    fn();
+    if (w0 && G && G.bodyW !== w0) vp.scrollLeft = Math.max(0, mid * G.bodyW / w0 - (vp.clientWidth - G.axisW) / 2);
+  }
+
   function render() {
-    const sp = spec();
-    const view = {young: state.young, old: state.old, isos: state.isos, k: state.k, width: vp.clientWidth};
+    const sp = fitSpec();
+    const view = {young: state.young, old: state.old, isos: state.isos, k: state.k, width: vp.clientWidth - 1};
     G = C.geom(D, view, sp);
     const H = G.plotH + 2 * PAD;
     $('#grid').style.gridTemplateColumns = `${G.axisW}px ${Math.ceil(G.bodyW)}px`;
@@ -101,7 +117,7 @@
     py = py == null ? vp.clientHeight / 2 : py;
     const ma = maAt(py);
     state.k = clampK(k);
-    render();
+    keepX(render);
     vp.scrollTop = (ma - state.young) * state.k + G.headH + PAD - py;
     renderAxis(); syncZoom(); readout(); save();
   }
@@ -113,7 +129,7 @@
   // fit an interval into the view and scroll to it
   function fitInterval(top, base, smooth) {
     state.k = clampK(avail() / Math.max(0.05, base - top));
-    render();
+    keepX(render);
     const y = (top - state.young) * state.k;
     vp.scrollTo({top: Math.max(0, y), behavior: smooth ? 'smooth' : 'auto'});
     syncZoom(); readout(); save();
@@ -127,7 +143,7 @@
     syncTools();
     if (!state.isos.length) { G = null; readout(); refreshPanel(); return; }
     const at = keepScroll && G ? maAt(G.headH + PAD) : state.at;
-    if (!G) { G = C.geom(D, {young: state.young, old: state.old, isos: state.isos, k: 1, width: vp.clientWidth}, spec()); }
+    if (!G) { G = C.geom(D, {young: state.young, old: state.old, isos: state.isos, k: 1, width: vp.clientWidth - 1}, fitSpec()); }
     if (state.fitTo) { const f = state.fitTo; state.fitTo = null; fitInterval(f[0], f[1], false); refreshPanel(); return; }
     state.k = clampK(state.k || kFit());
     render();
@@ -136,7 +152,7 @@
   }
   function save() {
     if (G && state.isos.length) state.at = maAt(G.headH + PAD);
-    store.set('view2', {young: state.young, old: state.old, isos: state.isos, k: state.k, at: state.at});
+    store.set('view3', {young: state.young, old: state.old, isos: state.isos, k: state.k, at: state.at});
   }
   function visible() {
     if (!G) return null;
@@ -868,7 +884,7 @@
     $('#geosrc').textContent = StratMap.source() || 'Natural Earth';
     if (!Array.isArray(state.isos)) state.isos = d.countries.map(c => c.iso3);
     state.isos = d.countries.map(c => c.iso3).filter(i => state.isos.includes(i));
-    if (state.old == null || state.old <= state.young) { state.young = 0; state.old = d.oldest; state.fitTo = [65, 205.7]; }
+    if (state.old == null || state.old <= state.young) { state.young = 0; state.old = d.oldest; state.k = null; state.at = 0; }
     setupData();
     route();
   }).catch(e => {

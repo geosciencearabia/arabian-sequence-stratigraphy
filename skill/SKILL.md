@@ -184,6 +184,11 @@ the version as `base_version`). Keep the `downloads` capability declared, becaus
   and geoarabia.com (link to https://geoarabia.com). On Columns it is fixed at the
   bottom on desktop (`--footH`) and hidden on phones. Data and outline credits stay on the Sources page.
 - Keep all page text to the point; no repeated explanations.
+- Columns opens on the whole chart: all 13 countries and their areas over the full age range, fitted to the
+  screen width and height. Column width follows the zoom: at full zoom-out the columns fit the width, and they
+  widen as you zoom in, up to the normal width (`subMin`), keeping the middle columns in place (`fitSpec` and
+  `keepX` in `js/app.js`). The user's last view is kept in localStorage `ga-strat-view3`; Show all returns to the
+  whole chart.
 - Toolbar (Lucide icons with tooltips): Countries, Age range, Compare, Show all, zoom out, slider, zoom in,
   MFS lines, Lithology display, Map, Legend, Edit contacts, Export.
 - Edit mode (pencil): click a unit to select one occurrence, drag its corner handles, or type the four ages;
