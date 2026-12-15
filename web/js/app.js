@@ -569,21 +569,30 @@
   function rowH(k, html) { return html ? `<dt>${esc(k)}</dt><dd>${html}</dd>` : ''; }
   const pills = a => a.length ? `<span class="pills">${a.map(x => `<span class="pill">${esc(x)}</span>`).join('')}</span>` : '';
   const sw = c => `<span class="sw" style="background:${esc(c)}"></span>`;
-  // one popup layout: header (chip, title, subtitle), optional age band, labelled rows, optional source footer
-  function card({title, sub, chip, age, ageNote, rows, foot}) {
+  // one popup layout: header (chip, title, subtitle), optional age band, labelled rows, optional footer with a "+" to submit new information
+  let addCtx = null;
+  function card({title, sub, chip, age, ageNote, rows, add}) {
+    if (add) addCtx = {title, sub: sub || '', ...add};
     return `<div class="th">${chip ? `<span class="chip" style="background:${esc(chip)}"></span>` : ''}<div><b>${esc(title)}</b>${sub ? `<small>${esc(sub)}</small>` : ''}</div></div>` +
       (age ? `<div class="age"><strong>${esc(age)}</strong>${ageNote ? `<span>${esc(ageNote)}</span>` : ''}</div>` : '') +
-      (rows ? `<dl>${rows}</dl>` : '') + (foot ? `<div class="tf">${esc(foot)}</div>` : '');
+      (rows ? `<dl>${rows}</dl>` : '') +
+      (add ? `<div class="tf"><button class="add" type="button" title="Submit new information" aria-label="Submit new information">${icon('plus', 16)}</button></div>` : '');
   }
-  const src = pg => 'Sharland et al. (2001), p. ' + String(pg || '').split(';').filter(Boolean).join(', ');
-  // short citations, as (Author year; Author et al. year)
-  // references as Author (year) or Author et al. (year), each linked to its DOI where one is known; the book comes first
+  // references as Author (year) or Author et al. (year), each linked to its DOI where one is known;
+  // the book comes first, with its pages, as Sharland et al. (2001, p. 103, 295)
   const doiUrl = d => 'https://doi.org/' + encodeURI(d);
-  const ref1 = b => b.doi ? `<a href="${esc(doiUrl(b.doi))}" target="_blank" rel="noopener">${esc(b.short_citation)}</a>` : esc(b.short_citation);
-  const cites = r => {
-    const src0 = D.bibliography.find(b => b.list === 'source');
-    const all = (src0 ? [src0] : []).concat(r || []);
-    return all.slice(0, 9).map(ref1).join('; ') + (all.length > 9 ? `; and ${all.length - 9} more` : '');
+  const ref1 = (b, label) => { label = label || b.short_citation;
+    return b.doi ? `<a href="${esc(doiUrl(b.doi))}" target="_blank" rel="noopener">${esc(label)}</a>` : esc(label); };
+  const srcRef = pg => {
+    const b = D.bibliography.find(x => x.list === 'source');
+    if (!b) return '';
+    const p = String(pg || '').split(';').map(x => x.trim()).filter(Boolean).join(', ');
+    return ref1(b, p ? b.short_citation.replace(/\)$/, `, p. ${p})`) : b.short_citation);
+  };
+  const cites = (r, pg) => {
+    const rest = r || [], head = srcRef(pg);
+    const shown = rest.slice(0, 8).map(b => ref1(b));
+    return [head].concat(shown).filter(Boolean).join('; ') + (rest.length > 8 ? `; and ${rest.length - 8} more` : '');
   };
   const ages = (b, t) => `${fmt(b)}–${fmt(t)} Ma`;
   const CT = {zigzag: 'interfingering', curved: 'gradational', 'pinch-out': 'pinch-out', unconformity: 'unconformity'};
@@ -608,8 +617,8 @@
         age: ages(u.base_ma, u.top_ma), ageNote: `${stageAt(u.base_ma - 0.001)} to ${stageAt(u.top_ma + 0.001)}`,
         rows: rowH('Lithology', lith) + row('In this area', here) + rowH('Megasequence', u.tms ? pills([u.tms]) : '') +
           rowH('MFS', pills(u.mfs)) + row('Members', u.members.join(', ')) +
-          row('Contacts', cons.length ? cons.join(', ') + ' (approximate)' : '') + row('Age basis', QUAL[u.age_quality]) + rowH('References', cites(u.refs)),
-        foot: src(u.source_pages)});
+          row('Contacts', cons.length ? cons.join(', ') + ' (approximate)' : '') + row('Age basis', QUAL[u.age_quality]) + rowH('References', cites(u.refs, u.source_pages)),
+        add: {kind: 'Formation', id: u.id}});
     }
     if (t === 'h') {
       const h = D.hiatuses.find(x => String(x.id) === id);
@@ -634,13 +643,15 @@
       if (t === 'M') extra += row('Line', mfsOn.has(code) ? 'Shown. Click the code to hide it' : 'Hidden. Click the code to show it');
       return card({title: 'MFS ' + m.code, sub: iso ? D.country[iso].name : PRES[m.preservation], chip: StratChart.MFS_STYLE[m.preservation].colour,
         age: fmt(m.age_ma) + ' Ma', ageNote: m.age_text,
-        rows: rowH('Megasequence', m.tms ? pills([m.tms]) : '') + (iso ? row('Preservation', PRES[m.preservation]) : '') + extra, foot: src(m.source_page)});
+        rows: rowH('Megasequence', m.tms ? pills([m.tms]) : '') + (iso ? row('Preservation', PRES[m.preservation]) : '') + extra + rowH('Reference', srcRef(m.source_page)),
+        add: {kind: 'MFS', id: m.code}});
     }
     if (t === 'a') {
       const a = D.tms.find(x => x.code === id);
       if (!a) return '';
       return card({title: 'Megasequence ' + a.code, sub: a.plate_setting, age: ages(a.base_ma, a.top_ma), ageNote: a.start_age_text,
-        rows: row('Initiated by', a.initiating_event), foot: src(a.source_page)});
+        rows: row('Initiated by', a.initiating_event) + rowH('Reference', srcRef(a.source_page)),
+        add: {kind: 'Megasequence', id: a.code}});
     }
     if (t === 'c' || t === 'n') {
       const c = D.country[id], loc = D.colLoc[id];
@@ -673,6 +684,7 @@
     tip.style.left = left + 'px'; tip.style.top = top + 'px';
   }
   function show(key, x, y, pin, occId) {
+    addCtx = null;
     const html = describe(key, occId);
     if (!html) return hideTip();
     tip.innerHTML = (pin ? `<button class="x" type="button" aria-label="Close">${icon('x', 14)}</button>` : '') + html;
@@ -681,7 +693,40 @@
     tip.classList.toggle('pinned', pinned);
     place(x, y);
   }
-  tip.addEventListener('click', e => { if (e.target.closest('.x')) hideTip(); });
+  /* "+" in a popup: a short form that opens a prefilled issue in the public repository for review; nothing is stored here */
+  const ISSUES = 'https://github.com/geosciencearabia/strata/issues/new';
+  const ADD_TYPES = ['Age', 'Lithology', 'Reference', 'Correction'];
+  function addForm() {
+    const c = addCtx;
+    if (!c) return;
+    tip.innerHTML = `<button class="x" type="button" aria-label="Close">${icon('x', 14)}</button>` +
+      `<form class="addf"><div class="th"><div><b>Submit new information</b><small>${esc(c.title)}${c.sub ? ' · ' + esc(c.sub) : ''}</small></div></div>` +
+      `<label>Type<select name="type">${ADD_TYPES.map(t => `<option>${t}</option>`).join('')}</select></label>` +
+      `<label>Note<textarea name="note" rows="4" required placeholder="What should change or be added"></textarea></label>` +
+      `<label>DOI or citation<input name="ref" type="text" placeholder="10.xxxx/... or Author (year)"></label>` +
+      `<p>Opens a GitHub issue for review. A GitHub account is needed.</p>` +
+      `<div class="fb"><button type="button" class="btn back">Back</button><button type="submit" class="btn primary">Submit</button></div></form>`;
+    tip.querySelector('textarea').focus();
+  }
+  function issueUrl(c, type, note, ref) {
+    const title = `[${type}] ${c.title}${c.sub ? ' (' + c.sub.replace(/ · /g, ', ') + ')' : ''}`;
+    const body = [`**${c.kind}:** ${c.title} (id ${c.id})`, c.sub ? `**Country and area:** ${c.sub}` : '', `**Type:** ${type}`, '',
+      `**Note:**`, note, '', `**DOI or citation:** ${ref || 'none given'}`].filter((l, i, a) => l !== '' || a[i - 1] !== '').join('\n');
+    return `${ISSUES}?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}&labels=${encodeURIComponent(type.toLowerCase())}`;
+  }
+  let backKey = null;
+  tip.addEventListener('click', e => {
+    if (e.target.closest('.x')) return hideTip();
+    if (e.target.closest('.add')) return addForm();
+    if (e.target.closest('.back') && backKey) { const r = tip.getBoundingClientRect(); show(backKey[0], r.left - 14, r.top - 14, true, backKey[1]); }
+  });
+  tip.addEventListener('submit', e => {
+    e.preventDefault();
+    const f = e.target, c = addCtx;
+    if (!c) return;
+    window.open(issueUrl(c, f.elements['type'].value, f.elements['note'].value.trim(), f.elements['ref'].value.trim()), '_blank', 'noopener');
+    hideTip();
+  });
   const grid = $('#grid');
   grid.addEventListener('pointermove', e => {
     if (e.pointerType !== 'mouse' || pinned) return;
@@ -709,6 +754,7 @@
     if (k[0] === 's') { const [iso, ord] = k.slice(1).split('|'); hideTip(); pickSub(iso, (D.subs[iso] || []).length > 1 ? +ord : null); openPanel('map'); return; }
     if (k[0] === 'M') { const code = k.slice(1); if (mfsOn.has(code)) mfsOn.delete(code); else mfsOn.add(code); saveDisp(); hideTip(); redraw(); return; }
     if (ed.on && k[0] === 'u' && g.dataset.o) { hideTip(); ed.sel = +g.dataset.o; redraw(); return; }
+    backKey = [k, g.dataset.o];
     show(k, e.clientX, e.clientY, true, g.dataset.o);
   });
 

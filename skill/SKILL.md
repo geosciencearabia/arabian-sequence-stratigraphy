@@ -169,13 +169,19 @@ the version as `base_version`). Keep the `downloads` capability declared, becaus
   resize or redraw the chart, because the chart redraws only when its scroll area changes size.
 - Popups use one card layout: a header with a colour chip, the name and the country and area; an age band
   (Ma and stages); short labelled rows (lithology with chips, megasequence and MFS as pills, members, contacts,
-  age basis, references: Sharland et al. (2001) first, then the works cited for the unit by year, at most nine
-  then "and N more", each linked to https://doi.org/ where a DOI is known); and the source and
-  pages in a grey footer.
+  age basis, references: Sharland et al. (2001) first with its pages, as "Sharland et al. (2001, p. 103, 295)",
+  then the works cited for the unit by year, at most eight more then "and N more", each linked to
+  https://doi.org/ where a DOI is known). MFS and megasequence popups show the same reference with pages.
+  There is no separate source line.
+- Formation, MFS and megasequence popups end in a footer with a round "+" (pin the popup by clicking first).
+  It opens a short form: type (Age, Lithology, Reference, Correction), note, and DOI or citation. Submit opens a
+  prefilled issue at https://github.com/geosciencearabia/strata/issues/new with the unit, its id, country and
+  area, and the type as label (`age`, `lithology`, `reference`, `correction`). Nothing is stored by the site;
+  issues are reviewed and then entered through the update rules above.
 - The Sources page is short and to the point and ends with the full Bibliography (Referenced and Other
   relevant, alphabetical), each with its DOI link where known. Credit is Sharland et al. (2001) and the works it cites.
-- A slim footer shows on every page (Geoscience Arabia, data credit, Natural Earth, prototype). On Columns it is
-  fixed at the bottom on desktop (`--footH`) and hidden on phones.
+- A slim footer shows on every page with "© Geoscience Arabia" only, aligned left. On Columns it is fixed at the
+  bottom on desktop (`--footH`) and hidden on phones. Data and outline credits stay on the Sources page.
 - Keep all page text to the point; no repeated explanations.
 - Toolbar (Lucide icons with tooltips): Countries, Age range, Compare, Show all, zoom out, slider, zoom in,
   MFS lines, Lithology display, Map, Legend, Edit contacts, Export.
@@ -187,8 +193,11 @@ the version as `base_version`). Keep the `downloads` capability declared, becaus
 
 ## Style rules
 
-- Site: one sans-serif family, navy `#1B1F3C` ink, light neutral backgrounds, orange `#F1A93B` only for the
-  active tool and highlights. Logo in the top bar with "Geoscience Arabia" and the four page tabs.
+- Site: one sans-serif family, navy `#1B1F3C` ink, orange `#F1A93B` only for the active tool and highlights.
+  Soft screen colours, never bright white: page `--bg #E9E7E1` (warm soft grey), panels, popups, bars and the
+  chart area `--paper #F5F4EF` (muted off-white), text `--ink #22263A` and `--muted #50556A`. The chart's white
+  fills show as `--paper` on screen through one CSS rule (`.app svg [fill="#FFFFFF"]`); exports keep white.
+- Top bar: logo and "Geoscience Arabia" on the left, the four page tabs (Home, Columns, Data, Sources) on the right.
 - Chart and exports in a journal figure style: Arial/Helvetica, a few fixed sizes (`SPEC` in `js/chart.js`,
   nothing under 6 pt in print), firm grid and frame, thin even strokes, heavier era and megasequence
   boundaries, no shadows or gradients.
