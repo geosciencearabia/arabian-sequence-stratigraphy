@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Arabian Plate stratigraphic columns</title>
+<meta name="claude:search" content="An interactive chart of stratigraphic columns for the countries of the Arabian Plate, from Jordan, Syria, Iraq and Iran to Oman, Yemen, the UAE, Qatar, Bahrain, Saudi Arabia, Kuwait, Lebanon and Turkey, with era, period, epoch, stage, a Ma scale and the AP1 to AP11 megasequences. The time axis scrolls and zooms with a slider, pinch or the mouse wheel. Each country is split into named sub-columns, and clicking one shows its area on a map. Formations drawn in flat lithology colours (or patterns) with sloping tops and bases, interfingering, gradational and pinch-out contacts and wavy unconformities, maximum flooding surface lines you switch on per code, an edit mode for contacts with a change history, short citations to the works behind each unit and a full bibliography, a legend, a data table and exports as SVG, PNG or PDF at journal figure widths. Looks like a clean chronostratigraphic correlation chart with an icon toolbar.">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#home" aria-label="Geoscience Arabia home"><img src="assets/logo.svg" alt="" width="28" height="25"><span>Geoscience Arabia</span></a>
+  <nav class="tabs" aria-label="Pages">
+    <a href="#home">Home</a><a href="#columns">Columns</a><a href="#data">Data</a><a href="#sources">Sources</a>
+  </nav>
+</header>
+
+<main>
+<section class="view page" id="v-home">
+  <div class="hero">
+    <div class="lead">
+      <p class="kicker">Arabian Plate sequence stratigraphy</p>
+      <h1>Stratigraphic columns of the Arabian Plate</h1>
+      <p>Thirteen countries split into named areas on one time scale, from the Neoproterozoic to the Neogene, with the eleven megasequences and the maximum flooding surfaces that tie them together.</p>
+      <div class="stats" id="stats"></div>
+      <div class="row"><a class="btn primary" href="#columns">Open the columns</a><a class="btn" href="#data">Browse the data</a></div>
+    </div>
+    <button class="shot" id="hero" type="button" aria-label="Preview of the Jurassic columns for Qatar, Saudi Arabia and Kuwait. Opens the Columns page."></button>
+  </div>
+  <div class="steps">
+    <div><span class="si" data-icon="chart-no-axes-gantt"></span><h3>Scroll through time</h3><p>Zoom with the slider, a pinch or Ctrl and the mouse wheel.</p></div>
+    <div><span class="si" data-icon="map-pin"></span><h3>See where each column is</h3><p>Click an area under a country name to see it on the map.</p></div>
+    <div><span class="si" data-icon="download"></span><h3>Export a figure</h3><p>SVG, PNG or PDF at journal figure widths.</p></div>
+  </div>
+</section>
+
+<section class="view app" id="v-columns" hidden>
+  <div class="bar" role="toolbar" aria-label="Chart tools" id="toolbar">
+    <button type="button" class="tool" data-tool="countries" data-tip="Countries" aria-label="Countries"></button>
+    <button type="button" class="tool" data-tool="range" data-tip="Age range" aria-label="Age range"></button>
+    <button type="button" class="tool" data-tool="compare" data-tip="Compare countries" aria-label="Compare countries"></button>
+    <button type="button" class="tool" data-act="all" data-tip="Show all" aria-label="Show all"></button>
+    <span class="sep" aria-hidden="true"></span>
+    <button type="button" class="tool" data-act="out" data-tip="Zoom out" aria-label="Zoom out"></button>
+    <input type="range" id="zoom" min="0" max="1000" value="0" aria-label="Zoom">
+    <button type="button" class="tool" data-act="in" data-tip="Zoom in" aria-label="Zoom in"></button>
+    <span class="sep" aria-hidden="true"></span>
+    <button type="button" class="tool" data-tool="map" data-tip="Map" aria-label="Map"></button>
+    <button type="button" class="tool" data-act="mfs" data-tip="Show all MFS lines" aria-label="Show or hide all MFS lines" aria-pressed="false"></button>
+    <button type="button" class="tool lith" data-act="lith" data-tip="Lithology as patterns" aria-label="Lithology as patterns or flat colour" aria-pressed="false"></button>
+    <button type="button" class="tool" data-tool="legend" data-tip="Legend" aria-label="Legend"></button>
+    <button type="button" class="tool" data-tool="edit" data-tip="Edit contacts" aria-label="Edit contacts"></button>
+    <button type="button" class="tool" data-tool="export" data-tip="Export" aria-label="Export"></button>
+    <span class="readout" id="readout" aria-live="polite"></span>
+  </div>
+  <div class="stage">
+    <div class="vp" id="vp" tabindex="0" aria-label="Stratigraphic chart. Scroll to move through time.">
+      <div class="grid" id="grid">
+        <div class="corner" id="corner"></div>
+        <div class="heads" id="heads"></div>
+        <div class="axis" id="axis"></div>
+        <div class="body" id="body"></div>
+      </div>
+      <p class="empty" id="empty" hidden>Pick at least one country, or press Show all.</p>
+    </div>
+    <aside class="panel" id="panel" hidden aria-labelledby="ptitle">
+      <div class="ph"><h2 id="ptitle"></h2><button type="button" class="close" id="pclose" aria-label="Close"></button></div>
+      <div class="pb" id="pbody"></div>
+    </aside>
+  </div>
+</section>
+
+<section class="view page" id="v-data" hidden>
+  <h1>Data</h1>
+  <div class="seg" role="tablist" id="tabs"></div>
+  <div class="filters">
+    <label class="search"><span class="si" data-icon="search"></span><input id="q" type="search" placeholder="Formation, member, MFS code, lithology" aria-label="Search"></label>
+    <select id="dcountry" aria-label="Country"></select>
+    <button class="btn" id="dcsv" type="button">Download CSV</button>
+  </div>
+  <div class="count" id="dcount" role="status"></div>
+  <div class="tablewrap"><table class="stack" id="dtable"></table></div>
+</section>
+
+<section class="view page doc" id="v-sources" hidden>
+  <h1>Sources</h1>
+  <p>Compiled from Sharland et al. (2001) and the works it cites. Only facts were taken: unit names, occurrences, ages, lithologies, megasequences and flooding surfaces. No figures or text are reproduced.</p>
+  <p class="cite" id="cite"></p>
+  <p class="jump"><a href="#sources" id="tobib">Bibliography</a></p>
+  <h2>Time scale</h2>
+  <p>Ages are in Ma on the Gradstein and Ogg (1996) scale used by the source, with its stage names. Colours follow the international chart scheme.</p>
+  <h2>Age basis</h2>
+  <ul>
+    <li><b>Bracketed:</b> two or more dated flooding surfaces in the unit.</li>
+    <li><b>One MFS:</b> one dated flooding surface; the ends follow its neighbours.</li>
+    <li><b>Estimated:</b> from stated stages or neighbouring units.</li>
+    <li><b>Uncertain:</b> no firm age; dashed outline and a question mark.</li>
+  </ul>
+  <h2>Areas, contacts and map</h2>
+  <p>Countries are split into areas where the source places units separately. Interfingering, gradational, pinch-out and unconformable contacts are drawn where the source describes them. Area outlines and contact shapes are approximate. Country outlines: <span id="geosrc">Natural Earth</span>.</p>
+  <h2>Editing</h2>
+  <p>Edits stay in your browser and export as JSON or CSV. In PostgreSQL each change is logged in an append-only history.</p>
+  <h2>Not covered yet</h2>
+  <ul>
+    <li>Bahrain: no correlation entries in the source.</li>
+    <li>Members are listed but not drawn.</li>
+    <li>Informal or unnamed units are not linked.</li>
+  </ul>
+  <h2>Software</h2>
+  <p>Lucide icons (ISC). jsPDF and svg2pdf.js (MIT).</p>
+  <h2 id="bibliography">Bibliography</h2>
+  <p class="note" id="bibnote"></p>
+  <h3>Referenced bibliography</h3>
+  <ul class="bib" id="bib-cited"></ul>
+  <h3>Other relevant bibliography</h3>
+  <ul class="bib" id="bib-other"></ul>
+</section>
+</main>
+<footer class="foot"><span>© Geoscience Arabia</span><span>Data: Sharland et al. (2001) and cited works</span><span>Outlines: Natural Earth</span><span>Prototype</span></footer>
+<div class="tip" id="tip" hidden></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" id="legdefs"></svg>
+
+<script src="data/strat.js"></script>
+<script src="data/geo.js"></script>
+<script src="vendor/jspdf.umd.min.js" defer></script>
+<script src="vendor/svg2pdf.umd.min.js" defer></script>
+<script src="js/icons.js"></script>
+<script src="js/datasource.js"></script>
+<script src="js/patterns.js"></script>
+<script src="js/chart.js"></script>
+<script src="js/map.js"></script>
+<script src="js/export.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

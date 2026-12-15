@@ -1,0 +1,422 @@
+# Curated formation list for the Geoscience Arabia prototype.
+# Facts only, after Sharland et al. (2001), GeoArabia Special Publication 2.
+# Ages in Ma on the Gradstein & Ogg (1996) scale used by Sharland et al.
+# Ages bracketed by the MFS the book places in each unit; ends not fixed by an MFS are estimates (flag e).
+# Columns: name | rank | base_ma | top_ma | lith1 | lith2 | region | members (;) | aliases for MFS matching (;) | flag
+# flag: b = both ends bracketed or close to MFS, e = estimated ends, ? = uncertain identification
+# Lithology codes: LST DOL SST SLT SH MRL CHK ANH HAL CGL CHT DMT VOL MET PHS
+
+@SAU Saudi Arabia
+Jubaylah Group|Group|610|568|LST|SST|NW Arabian Shield|Muraykah Formation|Muraykah;Jubaylah|?
+Fatima Group|Group|562|530|SH|LST|Central Arabian Shield|Lower Fatima;Middle Fatima|Fatima|?
+Saq Formation|Formation|515|478|SST||Interior||Saq|e
+Qasim Formation|Formation|472|446|SH|SST|Interior|Hanadir Member;Kahfah Member;Ra’an Member;Quwarah Member|Qasim;Hanadir;Ra’an|e
+Sarah Formation|Formation|446|443.5|DMT|SST|Interior||Sarah;Zarqa|e
+Qalibah Formation|Formation|443|424|SH|SLT|Interior|Qusaiba Member;Sharawra Member|Qalibah;Qusaiba|e
+Tawil Formation|Formation|418.5|409|SST||Interior||Tawil;Khusayyan|e
+Jauf Formation|Formation|408|391|SST|LST|North Arabia|Qasr Limestone Member;Hammamiyat Member|Jauf;Qasr;Hammamiyat|e
+Jubah Formation|Formation|391|354.5|SST||North Arabia||Jubah|e
+Berwath Formation|Formation|350|326|SH|LST|North Arabia||Berwath|e
+Unayzah Formation|Formation|305|262|SST|SH|Interior|Juwayl Member|Unayzah;Juwayl;Rubaya|e
+Khuff Formation|Formation|255|245.8|LST|ANH|Interior|Huqayl Member;Duhaysan Member;Midhnab Member;Khartam Member|Khuff;Huqayl;Midhnab;Khartam|b
+Sudair Formation|Formation|245.8|241|SH|DOL|Interior||Sudair|b
+Jilh Formation|Formation|241|221|LST|SST|Interior||Jilh|e
+Minjur Formation|Formation|221|205.7|SST|SH|Interior||Minjur|e
+Marrat Formation|Formation|193|180.1|LST|SH|Interior||Marrat|e
+Dhruma Formation|Formation|176.5|161.5|LST|SH|Interior|Hisyan Member;Lower Fadhili;Upper Fadhili|Dhruma;Hisyan|b
+Tuwaiq Mountain Formation|Formation|161.5|157|LST||Interior||Tuwaiq|e
+Hanifa Formation|Formation|157|153.5|LST|SH|Interior|Hawtah Member;Ulayyah Member;Hadriya reservoir|Hanifa;Hadriya|b
+Jubaila Formation|Formation|153.5|152|LST||Interior||Jubaila|b
+Arab Formation|Formation|152|150.5|LST|ANH|Eastern Province|Arab D;Arab C;Arab B;Arab A|Arab A;Arab B;Arab C;Arab D;Arab Formation|b
+Hith Formation|Formation|150.5|146|ANH||Eastern Province|Manifa reservoir|Hith;Manifa|e
+Sulaiy Formation|Formation|146|137.5|LST||Interior||Sulaiy|b
+Yamama Formation|Formation|137.5|130|LST||Interior||Yamama|e
+Buwaib Formation|Formation|130|125.5|LST|SH|Interior||Buwaib|b
+Biyadh Formation|Formation|125.5|120.5|SST|SH|Interior||Biyadh|e
+Shu’aiba Formation|Formation|120.5|114|LST||Eastern Province||Shu’aiba|b
+Wasia Formation|Formation|111.5|92|SST|LST|Interior and Eastern Province|Khafji Member;Dair Limestone Member;Safaniya Member;Mauddud Member;Wara Member;Ahmadi Member;Rumaila Member;Mishrif Member|Wasia;Dair;Khafji;Mauddud;Rumaila;Mishrif|b
+Shilaif Formation|Formation|98.3|95.4|SH|LST|Southeast (Shaybah)||Shilaif|b
+Aruma Formation|Formation|88.6|65|LST|MRL|Interior|Khanasir Member;Hajajah Member;Atj Member;Lina Member|Aruma;Khanasir;Atj;Hajajah;Lina|b
+Umm Er Radhuma Formation|Formation|58.5|52|DOL|LST|Interior|Shammar Member|Umm Er Radhuma|b
+Rus Formation|Formation|52|49.5|ANH|DOL|Interior||Rus Formation|e
+Dammam Formation|Formation|49.5|39|LST|MRL|Interior|Midra Shale Member|Dammam;Midra|b
+Hadrukh Formation|Formation|23.4|19|SST|MRL|Eastern Province||Hadrukh|e
+Dam Formation|Formation|19|15|LST|MRL|Eastern Province||Dam Formation|e
+
+@KWT Kuwait
+Jauf Formation|Formation|408|391|SST|LST|Subsurface||Jauf|e
+Khuff Formation|Formation|255|248.3|LST|ANH|Subsurface||Khuff|b
+Sudair Formation|Formation|248.3|241|SH|DOL|Subsurface||Sudair|b
+Jilh Formation|Formation|241|222|LST|ANH|Subsurface||Jilh|e
+Minjur Formation|Formation|222|205.7|SST|DOL|Subsurface||Minjur|b
+Marrat Formation|Formation|192|180.1|LST|SH|Subsurface|Marrat A;Marrat B;Marrat C|Marrat|b
+Dhruma Formation|Formation|180.1|169.2|SH|LST|Subsurface||Dhruma|b
+Sargelu Formation|Formation|169.2|161.6|LST||Subsurface||Sargelu|b
+Najmah Formation|Formation|162.2|152|LST|SH|Subsurface|Member 4;Member 3;Member 2;Member 1|Najmah|b
+Gotnia Formation|Formation|152|149.5|ANH|HAL|Subsurface||Gotnia|b
+Hith Formation|Formation|149.5|147.3|ANH||Subsurface||Hith|e
+Makhul Formation|Formation|147.3|142|LST|SH|Subsurface||Makhul|b
+Minagish Formation|Formation|142|136.5|LST||Subsurface|Middle Minagish Member|Minagish|b
+Ratawi Formation|Formation|136.5|130|LST|SH|Subsurface||Ratawi|b
+Zubair Formation|Formation|130|120.3|SST|SH|Subsurface|Lower Shale Member;Lower Sandstone Member;Middle Shale Member;Upper Sandstone Member|Zubair|b
+Shu’aiba Formation|Formation|120.3|114|LST||Subsurface||Shu’aiba|b
+Burgan Formation|Formation|111.5|101.4|SST|SH|Subsurface||Burgan|b
+Mauddud Formation|Formation|101.4|99.3|LST||Subsurface||Mauddud|b
+Wara Formation|Formation|99.3|98.3|SST|SH|Subsurface||Wara|e
+Ahmadi Formation|Formation|98.3|95.6|SH|LST|Subsurface||Ahmadi|b
+Rumaila Formation|Formation|95.6|94.2|LST||Subsurface||Rumaila|b
+Mishrif Formation|Formation|94.2|92|LST||Subsurface||Mishrif|b
+Khasib Formation|Formation|88.5|86.5|LST||Subsurface||Khasib|b
+Tanuma Formation|Formation|86.5|85.6|SH||Subsurface||Tanuma|e
+Gudair Formation|Formation|85.6|78.5|LST|MRL|Subsurface||Gudair|b
+Hartha Formation|Formation|78.5|72|LST||Subsurface||Hartha|b
+Tayarat Formation|Formation|72|65|LST|DOL|Subsurface||Tayarat|b
+Umm Er Radhuma Formation|Formation|59|52|DOL|ANH|Subsurface||Umm Er Radhuma;Radhuma|e
+Rus Formation|Formation|52|49.5|ANH||Subsurface||Rus Formation|e
+Dammam Formation|Formation|49.5|40|LST||Subsurface||Dammam|b
+Ghar Formation|Formation|23.4|19|SST||Subsurface||Ghar Formation|?
+Fars Formation|Formation|19|11.5|SH|ANH|Subsurface|Lower Fars|Fars|b
+Dibdibba Formation|Formation|11.5|1.8|CGL|SST|Subsurface||Dibdibba|e
+
+@QAT Qatar
+Qalibah Formation|Formation|443|425|SH||Subsurface|Qusaiba Member|Qalibah;Qusaiba|e
+Tawil Formation|Formation|418.5|409|SST||Subsurface||Tawil|e
+Khuff Formation|Formation|255|245.8|LST|ANH|Subsurface||Khuff|b
+Suwei Formation|Formation|245.8|241|SH|DOL|Subsurface||Suwei|e
+Gulailah Formation|Formation|241|222|LST|ANH|Subsurface||Gulailah|b
+Minjur Formation|Formation|222|205.7|SST||Subsurface||Minjur|e
+Izhara Formation|Formation|176.5|169.5|SH|LST|Subsurface||Izhara|b
+Araej Formation|Formation|169.5|158|LST||Subsurface||Araej|b
+Hanifa Formation|Formation|158|153.4|LST|SH|Subsurface||Hanifa;Diyab|b
+Jubaila Formation|Formation|153.4|152|LST||Subsurface||Jubaila;Darb|b
+Arab Formation|Formation|152|150.5|LST|ANH|Subsurface||Arab A;Arab B;Arab C;Arab D;Arab Formation|b
+Hith Formation|Formation|150.5|146|ANH||Subsurface||Hith|b
+Sulaiy Formation|Formation|146|137|LST||Subsurface||Sulaiy|b
+Yamama Formation|Formation|137|130|LST||Subsurface||Yamama|e
+Buwaib Formation|Formation|130|125|LST|SH|Subsurface||Buwaib|e
+Kharaib Formation|Formation|125|120.6|LST||Subsurface|Dense Zone|Kharaib|b
+Hawar Formation|Formation|120.6|119.5|SH|LST|Subsurface||Hawar|b
+Shu’aiba Formation|Formation|119.5|113|LST||Subsurface||Shu’aiba|e
+Nahr Umr Formation|Formation|111.5|101.3|SH|SST|Subsurface||Nahr Umr|b
+Mauddud Formation|Formation|101.3|99.3|LST||Subsurface||Mauddud|b
+Ahmadi Formation|Formation|99.3|96|SH|LST|Subsurface||Ahmadi|b
+Mishrif Formation|Formation|96|92|LST||Subsurface||Mishrif|e
+Laffan Formation|Formation|88.6|87|SH||Subsurface||Laffan|b
+Halul Formation|Formation|87|83.5|LST|MRL|Subsurface||Halul|b
+Fiqa Formation|Formation|83.5|72|SH|MRL|Subsurface||Fiqa|e
+Simsima Formation|Formation|72|65|LST||Subsurface||Simsima|e
+Umm Er Radhuma Formation|Formation|59|52|DOL|LST|Subsurface||Umm Er Radhuma|e
+Rus Formation|Formation|52|49.5|ANH||Subsurface||Rus Formation|e
+Dammam Formation|Formation|49.5|40|LST||Subsurface|Midra Shale Member|Dammam;Damman;Midra|b
+Dam Formation|Formation|19|15|LST|MRL|Outcrop and subsurface||Dam Formation|b
+
+@ARE United Arab Emirates
+Hormuz Series|Series|575|530|HAL|ANH|Subsurface||Hormuz|?
+Gharif Formation|Formation|285|258|SST|SH|Subsurface||Gharif|?
+Khuff Formation|Formation|255|245.8|LST|ANH|Subsurface|Khuff D;Khuff C;Khuff B;Khuff A|Khuff|b
+Sudair Formation|Formation|245.8|241|SH|DOL|Subsurface||Sudair|b
+Gulailah Formation|Formation|241|221.5|LST|ANH|Subsurface|Gulailah-B;Gulailah-D|Gulailah|b
+Minjur Formation|Formation|221.5|184.5|SST|SH|Subsurface||Minjur|?
+Marrat Formation|Formation|184.5|174|LST|SH|Subsurface||Marrat|b
+Izhara Formation|Formation|176|169.5|SH|LST|Subsurface||Izhara|b
+Musandam Group|Group|190|150|LST|DOL|Musandam outcrop|Member E|Musandam|e
+Araej Formation|Formation|169.5|158.5|LST||Subsurface||Araej|b
+Diyab Formation|Formation|158.5|152|SH|LST|Subsurface||Diyab|b
+Hanifa Formation|Formation|158.5|153.4|LST|SH|Subsurface (west)||Hanifa|b
+Jubaila Formation|Formation|153.4|152|LST||Subsurface (west)||Jubaila|b
+Arab Formation|Formation|152|150.5|LST|ANH|Subsurface|Arab D;Arab C;Arab B;Arab A|Arab A;Arab B;Arab C;Arab D;Arab Formation|b
+Hith Formation|Formation|150.5|146|ANH||Subsurface|Manifa|Hith;Manifa|?
+Habshan Formation|Formation|146|135|LST||Subsurface|Habshan I;Habshan II;Habshan III|Habshan|b
+Rayda Formation|Formation|143.5|141|LST|MRL|East UAE||Rayda|b
+Lekhwair Formation|Formation|135|130|LST|SH|Subsurface||Lekhwair|e
+Zakum Formation|Formation|130|126.5|LST||Subsurface||Zakum|b
+Nasr Formation|Formation|126.5|124.5|LST||Subsurface||Nasr|b
+Kharaib Formation|Formation|124.5|120.5|LST||Subsurface|Dense Zone|Kharaib|b
+Hawar Formation|Formation|120.5|119.5|SH|LST|Subsurface||Hawar|b
+Shu’aiba Formation|Formation|119.5|113|LST||Subsurface|Bab Member|Shu’aiba;Bab|b
+Nahr Umr Formation|Formation|111.5|101.3|SH|LST|Subsurface|Marker Limestone|Nahr Umr|b
+Mauddud Formation|Formation|101.3|98.6|LST||Subsurface||Mauddud|b
+Shilaif Formation|Formation|98.6|94.8|SH|LST|Subsurface|Khatiyah Member|Shilaif;Khatiyah|b
+Tuwayil Formation|Formation|95.6|94.4|SH|SST|Abu Dhabi||Tuwayil|b
+Mishrif Formation|Formation|94.4|92|LST||Subsurface||Mishrif|b
+Ruwaydha Formation|Formation|94.4|92|LST|SH|Bab basin||Ruwaydha|b
+Laffan Formation|Formation|88.6|87|SH||Subsurface||Laffan|b
+Halul Formation|Formation|87|84|LST|MRL|Subsurface||Halul|b
+Ilam Formation|Formation|85.5|80|LST||Dubai and north||Ilam|?
+Fiqa Formation|Formation|84|66|SH|MRL|Foredeep||Fiqa|b
+Simsima Formation|Formation|72|65|LST||Onshore and outcrop||Simsima|b
+Umm Er Radhuma Formation|Formation|59|52|DOL|LST|Subsurface||Umm Er Radhuma|e
+Rus Formation|Formation|52|49.5|ANH||Subsurface||Rus Formation|e
+Dammam Formation|Formation|49.5|40|LST||Subsurface||Dammam;Midra|b
+Asmari Formation|Formation|33.5|23.8|LST||North UAE||Asmari|b
+Ghar Formation|Formation|23.4|19|SST||Subsurface||Ghar Formation|?
+Dam Formation|Formation|19|14.5|LST|MRL|Subsurface||Dam Formation|b
+Mishan Formation|Formation|12.5|8|MRL|LST|North UAE||Mishan|e
+
+@OMN Oman
+Abu Mahara Group|Group|600|566|DMT|SH|Interior||Abu Mahara|e
+Mistal Formation|Formation|590|565|SH|DMT|Oman Mountains||Mistal|e
+Khufai Formation|Formation|566|552|DOL|LST|Interior||Khufai|e
+Shuram Formation|Formation|552|546|SH|SLT|Interior||Shuram;Mi’aidin|b
+Buah Formation|Formation|546|543|DOL||Interior||Buah|e
+Ara Formation|Formation|543|535|HAL|DOL|South Oman Salt Basin||Ara Formation|b
+Amin Formation|Formation|530|518|SST|CGL|Interior||Amin|e
+Andam Formation|Formation|514|486|SST|SH|Interior|Al-Bashair Member;Mabrouk Member;Barakat Member|Andam;Al-Bashair;Mabrouk;Barakat|b
+Amdeh Formation|Formation|496|450|SST|SH|Oman Mountains|Lower Siltstone Member;Middle Shale Member;Upper Siltstone Member|Amdeh|e
+Ghudun Formation|Formation|486|466|SST||Interior||Ghudun|e
+Saih Nihayda Formation|Formation|466|458|SH|SST|Interior||Saih Nihayda|b
+Hasirah Formation|Formation|458|448|SST|SH|Interior||Hasirah|b
+Sahmah Formation|Formation|441|430|SH||Interior||Sahmah|b
+Misfar Formation|Formation|405|390|SH|SST|Interior||Misfar|?
+Al Khlata Formation|Formation|305|285|DMT|SST|Interior||Al Khlata|e
+Gharif Formation|Formation|285|262|SST|SH|Interior|Haushi Limestone|Gharif;Haushi|b
+Saiq Formation|Formation|258|245|DOL|LST|Oman Mountains||Saiq|e
+Khuff Formation|Formation|258|247.5|LST|ANH|Interior||Khuff|b
+Sudair Formation|Formation|247.5|241|SH|DOL|Interior||Sudair|b
+Jilh Formation|Formation|241|221.5|LST|SST|Interior||Jilh|b
+Mafraq Formation|Formation|190|180.1|SST|SH|Interior||Mafraq|b
+Sahtan Group|Group|188|157|LST|SH|Oman Mountains||Sahtan|e
+Dhruma Formation|Formation|177|161.6|LST|SH|Interior||Dhruma|b
+Tuwaiq Mountain Formation|Formation|162.2|156.5|LST||Interior||Tuwaiq|?
+Hanifa Formation|Formation|156.5|152.5|LST||Interior||Hanifa|b
+Jubaila Formation|Formation|152.5|151|LST||Interior||Jubaila|b
+Rayda Formation|Formation|143.5|138.5|LST|MRL|North Oman||Rayda|b
+Salil Formation|Formation|138.5|134|LST|MRL|North Oman||Salil|b
+Habshan Formation|Formation|134|129.5|LST||North Oman||Habshan|e
+Lekhwair Formation|Formation|129.5|124.5|LST||North Oman||Lekhwair|b
+Kharaib Formation|Formation|124.5|119.8|LST||North Oman||Kharaib|b
+Shu’aiba Formation|Formation|119.8|113|LST||North Oman||Shu’aiba|b
+Nahr Umr Formation|Formation|111.5|101.3|SH|LST|North Oman|Marker Limestone I;Marker Limestone II|Nahr Umr|b
+Natih Formation|Formation|101.3|92|LST|SH|North Oman|Natih G;Natih F;Natih E;Natih D;Natih C;Natih B;Natih A|Natih|b
+Muti Formation|Formation|89|83|SH|CGL|Oman Mountains foredeep||Muti|b
+Fiqa Formation|Formation|88.6|70|SH|MRL|Interior and foredeep|Shargi Member|Fiqa;Shargi|b
+Simsima Formation|Formation|70|65|LST||North Oman||Simsima|b
+Umm Er Radhuma Formation|Formation|59|52|LST|DOL|Interior|Shammar Member|Umm Er Radhuma;Shammar|b
+Rus Formation|Formation|52|49.5|ANH||Interior||Rus Formation|e
+Dammam Formation|Formation|49.5|40|LST||Interior||Dammam;Damman|b
+Seeb Formation|Formation|49.5|40|LST||North Oman outcrop||Seeb|b
+Taqa Formation|Formation|33.5|17.5|LST||Dhofar||Taqa|b
+Mughsayl Formation|Formation|33.5|17|SH|LST|Dhofar (basinal)||Mughsayl|b
+
+@YEM Yemen
+Shabb Limestone|Formation|572|562|LST||South Yemen||Shabb|?
+Khablah Formation|Formation|555|540|SH|LST|South Yemen||Khablah|?
+Shuqra Formation|Formation|162.5|156.5|LST||Sab’atayn and Marib basins||Shuqra|b
+Madbi Formation|Formation|156.5|150.3|SH|LST|Sab’atayn and Marib basins|Lower Madbi;Upper Madbi;Meem Member;Lam Member|Madbi;Meem|b
+Sab’atayn Formation|Formation|150.3|146.8|HAL|ANH|Sab’atayn basin||Sabatayn;Sab’atayn|e
+Naifa Formation|Formation|147.5|137.5|LST|MRL|Sab’atayn and Masila basins|Arus Member|Naifa;Arus;Hajar|b
+Sa’ar Formation|Formation|137.5|130|LST||Masila basin||Sa’ar;Saar|b
+Furt Formation|Formation|130|124.5|SH|LST|Masila basin||Furt|b
+Qishn Formation|Formation|124.5|111.5|SST|LST|Masila basin|Lower Carbonate Member;Carbonate Member|Qishn|b
+Harshiyat Formation|Formation|111.5|94|SST|SH|Masila basin||Harshiyat|b
+Fartaq Formation|Formation|111.5|92.5|LST||Eastern Yemen|Maqrat Member|Fartaq;Maqrat|b
+Mukalla Formation|Formation|88.6|72|SST||Eastern Yemen|Lusb Member|Mukalla;Lusb|b
+Sharwayn Formation|Formation|72|65|LST|MRL|Eastern Yemen||Sharwayn|b
+Umm Er Radhuma Formation|Formation|59|52|LST||Eastern Yemen||Umm Er Radhuma|b
+Jeza Formation|Formation|52|49.5|SH|MRL|Eastern Yemen||Jeza|e
+Habshiyah Formation|Formation|49.5|40|LST||Eastern Yemen||Habshiyah|b
+Taqa Formation|Formation|33.5|21|LST||Shihr Group||Taqa;Shihr|b
+Hami Formation|Formation|23.4|18|SH||Shihr Group||Hami|b
+Sarar Formation|Formation|15.3|10|SH|SST|Shihr Group||Sarar|?
+
+@IRQ Iraq
+Khabour Formation|Formation|475|446|SST|SH|Western Desert and north||Khabour|b
+Akkas Formation|Formation|440.5|425|SH|SST|Western Desert||Akkas|b
+Ora Formation|Formation|355.5|348|SH|LST|North Iraq||Ora|b
+Ga’ara Formation|Formation|300|260|SST|SH|Western Desert||Ga’ara|b
+Chia Zairi Formation|Formation|256|245.4|LST|DOL|North Iraq|Satina Evaporite Member;Wetzelella Limestone|Chia Zairi;Chia Zaira|b
+Mirga Mir Formation|Formation|245.4|238.5|SH|LST|North Iraq||Mirga Mir|b
+Geli Khana Formation|Formation|238.5|232.6|LST|SH|North Iraq||Geli Khana|b
+Kurra Chine Formation|Formation|232.6|215.5|DOL|ANH|North Iraq||Kurra Chine|b
+Sarki Formation|Formation|215.5|195|DOL||North Iraq outcrop||Sarki|b
+Butmah Formation|Formation|215.5|195|LST|ANH|Subsurface||Butmah|b
+Sehkaniyan Formation|Formation|195|180|DOL|ANH|North Iraq|Lithiotis Limestone|Sehkaniyan;Lithiotis|b
+Mus Formation|Formation|187|182|LST||Subsurface||Mus Formation|b
+Sargelu Formation|Formation|175.5|162.3|LST|SH|Basin||Sargelu|b
+Muhaiwir Formation|Formation|168.5|162.3|SST|LST|Western shelf||Muhaiwir|b
+Najmah Formation|Formation|162.3|152.1|LST|DOL|Shelf||Najmah|b
+Naokelekan Formation|Formation|162.3|152|SH|LST|Basin||Naokelekan|b
+Gotnia Formation|Formation|152.1|149|ANH|HAL|Shelf||Gotnia|b
+Barsarin Formation|Formation|152|149|ANH|LST|North Iraq||Barsarin|b
+Chia Gara Formation|Formation|147.3|137.5|SH|LST|North Iraq|Phacoid bed|Chia Gara|b
+Makhul Formation|Formation|147.3|142|LST||Central Iraq|Karimia Mudstone|Makhul;Karimia|b
+Sulaiy Formation|Formation|147.3|138.4|LST||South Iraq||Sulaiy|b
+Yamama Formation|Formation|138.4|132|LST||South Iraq|YR-A;YR-B|Yamama|b
+Ratawi Formation|Formation|132|130|SH|LST|South Iraq||Ratawi|e
+Zangura Formation|Formation|138.5|134|LST||Central Iraq||Zangura|b
+Garagu Formation|Formation|138|130|LST|SST|Central and north Iraq||Garagu|b
+Balambo Formation|Formation|136.5|92|LST|MRL|Northeast basin||Balambo|b
+Sarmord Formation|Formation|138.5|112|MRL|LST|North Iraq||Sarmord|b
+Zubair Formation|Formation|130|120.3|SST|SH|South Iraq||Zubair|b
+Qamchuqa Formation|Formation|127|100.5|LST|DOL|North Iraq||Qamchuqa|b
+Shu’aiba Formation|Formation|120.3|114|LST|MRL|South Iraq||Shu’aiba|b
+Nahr Umr Formation|Formation|113|101.3|SST|SH|South Iraq|Dair limestone member|Nahr Umr|b
+Mauddud Formation|Formation|101.3|99|LST||South Iraq||Mauddud|b
+Wara Formation|Formation|99|98.3|SST|SH|South Iraq||Wara|e
+Ahmadi Formation|Formation|98.3|95.3|SH|LST|South Iraq||Ahmadi|b
+Rumaila Formation|Formation|95.3|94|LST||South Iraq||Rumaila|b
+Mishrif Formation|Formation|94|92|LST||South Iraq||Mishrif|b
+Gulneri Formation|Formation|93.5|92|SH||North Iraq||Gulneri|b
+Khasib Formation|Formation|88.5|86.5|LST||South Iraq||Khasib|b
+Kometan Formation|Formation|93.3|83.5|LST||North Iraq||Kometan|b
+Tanuma Formation|Formation|86.5|85.6|SH||South Iraq||Tanuma|e
+Sadi Formation|Formation|85.6|78.4|LST|MRL|South Iraq|Hamarina Marl Member|Sadi;Hamarina|b
+Hartha Formation|Formation|78.4|72|LST||South Iraq||Hartha|b
+Shiranish Formation|Formation|78.5|65|MRL||North and central Iraq||Shiranish|b
+Tayarat Formation|Formation|72|65|LST|DOL|Western Iraq||Tayarat|b
+Aaliji Formation|Formation|62|54|MRL||Basin||Aaliji|b
+Umm Er Radhuma Formation|Formation|58.5|52|DOL|ANH|South Iraq||Umm Er Radhuma|b
+Jaddala Formation|Formation|49.5|37|MRL||Basin||Jaddala|b
+Dammam Formation|Formation|49.5|37|LST||South Iraq||Dammam|b
+Kirkuk Group|Group|33.5|24|LST||Kirkuk embayment|Palani Formation|Kirkuk Group;Palani|b
+Euphrates Formation|Formation|23.5|19.5|LST||Platform||Euphrates Formation|b
+Serikagni Formation|Formation|23.5|20|LST|MRL|Basin||Sericagni;Serikagni|b
+Jeribe Formation|Formation|15.6|14.9|LST|DOL|Platform||Jeribe|b
+Fars Formation|Formation|15.1|11|ANH|MRL|Foreland|Lower Fars|Fars|b
+Injana Formation|Formation|11|5.3|SST|SH|Foreland|Upper Fars|Injana;Upper Fars|e
+
+@IRN Iran
+Hormuz Series|Series|575|530|HAL|ANH|Zagros||Hormuz|?
+Soltanieh Formation|Formation|572|535|DOL|SH|Alborz and central Iran|Lower Dolomite;Chapoghlu Member;Upper Shale|Soltanieh;Soltaneh;Chapoghlu|b
+Mila Formation|Formation|515|497|LST|DOL|Alborz and Zagros|C Member|Mila|b
+Ilebeyk Formation|Formation|497|487.5|SH||Zagros||Ilebeyk|b
+Lashkarak Formation|Formation|497|485|SH||Alborz||Lashkarak|b
+Zard Kuh Formation|Formation|487.5|460|SH|SST|Zagros|Lower Member;Upper Member|Zard Kuh|b
+Sarchahan Formation|Formation|441|428|SH||Zagros||Sarchahan|b
+Khush-Yeilagh Formation|Formation|396|385|LST|SH|Alborz||Khush-Yeilagh|b
+Geirud Formation|Formation|362|348|SST|SH|Alborz|Member A|Geirud|?
+Faraghan Formation|Formation|280|262|SST|SH|Zagros||Faraghan|b
+Dalan Formation|Formation|262|248.3|LST|ANH|Zagros|Lower Carbonate Member;Nar Member;Upper Carbonate Member|Dalan|b
+Kangan Formation|Formation|248.3|244.8|LST|DOL|Zagros||Kangan|b
+Dashtak Formation|Formation|244.8|208|DOL|ANH|Zagros|Aghar Shale;Evaporites A Member;Evaporite B Member;Sefidar Dolomite Member|Dashtak;Sefidar|b
+Neyriz Formation|Formation|208|190|DOL|SH|Zagros||Neyriz|e
+Surmeh Formation|Formation|185.5|150.5|LST|DOL|Zagros||Surmeh|b
+Badamu Formation|Formation|186|170|LST|SH|Central Iran||Badamu|?
+Hith Formation|Formation|150.5|145|ANH||Coastal Fars||Hith|?
+Fahliyan Formation|Formation|145|129.5|LST||Fars and Khuzestan||Fahliyan|b
+Garau Formation|Formation|145|125|SH|MRL|Lurestan (Garau basin)||Garau|b
+Gadvan Formation|Formation|129.5|120.5|SH|LST|Fars and Khuzestan|Khalij Member|Gadvan;Khalij|b
+Dariyan Formation|Formation|120.5|113.5|LST||Fars and Khuzestan||Dariyan|b
+Kazhdumi Formation|Formation|111.5|101.5|SH|LST|Khuzestan|Dair limestone|Kazhdumi|b
+Sarvak Formation|Formation|101.5|92|LST||Zagros|Ahmadi Member;Mishrif Member|Sarvak|b
+Surgah Formation|Formation|88.5|84.8|SH||Zagros||Surgah;Surgeh|b
+Ilam Formation|Formation|85.3|78.4|LST||Zagros||Ilam|b
+Gurpi Formation|Formation|78.4|63|MRL|SH|Zagros|Emam Hasan Limestone Member|Gurpi;Emam Hasan|b
+Tarbur Formation|Formation|72|65|LST||Fars||Tarbur|b
+Pabdeh Formation|Formation|63|30|SH|MRL|Zagros foredeep|Purple Shale Member|Pabdeh|b
+Jahrum Formation|Formation|52|40|LST|DOL|Fars||Jahrum|b
+Asmari Formation|Formation|33.5|14.9|LST||Zagros|Kalhur Member|Asmari;Kalhur|b
+Gachsaran Formation|Formation|14.9|13|ANH|HAL|Zagros||Gachsaran|e
+Mishan Formation|Formation|13|8|MRL|LST|Zagros|Guri Member|Mishan;Guri|b
+
+@SYR Syria
+Sosink Formation|Formation|511|494.5|SH|LST|West Syria||Sosink|b
+Khanaser Formation|Formation|494.5|465.5|SST|SH|West Syria||Khanaser|b
+Swab Formation|Formation|465.5|453.5|SH||Subsurface||Swab|b
+Afendi Formation|Formation|453.5|445|SST|SH|Subsurface||Afendi|b
+Abba Formation|Formation|440.5|425|SH||East Syria (Tanf Group)||Abba;Tanf|b
+Athar Formation|Formation|355.5|345|SH|SST|East Syria||Athar|b
+Doubayat Formation|Formation|345|318|SH|SST|East Syria|Intra-Carboniferous Dolomite|Doubayat|b
+Dolaa Formation|Formation|253|248.4|LST|DOL|Palmyra-Sinjar basins||Dolaa|b
+Amanus Shale Formation|Formation|248.4|238.5|SH|LST|Palmyra||Amanus;Amanous;Amanos|b
+Kurrachine Dolomite Formation|Formation|238.5|226.3|DOL|LST|Palmyra and Euphrates|Mulussa B|Kurrachine Formation;Kurrachine dolomite;Mulussa B|b
+Kurrachine Anhydrite Formation|Formation|226.3|215.5|ANH|DOL|Palmyra and Euphrates|Mulussa C|Kurrachine anhydrite;Mulussa C|b
+Mulussa D Formation|Formation|215.5|205.7|DOL|SH|Palmyra-Sinjar||Mulussa D|b
+Mulussa H Formation|Formation|186|176.5|LST||Palmyra-Sinjar||Mulussa H|b
+Sargelu Formation|Formation|185.5|160|LST|SH|East Syria||Sargelu|b
+Mughanniyya Formation|Formation|162.4|156|SH|LST|East Syria||Mughanniyya|b
+Cherrife Shale Formation|Formation|126.5|121|SH|SST|Palmyra||Cherrife|?
+Rutbah Formation|Formation|112|104|SST||Southeast subsurface||Rutbah|b
+Hayyan Formation|Formation|111.5|100.8|LST|DOL|Sinjar and Palmyra|Ghouna Limestone|Hayyan;Ghouna Limestone|?
+Judea Formation|Formation|100.8|94|LST|DOL|Southeast subsurface and Palmyra|Abu Zounnar Member;Massive Limestone|Judea Formation;Judea Limestone (sensu stricto);Abu Zounnar;Zubeidah|b
+Abtar Formation|Formation|94|92|MRL|LST|Western outcrop||Abtar|b
+R’mah Formation|Formation|88.5|86|CHT|LST|West and Euphrates graben|R’mah Chert|R’mah|b
+Soukhne Formation|Formation|85.5|80|LST|MRL|Northeast Syria||Soukhne|b
+Erek Formation|Formation|85.5|76|MRL||Southeast and west|Erek Marl|Erek|b
+Shiranish Formation|Formation|76|65|MRL||East Syria||Shiranish|b
+Jaddala Formation|Formation|49.5|37|MRL|CHT|East Syria||Jaddala;Arak|b
+Chilou Formation|Formation|33.5|28|LST||East Syria||Chilou|b
+Euphrates Formation|Formation|23.5|19.5|LST||East Syria||Euphrates Formation|b
+Jeribe Formation|Formation|15.5|14.5|LST||East Syria||Jeribe|b
+Fars Formation|Formation|14.5|11|ANH|MRL|East Syria|Lower Fars|Fars|e
+
+@JOR Jordan
+Saramuj Group|Group|600|569.5|CGL|LST|Southwest outcrop||Saramuj|b
+Burj Formation|Formation|518|505|DOL|LST|Southwest outcrop||Burj|e
+Umm Ishrin Formation|Formation|505|494.5|SST||Southwest outcrop||Umm Ishrin|e
+Disi Formation|Formation|494.5|487.4|SST||South Jordan||Disi|b
+Umm Sahm Formation|Formation|487.4|470|SST||South Jordan||Umm Sahm|b
+Hiswah Formation|Formation|470|460|SH||South Jordan||Hiswah|b
+Dubaydib Formation|Formation|460|453.5|SST||South Jordan||Dubaydib|e
+Tubeiliyat Formation|Formation|453.5|447|SH|SST|South Jordan||Tubeiliyat|b
+Mudawwara Formation|Formation|440.8|430|SH||South Jordan|Batra Mudstone Member|Mudawwara;Batra|b
+Khushsha Formation|Formation|430|417.8|SST|LST|South Jordan||Khushsha|b
+Umm Irna Formation|Formation|256|250|SST||Dead Sea outcrop||Umm Irna;Huwayra|?
+Ma’in Formation|Formation|248.3|246.3|MRL|LST|Western outcrop||Ma’in|b
+Suwayma Formation|Formation|248.3|241.7|LST|SH|Subsurface||Suwayma|b
+Dardur Formation|Formation|246.3|245.3|LST||Western outcrop||Dardur|b
+Ain Musa Formation|Formation|245.3|241.7|LST||Western outcrop||Ain Musa|b
+Hisban Formation|Formation|241.7|236|LST|DOL|Western outcrop and subsurface||Hisban|b
+Iraq Al Amir Formation|Formation|236|222.5|LST|SH|Western outcrop||Iraq Al Amir|b
+Salit Formation|Formation|234|226|DOL|LST|Northern highlands subsurface||Salit|b
+Abu Ruweis Formation|Formation|222.5|210|ANH|SH|Western outcrop and subsurface||Abu Ruweis|b
+Nimr Formation|Formation|185.5|180|LST||Subsurface||Nimr|b
+Dhahab Formation|Formation|175.4|170|LST|SH|Subsurface||Dhahab|?
+Hamam Formation|Formation|168.4|162.4|LST||Northeast highlands||Hamam;Arda|b
+Mughanniyya Formation|Formation|162.4|155.8|LST||Subsurface||Mughanniyya|b
+Muaddi Formation|Formation|162.4|153.8|MRL|LST|Western Jordan||Muaddi;Mauddi|b
+Kurnub Sandstone|Formation|126|101.3|SST||Widespread||Kurnub|b
+Subeihi Formation|Formation|111.5|101.3|SST|SH|Western outcrop||Subeihi|?
+Naur Formation|Formation|101.3|98.3|LST||Ajlun Group||Naur|b
+Fuheis Formation|Formation|98.3|96|MRL|SH|Ajlun Group||Fuheis|b
+Hummar Formation|Formation|96|93.3|LST|DOL|Ajlun Group||Hummar|b
+Shuayb Formation|Formation|93.3|92.3|MRL|LST|Ajlun Group||Shuayb|b
+Wadi As Sir Formation|Formation|92.3|89|LST|DOL|Ajlun Group||Wadi As Sir|b
+Wadi Umm Ghudran Formation|Formation|89|83.5|CHK||Belqa Group||Wadi Umm Ghudran;Hamzah;Khureij;Rajil|b
+Amman Formation|Formation|83.5|72|CHT|LST|Belqa Group|Amman Silicified Limestone|Amman Formation;Hazim|b
+Al Hisa Formation|Formation|72|67.8|PHS|CHK|Belqa Group|Al Hisa Phosphorite|Al Hisa|b
+Muwaqqar Formation|Formation|68.3|58|MRL|CHK|Belqa Group|Ghareb|Muwaqqar;Ghareb|b
+Umm Rijam Formation|Formation|58|49.3|CHT|CHK|Belqa Group||Umm Rijam|e
+Wadi Shallala Formation|Formation|49.3|40|MRL|CHK|Belqa Group||Wadi Shallala;Ma’an Nummulitic|b
+Dahahkie Formation|Formation|34|28|CHK||Subsurface||Dahahkie|?
+Dana Formation|Formation|17|14|CGL|MRL|Southwest||Dana|b
+
+@LBN Lebanon
+Kesrouane Limestone|Formation|176|150.5|LST|DOL|Mount Lebanon||Kesrouane|b
+Bhannes Formation|Formation|150.5|148|VOL|MRL|Mount Lebanon||Bhannes|e
+Salima Limestone|Formation|148|145|LST|MRL|Mount Lebanon||Salima|?
+Grès de base|Formation|126.5|120.3|SST||Mount Lebanon||Grès de base;basal sandstone|b
+Orbitolina Beds|Formation|120.3|116.3|SST|LST|Mount Lebanon||Orbitolina|b
+Jezzine Limestone|Formation|116.3|113|LST||Mount Lebanon|Falaise de Blanche|Jezzine;Falaise de Blanche;Blanche|b
+Cardium Beds|Formation|112|107|MRL|LST|Mount Lebanon||Cardium|b
+Knemiceras Beds|Formation|107|101.3|MRL|LST|Mount Lebanon||Knemiceras|b
+Sannine Limestone|Formation|101.3|93.6|LST|DOL|Mount Lebanon||Sannine|b
+Hippurites Limestone|Formation|93.6|89|LST||Mount Lebanon|Ghazir marls|Hippurites;Ghazir|b
+Chekka Marl Formation|Formation|88.4|65|MRL|CHK|Mount Lebanon||Chekka|b
+
+@TUR SE Turkey
+Derik Formation|Formation|590|569.5|MET|LST|Derik-Mardin||Derik Formation|b
+Sadan Formation|Formation|550.5|528|SST||Derik-Mardin||Sadan|b
+Koruk Formation|Formation|528|509.5|DOL|LST|Derik-Mardin||Koruk;Caltepe|b
+Sosink Formation|Formation|510.5|494.5|SH|SST|Derik-Mardin||Sosink|b
+Seydisehir Formation|Formation|511|484.5|SH|SST|Hakkari||Seydisehir|b
+Bedinan Formation|Formation|453.5|444|SST|SH|Derik-Mardin||Bedinan|b
+Sort Dere Formation|Formation|441|425|SH||Hakkari||Sort Dere|b
+Dadas Formation|Formation|418.5|395|SH|LST|Hazro area||Dadas|b
+Hazro Formation|Formation|395|385|SST||Hazro area||Hazro|e
+Koprulu Formation|Formation|355.5|330|LST|SH|Hakkari|Belek facies|Koprulu;Belek|b
+Inbirik Formation|Formation|253|250.3|LST||Hakkari||Inbirik|b
+Gomaniibrik Formation|Formation|250.3|247.8|LST|DOL|Hakkari||Gomaniibrik|b
+Goyan Formation|Formation|245.5|237.8|LST|SH|Hakkari||Goyan;Gogan|?
+Uludere Formation|Formation|237.8|228|SH|LST|Hakkari||Uludere;Tanin|b
+Bakuk Formation|Formation|226.5|210|ANH|DOL|Southeast Turkey||Bakuk|?
+Gimeli Formation|Formation|185.5|163|DOL|LST|Southeast Turkey||Gimeli;Camurlu|?
+Kozluca Formation|Formation|162.5|150|LST|DOL|Southeast Turkey||Kozluca|?
+Sabunsuyu Formation|Formation|111.4|98.3|DOL|LST|Mardin high|Mardin Group|Sabunsuyu;Mardin Group|b
+Derdere Formation|Formation|98.3|92.8|LST|DOL|Mardin high|Derdere Limestone|Derdere|b
+Karababa Formation|Formation|86|83|LST|MRL|Southeast Turkey|Karababa A|Karababa|b
+Sayindere Formation|Formation|78.4|72|MRL|LST|Southeast Turkey||Sayindere|b
+Besni Formation|Formation|72|65|LST||Southeast Turkey||Besni|b
+Germav Formation|Formation|72|60|MRL|SH|Southeast Turkey||Germav|b
+Gercus Formation|Formation|55|45|SST|CGL|Southeast Turkey||Gercus|e
+Midyat Formation|Formation|45|37|LST||Southeast Turkey||Midyat|e

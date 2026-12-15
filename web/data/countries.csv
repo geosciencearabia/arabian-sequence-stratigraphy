@@ -1,0 +1,14 @@
+iso3,name,display_order,centroid_lon,centroid_lat,covered_by_source
+JOR,Jordan,1,36.5,31.0,yes
+SYR,Syria,2,38.5,35.0,yes
+IRQ,Iraq,3,43.7,33.2,yes
+IRN,Iran,4,51.0,31.0,yes
+OMN,Oman,5,57.0,21.0,yes
+YEM,Yemen,6,48.0,15.6,yes
+ARE,United Arab Emirates,7,54.3,23.9,yes
+QAT,Qatar,8,51.2,25.3,yes
+BHR,Bahrain,9,50.55,26.05,no
+SAU,Saudi Arabia,10,45.0,24.0,yes
+KWT,Kuwait,11,47.6,29.3,yes
+LBN,Lebanon,12,35.9,33.9,yes
+TUR,Turkey,13,41.0,37.6,yes

@@ -1,0 +1,78 @@
+{
+ "countries": 13,
+ "formations": 391,
+ "members": 156,
+ "mfs": 63,
+ "occurrences": 621,
+ "occ_linked": 591,
+ "hiatuses": 124,
+ "corr_codes": 62,
+ "corr_missing": [
+  "Pg10"
+ ],
+ "problems": [],
+ "unmatched": [
+  [
+   "O30",
+   "QAT",
+   "Hanadir equivalent not recognised, but potentially could be present in the Matbakh-2 well "
+  ],
+  [
+   "D10",
+   "IRQ",
+   "southwestern and eastern Iraq may have an equivalent to the Qasr Limestone (Al-Siddiki et "
+  ],
+  [
+   "P40",
+   "ARE",
+   "gamma ray shale spike below log marker 6 (El-Bishlawy, 1985)"
+  ],
+  [
+   "J10",
+   "LBN",
+   "?carbonates near base ‘Dogger’ (Beydoun, 1977)"
+  ],
+  [
+   "K70",
+   "SYR",
+   "Missif-Hama oolitic limestones in extreme west; absent elsewhere (Ponikarov, 1967)"
+  ],
+  [
+   "K80",
+   "SYR",
+   "marls of the lower Ghouna Beds in Sinjar (van Bellen et al., 1959; Daniel, 1963; Ponikarov"
+  ],
+  [
+   "K90",
+   "SYR",
+   "Missif-Hama argillaceous limestones, base of Albian dolomites (Ponikarov, 1967)"
+  ],
+  [
+   "Ng10",
+   "OMN",
+   "intra-unnamed carbonates (Jones and Racey, 1994)"
+  ]
+ ],
+ "by_country": {
+  "JOR": 39,
+  "SYR": 29,
+  "IRQ": 54,
+  "IRN": 32,
+  "OMN": 43,
+  "YEM": 19,
+  "ARE": 41,
+  "QAT": 30,
+  "BHR": 0,
+  "SAU": 35,
+  "KWT": 33,
+  "LBN": 11,
+  "TUR": 25
+ },
+ "quality": {
+  "bracketed": 119,
+  "one-mfs": 196,
+  "estimated": 47,
+  "uncertain": 29
+ },
+ "no_pages": []
+}

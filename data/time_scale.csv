@@ -1,0 +1,132 @@
+id,rank,name,parent,base_ma,top_ma,colour,scale
+1,period,Quaternary,Cenozoic,1.8,0,#F9F97F,GO1996
+2,period,Neogene,Cenozoic,23.8,1.8,#FFE619,GO1996
+3,period,Palaeogene,Cenozoic,65.0,23.8,#FD9A52,GO1996
+4,period,Cretaceous,Mesozoic,144.2,65.0,#7FC64E,GO1996
+5,period,Jurassic,Mesozoic,205.7,144.2,#34B2C9,GO1996
+6,period,Triassic,Mesozoic,248.2,205.7,#812B92,GO1996
+7,period,Permian,Palaeozoic,290.0,248.2,#F04028,GO1996
+8,period,Carboniferous,Palaeozoic,354.0,290.0,#67A599,GO1996
+9,period,Devonian,Palaeozoic,417.0,354.0,#CB8C37,GO1996
+10,period,Silurian,Palaeozoic,443.0,417.0,#B3E1B6,GO1996
+11,period,Ordovician,Palaeozoic,495.0,443.0,#009270,GO1996
+12,period,Cambrian,Palaeozoic,545.0,495.0,#7FA056,GO1996
+13,period,Neoproterozoic,Neoproterozoic,1000.0,545.0,#FEB342,GO1996
+14,epoch,Holocene,Quaternary,0.01,0,#FEF2E0,GO1996
+15,epoch,Pleistocene,Quaternary,1.8,0.01,#FFF2AE,GO1996
+16,epoch,Pliocene,Neogene,5.3,1.8,#FFFF99,GO1996
+17,epoch,Miocene,Neogene,23.8,5.3,#FFFF00,GO1996
+18,epoch,Oligocene,Palaeogene,33.7,23.8,#FEC07A,GO1996
+19,epoch,Eocene,Palaeogene,54.8,33.7,#FDB46C,GO1996
+20,epoch,Palaeocene,Palaeogene,65.0,54.8,#FDA75F,GO1996
+21,epoch,Late Cretaceous,Cretaceous,98.9,65.0,#A6D84A,GO1996
+22,epoch,Early Cretaceous,Cretaceous,144.2,98.9,#8CCD57,GO1996
+23,epoch,Late Jurassic,Jurassic,159.4,144.2,#B3E3EE,GO1996
+24,epoch,Middle Jurassic,Jurassic,180.1,159.4,#80CFD8,GO1996
+25,epoch,Early Jurassic,Jurassic,205.7,180.1,#42AED0,GO1996
+26,epoch,Late Triassic,Triassic,227.4,205.7,#BD8CC3,GO1996
+27,epoch,Middle Triassic,Triassic,241.7,227.4,#B168B1,GO1996
+28,epoch,Early Triassic,Triassic,248.2,241.7,#983999,GO1996
+29,epoch,Late Permian,Permian,256.1,248.2,#FBA794,GO1996
+30,epoch,Early Permian,Permian,290.0,256.1,#EF5845,GO1996
+31,epoch,Late Carboniferous,Carboniferous,327.0,290.0,#99C2B5,GO1996
+32,epoch,Early Carboniferous,Carboniferous,354.0,327.0,#678F66,GO1996
+33,epoch,Late Devonian,Devonian,370.0,354.0,#F1E19D,GO1996
+34,epoch,Middle Devonian,Devonian,391.0,370.0,#F1C868,GO1996
+35,epoch,Early Devonian,Devonian,417.0,391.0,#E5AC4D,GO1996
+36,epoch,Late Silurian,Silurian,422.0,417.0,#BFE6CF,GO1996
+37,epoch,Early Silurian,Silurian,443.0,422.0,#99D7B3,GO1996
+38,epoch,Late Ordovician,Ordovician,458.0,443.0,#7FCA93,GO1996
+39,epoch,Middle Ordovician,Ordovician,470.0,458.0,#4DB47E,GO1996
+40,epoch,Early Ordovician,Ordovician,495.0,470.0,#1A9D6F,GO1996
+41,epoch,Late Cambrian,Cambrian,505.0,495.0,#B3E095,GO1996
+42,epoch,Middle Cambrian,Cambrian,518.0,505.0,#A6CF86,GO1996
+43,epoch,Early Cambrian,Cambrian,545.0,518.0,#99C078,GO1996
+44,epoch,Vendian,Neoproterozoic,610.0,545.0,#FED96A,GO1996
+45,epoch,Pre-Vendian,Neoproterozoic,1000.0,610.0,#FECC5C,GO1996
+46,stage,Piacenzian,Pliocene,3.58,1.8,#FFFFBF,GO1996
+47,stage,Zanclean,Pliocene,5.3,3.58,#FFFFB3,GO1996
+48,stage,Messinian,Miocene,7.1,5.3,#FFFF73,GO1996
+49,stage,Tortonian,Miocene,11.2,7.1,#FFFF66,GO1996
+50,stage,Serravallian,Miocene,14.8,11.2,#FFFF59,GO1996
+51,stage,Langhian,Miocene,16.4,14.8,#FFFF4D,GO1996
+52,stage,Burdigalian,Miocene,20.5,16.4,#FFFF41,GO1996
+53,stage,Aquitanian,Miocene,23.8,20.5,#FFFF33,GO1996
+54,stage,Chattian,Oligocene,28.5,23.8,#FEE6AA,GO1996
+55,stage,Rupelian,Oligocene,33.7,28.5,#FED99A,GO1996
+56,stage,Priabonian,Eocene,37.0,33.7,#FDCDA1,GO1996
+57,stage,Bartonian,Eocene,41.3,37.0,#FDC091,GO1996
+58,stage,Lutetian,Eocene,49.0,41.3,#FCB482,GO1996
+59,stage,Ypresian,Eocene,54.8,49.0,#FCA773,GO1996
+60,stage,Thanetian,Palaeocene,57.9,54.8,#FDBF6F,GO1996
+61,stage,Selandian,Palaeocene,61.0,57.9,#FEBF65,GO1996
+62,stage,Danian,Palaeocene,65.0,61.0,#FDB462,GO1996
+63,stage,Maastrichtian,Late Cretaceous,71.3,65.0,#F2FA8C,GO1996
+64,stage,Campanian,Late Cretaceous,83.5,71.3,#E6F47F,GO1996
+65,stage,Santonian,Late Cretaceous,85.8,83.5,#D9EF74,GO1996
+66,stage,Coniacian,Late Cretaceous,89.0,85.8,#CCE968,GO1996
+67,stage,Turonian,Late Cretaceous,93.5,89.0,#BFE35D,GO1996
+68,stage,Cenomanian,Late Cretaceous,98.9,93.5,#B3DE53,GO1996
+69,stage,Albian,Early Cretaceous,112.2,98.9,#CCEA97,GO1996
+70,stage,Aptian,Early Cretaceous,121.0,112.2,#BFE48A,GO1996
+71,stage,Barremian,Early Cretaceous,127.0,121.0,#B3DF7F,GO1996
+72,stage,Hauterivian,Early Cretaceous,132.0,127.0,#A6D975,GO1996
+73,stage,Valanginian,Early Cretaceous,137.0,132.0,#99D36A,GO1996
+74,stage,Berriasian,Early Cretaceous,144.2,137.0,#8CCD60,GO1996
+75,stage,Tithonian,Late Jurassic,150.7,144.2,#D9F1F7,GO1996
+76,stage,Kimmeridgian,Late Jurassic,154.1,150.7,#CCECF4,GO1996
+77,stage,Oxfordian,Late Jurassic,159.4,154.1,#BFE7F1,GO1996
+78,stage,Callovian,Middle Jurassic,164.4,159.4,#BFE7E5,GO1996
+79,stage,Bathonian,Middle Jurassic,169.2,164.4,#B3E2E3,GO1996
+80,stage,Bajocian,Middle Jurassic,176.5,169.2,#A6DDE0,GO1996
+81,stage,Aalenian,Middle Jurassic,180.1,176.5,#9AD9DD,GO1996
+82,stage,Toarcian,Early Jurassic,189.6,180.1,#99CEE3,GO1996
+83,stage,Pliensbachian,Early Jurassic,195.3,189.6,#80C5DD,GO1996
+84,stage,Sinemurian,Early Jurassic,201.9,195.3,#67BCD8,GO1996
+85,stage,Hettangian,Early Jurassic,205.7,201.9,#4EB3D3,GO1996
+86,stage,Rhaetian,Late Triassic,209.6,205.7,#E3B9DB,GO1996
+87,stage,Norian,Late Triassic,220.7,209.6,#D6AAD3,GO1996
+88,stage,Carnian,Late Triassic,227.4,220.7,#C99BCB,GO1996
+89,stage,Ladinian,Middle Triassic,234.3,227.4,#C983BF,GO1996
+90,stage,Anisian,Middle Triassic,241.7,234.3,#BC75B7,GO1996
+91,stage,Scythian,Early Triassic,248.2,241.7,#A4469F,GO1996
+92,stage,Tatarian,Late Permian,252.5,248.2,#FBB4A2,GO1996
+93,stage,Kazanian,Late Permian,255.0,252.5,#FB9A85,GO1996
+94,stage,Ufimian,Late Permian,256.1,255.0,#FB8069,GO1996
+95,stage,Kungurian,Early Permian,259.7,256.1,#E38776,GO1996
+96,stage,Artinskian,Early Permian,268.8,259.7,#E37B68,GO1996
+97,stage,Sakmarian,Early Permian,281.5,268.8,#E36F5C,GO1996
+98,stage,Asselian,Early Permian,290.0,281.5,#E36350,GO1996
+99,stage,Stephanian,Late Carboniferous,303.0,290.0,#CCD4C7,GO1996
+100,stage,Westphalian,Late Carboniferous,314.5,303.0,#C7CBB9,GO1996
+101,stage,Namurian,Late Carboniferous,327.0,314.5,#BFBA6C,GO1996
+102,stage,Visean,Early Carboniferous,342.0,327.0,#A6B96C,GO1996
+103,stage,Tournaisian,Early Carboniferous,354.0,342.0,#8CB06C,GO1996
+104,stage,Famennian,Late Devonian,364.0,354.0,#F2EDC5,GO1996
+105,stage,Frasnian,Late Devonian,370.0,364.0,#F2EDAD,GO1996
+106,stage,Givetian,Middle Devonian,382.0,370.0,#F1E185,GO1996
+107,stage,Eifelian,Middle Devonian,391.0,382.0,#F1D576,GO1996
+108,stage,Emsian,Early Devonian,400.0,391.0,#E5D075,GO1996
+109,stage,Pragian,Early Devonian,411.0,400.0,#E5C468,GO1996
+110,stage,Lochkovian,Early Devonian,417.0,411.0,#E5B75A,GO1996
+111,stage,Pridoli,Late Silurian,419.0,417.0,#E6F5E1,GO1996
+112,stage,Ludlow,Late Silurian,422.0,419.0,#BFE6CF,GO1996
+113,stage,Wenlock,Early Silurian,428.0,422.0,#B3E1C2,GO1996
+114,stage,Telychian,Early Silurian,438.0,428.0,#BFE6C3,GO1996
+115,stage,Aeronian,Early Silurian,441.0,438.0,#B3E1B6,GO1996
+116,stage,Rhuddanian,Early Silurian,443.0,441.0,#A6DCB5,GO1996
+117,stage,Ashgill,Late Ordovician,449.0,443.0,#99D69F,GO1996
+118,stage,Caradoc,Late Ordovician,458.0,449.0,#8CD094,GO1996
+119,stage,Llanvirn,Middle Ordovician,470.0,458.0,#74C69C,GO1996
+120,stage,Arenig,Early Ordovician,485.0,470.0,#41B087,GO1996
+121,stage,Tremadoc,Early Ordovician,495.0,485.0,#33A97E,GO1996
+122,stage,Merioneth,Late Cambrian,505.0,495.0,#B3E095,GO1996
+123,stage,St David's,Middle Cambrian,518.0,505.0,#A6CF86,GO1996
+124,stage,Caerfai,Early Cambrian,545.0,518.0,#99C078,GO1996
+125,stage,Late Vendian,Vendian,570.0,545.0,#FEE57B,GO1996
+126,stage,Early Vendian,Vendian,610.0,570.0,#FED96A,GO1996
+127,stage,Pre-Vendian,Pre-Vendian,1000.0,610.0,#FECC5C,GO1996
+128,era,Cenozoic,,65.0,0,#F2F91D,GO1996
+129,era,Mesozoic,,248.2,65.0,#67C5CA,GO1996
+130,era,Palaeozoic,,545.0,248.2,#99C08D,GO1996
+131,era,Neoproterozoic,,1000.0,545.0,#FEB342,GO1996

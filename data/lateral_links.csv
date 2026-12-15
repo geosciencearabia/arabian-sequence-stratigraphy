@@ -1,0 +1,30 @@
+id,country_iso3,from_formation_id,to_formation_id,relation,contact_type,source,source_pages,note
+1,IRQ,223,225,equivalent-to,zigzag,Sharland2001,245,"Zangura shelf carbonates are equivalent to the Yamama, showing lateral facies change"
+2,IRQ,225,228,passes-laterally-into,zigzag,Sharland2001,245,To the northeast the Zangura passes into Lower Sarmord slope facies
+3,IRQ,228,220,passes-laterally-into,zigzag,Sharland2001,245,Slope facies pass into basinal Chia Gara further north and east
+4,IRQ,226,227,passes-laterally-into,zigzag,Sharland2001,246,Inner ramp facies pass laterally into basinal Balambo in northeast Iraq
+5,IRQ,229,228,passes-laterally-into,zigzag,Sharland2001,249,"Zubair deltaics pass laterally into Sarmord marls, then Balambo basinal facies"
+6,IRQ,228,227,passes-laterally-into,zigzag,Sharland2001,249;263,Slope to basin
+7,IRQ,230,228,passes-laterally-into,zigzag,Sharland2001,261;263,Qamchuqa reefal facies pass into Sarmord slope and Balambo basinal sediments
+8,IRQ,237,240,passes-laterally-into,zigzag,Sharland2001,277,Basinal Kometan deposited in front of the Mishrif shelf
+9,IRQ,240,227,passes-laterally-into,zigzag,Sharland2001,277,Kometan passes northeast into the top of the Balambo
+10,IRQ,216,217,equivalent-to,zigzag,Sharland2001,211,Basal Naokelekan basinal facies correlate with the basal Najmah
+11,IRQ,249,248,passes-laterally-into,zigzag,Sharland2001,290,Shelf carbonates pass eastwards into basinal Jaddala marls of central Iraq
+12,IRQ,247,246,equivalent-to,zigzag,Sharland2001,286,"Basal Aaliji is a lateral, deep water equivalent"
+13,IRN,285,283,progrades-over,zigzag,Sharland2001,293,Asmari progrades into the Pabdeh basin and is laterally equivalent to it in places
+14,IRN,286,287,diachronous-contact,curved,Sharland2001,301,Mishan is diachronous and transgresses the Gachsaran
+15,IRN,284,283,equivalent-to,pinch-out,Sharland2001,292,The same flooding surface lies within the Pabdeh or at the base of the Jahrum
+16,IRN,282,281,equivalent-to,pinch-out,Sharland2001,284,The same flooding surface lies within the upper Gurpi and within Tarbur carbonates
+17,OMN,181,182,passes-laterally-into,zigzag,Sharland2001,295,Limestones near the base Taqa pass into shales at the base Mughsayl
+18,OMN,175,174,equivalent-to,pinch-out,Sharland2001,275,"The Laffan Formation, also called the Muti Formation, and the Fiqa"
+19,OMN,179,180,equivalent-to,zigzag,Sharland2001,290,Base Seeb is age-equivalent to the base Dammam
+20,YEM,192,193,passes-laterally-into,zigzag,Sharland2001,257,Deltaic Harshiyat clastics in the west pass eastwards into Fartaq carbonates
+21,ARE,126,127,equivalent-to,zigzag,Sharland2001,273;274,Deep water Ruwaydha limestones or uppermost Mishrif
+22,ARE,110,109,passes-laterally-into,zigzag,Sharland2001,219,Basinal mudstones outboard of the Hanifa shelf break
+23,ARE,111,109,equivalent-to,zigzag,Sharland2001,226,Arab D is equivalent to the upper Diyab and upper Jubaila
+24,ARE,120,119,pinches-out-into,pinch-out,Sharland2001,37;38,K70 lies in Hawar shales in Abu Dhabi; the base Shu'aiba is diachronous
+25,SAU,29,28,equivalent-to,pinch-out,Sharland2001,272;273,Basinal Shilaif facies beside the Mishrif carbonates of the Wasia
+26,SYR,310,309,equivalent-to,zigzag,Sharland2001,278,Base Erek Marl and basal Soukhne hold the same flooding surface
+27,SYR,305,304,equivalent-to,zigzag,Sharland2001,261,Basal Hayyan in Palmyra and upper Rutbah marine shales hold the same flooding surface
+28,JOR,342,341,equivalent-to,zigzag,Sharland2001,261,The same flooding surface lies within the Kurnub or the Subeihi
+29,JOR,333,334,equivalent-to,zigzag,Sharland2001,194,Base Salit in the northern subsurface and intra-Iraq Al Amir in the western outcrops

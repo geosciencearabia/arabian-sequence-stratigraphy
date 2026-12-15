@@ -1,0 +1,12 @@
+code,plate_setting,base_ma,top_ma,start_age_text,initiating_event,source_page
+AP1,Intra-cratonic,610.0,520.0,late Precambrian,onset of Najd shearing and rifting,62
+AP2,Intra-cratonic,520.0,445.0,Early Cambrian,onset of subsidence following peneplanation,68
+AP3,Intra-cratonic,445.0,364.0,late Ashgill,gentle hinterland uplift (base Zarqa-Sarah Formation),73
+AP4,Back-arc,364.0,295.0,early Famennian,"onset of ‘Hercynian Orogeny’, rifting, volcanism",80
+AP5,Back-arc,295.0,255.0,late Stephanian,"end of ‘Hercynian Orogeny’, rifting, subsidence",84
+AP6,Passive margin,255.0,182.0,near base Kazanian,"opening of Neo-Tethys, passive margin subsidence",90
+AP7,Passive margin,182.0,149.0,late Toarcian,onset of rifting in the eastern Mediterranean,97
+AP8,Passive margin,149.0,92.0,early Tithonian,spreading of India from southeast Oman,103
+AP9,Active margin,92.0,63.0,middle Turonian,onset of ophiolite obduction and inversion,111
+AP10,Active margin,63.0,34.0,early Palaeocene,cessation of ophiolite obduction,117
+AP11,Active margin,34.0,0.0,latest Eocene,final closure of Neo-Tethys and Red Sea rifting,121

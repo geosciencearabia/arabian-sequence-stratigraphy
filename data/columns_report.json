@@ -1,0 +1,19 @@
+{
+ "sub_columns": 31,
+ "countries_split": 9,
+ "occurrences": 635,
+ "unit_placements": 603,
+ "stepped_units": 29,
+ "occurrences_in_lanes": 50,
+ "lenses": 8,
+ "sloping": 6,
+ "contacts": 122,
+ "contacts_by_type": {
+  "zigzag": 21,
+  "pinch-out": 5,
+  "curved": 3,
+  "unconformity": 93
+ },
+ "lateral_links": 29,
+ "links_drawn": 29
+}

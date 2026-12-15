@@ -1,0 +1,64 @@
+code,tms,age_ma,age_text,period_text,stage_text,preservation,source_page
+Ng40,AP11,12.0,"Neogene (middle Miocene, late Serravallian)",Neogene,"middle Miocene, late Serravallian",2,301
+Ng30,AP11,15.0,"Neogene (middle Miocene, late Langhian)",Neogene,"middle Miocene, late Langhian",2,299
+Ng20,AP11,18.0,"Neogene (early Miocene, mid-Burdigalian)",Neogene,"early Miocene, mid-Burdigalian",3,298
+Ng10,AP11,23.0,"Neogene (early Miocene, Aquitanian)",Neogene,"early Miocene, Aquitanian",2,295
+Pg30,AP11,33.0,"Palaeogene (early Oligocene, early Rupelian)",Palaeogene,"early Oligocene, early Rupelian",2,293
+Pg20,AP10,49.0,"Palaeogene (early Eocene, latest Ypresian)",Palaeogene,"early Eocene, latest Ypresian",1,290
+Pg10,AP10,58.0,Palaeogene (late Palaeocene),Palaeogene,late Palaeocene,1,286
+K180,AP9,68.0,Late Cretaceous (mid-Maastrichtian),Late Cretaceous,mid-Maastrichtian,1,282
+K170,AP9,78.0,Late Cretaceous (middle Campanian),Late Cretaceous,middle Campanian,1,280
+K160,AP9,85.0,Late Cretaceous (Santonian),Late Cretaceous,Santonian,2,278
+K150,AP9,88.0,Late Cretaceous (early Coniacian),Late Cretaceous,early Coniacian,2,276
+K140,AP8,93.0,Late Cretaceous (early Turonian),Late Cretaceous,early Turonian,2,273
+K130,AP8,95.0,Late Cretaceous (middle Cenomanian),Late Cretaceous,middle Cenomanian,2,271
+K120,AP8,98.0,Late Cretaceous (early Cenomanian),Late Cretaceous,early Cenomanian,1,265
+K110,AP8,101.0,Early Cretaceous (late Albian),Early Cretaceous,late Albian,1,263
+K100,AP8,106.0,Early Cretaceous (middle Albian),Early Cretaceous,middle Albian,1,259
+K90,AP8,111.0,Early Cretaceous (early Albian),Early Cretaceous,early Albian,2,256
+K80,AP8,116.0,Early Cretaceous (mid-Aptian),Early Cretaceous,mid-Aptian,2,254
+K70,AP8,120.0,Early Cretaceous (early Aptian),Early Cretaceous,early Aptian,1,250
+K60,AP8,123.0,Early Cretaceous (late Barremian),Early Cretaceous,late Barremian,1,249
+K50,AP8,126.0,Early Cretaceous (early Barremian),Early Cretaceous,early Barremian,1,248
+K40,AP8,129.0,Early Cretaceous (late? Hauterivian),Early Cretaceous,late? Hauterivian,1,246
+K30,AP8,136.0,Early Cretaceous (early Valanginian),Early Cretaceous,early Valanginian,1,241
+K20,AP8,138.0,Early Cretaceous (late Berriasian),Early Cretaceous,late Berriasian,1,240
+K10,AP8,143.0,Early Cretaceous (early Berriasian),Early Cretaceous,early Berriasian,1,237
+J110,AP8,147.0,Late Jurassic (middle Tithonian),Late Jurassic,middle Tithonian,2,230
+J100,AP7,150.75,Late Jurassic (late Kimmeridgian),Late Jurassic,late Kimmeridgian,1,228
+J90,AP7,151.25,Late Jurassic (late Kimmeridgian),Late Jurassic,late Kimmeridgian,1,226
+J80,AP7,151.75,Late Jurassic (late Kimmeridgian),Late Jurassic,late Kimmeridgian,1,222
+J70,AP7,152.25,Late Jurassic (late Kimmeridgian),Late Jurassic,late Kimmeridgian,1,220
+J60,AP7,154.0,Late Jurassic (early Kimmeridgian),Late Jurassic,early Kimmeridgian,1,218
+J50,AP7,156.0,Late Jurassic (middle Oxfordian),Late Jurassic,middle Oxfordian,1,216
+J40,AP7,162.0,Middle Jurassic (middle Callovian),Middle Jurassic,middle Callovian,1,210
+J30,AP7,168.0,Middle Jurassic (early Bathonian),Middle Jurassic,early Bathonian,1,207
+J20,AP7,175.0,Middle Jurassic (early Bajocian),Middle Jurassic,early Bajocian,1,205
+J10,AP6,185.0,Early Jurassic (middle Toarcian),Early Jurassic,middle Toarcian,1,199
+Tr80,AP6,215.0,Late Triassic (Norian),Late Triassic,Norian,2,197
+Tr70,AP6,222.0,Late Triassic (Carnian),Late Triassic,Carnian,1,196
+Tr60,AP6,226.0,Late Triassic (Carnian),Late Triassic,Carnian,1,195
+Tr50,AP6,233.0,Middle Triassic (Ladinian),Middle Triassic,Ladinian,1,194
+Tr40,AP6,238.0,Middle Triassic (Anisian),Middle Triassic,Anisian,3,192
+Tr30,AP6,245.0,Early Triassic (mid-Scythian),Early Triassic,mid-Scythian,2,188
+Tr20,AP6,246.0,Early Triassic (Scythian),Early Triassic,Scythian,2,186
+Tr10,AP6,248.0,Early Triassic (Scythian),Early Triassic,Scythian,1,184
+P40,AP6,249.0,Late Permian (latest Tatarian),Late Permian,latest Tatarian,1,183
+P30,AP6,250.0,Late Permian (late Tatarian),Late Permian,late Tatarian,1,179
+P20,AP6,252.5,Late Permian (late Kazanian),Late Permian,late Kazanian,2,174
+P10,AP5,272.0,Early Permian (late Sakmarian),Early Permian,late Sakmarian,2,169
+C10,AP4,333.0,Early Carboniferous (late Visean),Early Carboniferous,late Visean,2,167
+D30,AP4,355.0,Late Devonian (late Famennian),Late Devonian,late Famennian,2,165
+D20,AP3,393.0,Early Devonian (late? Emsian),Early Devonian,late? Emsian,3,163
+D10,AP3,402.0,Early Devonian (late Praghian),Early Devonian,late Praghian,3,161
+S20,AP3,418.0,Late Silurian (late Pridoli),Late Silurian,late Pridoli,3,158
+S10,AP3,440.0,Early Silurian (mid-Aeronian),Early Silurian,mid-Aeronian,1,150
+O40,AP2,453.0,Late Ordovician (late Caradoc),Late Ordovician,late Caradoc,1,148
+O30,AP2,465.0,Middle Ordovician (late Llanvirn),Middle Ordovician,late Llanvirn,1,144
+O20,AP2,487.0,Early Ordovician (late Tremadoc),Early Ordovician,late Tremadoc,2,143
+O10,AP2,494.0,Early Ordovician (early Tremadoc),Early Ordovician,early Tremadoc,2,142
+Cm30,AP2,502.0,Late Cambrian (early Dolgellian),Late Cambrian,early Dolgellian,2,140
+Cm20,AP2,510.0,Middle Cambrian (middle Menevian),Middle Cambrian,middle Menevian,2,134
+Cm10,AP1,540.0,Early Cambrian,Early Cambrian,,2,132
+Pc20,AP1,550.0,"Precambrian, Late Vendian","Precambrian, Late Vendian",,2,130
+Pc10,AP1,570.0,"Precambrian, Vendian","Precambrian, Vendian",,2,127

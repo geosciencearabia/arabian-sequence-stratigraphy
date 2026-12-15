@@ -1,0 +1,16 @@
+code,name,colour,pattern,pattern_description,flat_colour
+LST,Limestone,#A9CFE6,brick,Brick pattern,#8DBFE3
+DOL,Dolomite,#CDB9DC,rhomb,Offset slanted bricks,#B49DDB
+SST,Sandstone,#F8E3A0,dots,Dots,#F3D35B
+SLT,Siltstone,#E9DCBC,dotdash,Dots and short dashes,#D8C58A
+SH,Shale / mudstone,#C4C4C4,dash,Horizontal dashes,#ABABAB
+MRL,Marl,#BFDDC9,marl,Dashes between bricks,#9DCB91
+CHK,Chalk,#F1F4F6,chalk,Open bricks,#E8EDCB
+ANH,Anhydrite / gypsum,#F5CDDC,hatch,Diagonal cross-hatch,#F29BBE
+HAL,Halite / salt,#FBE6EF,cross,Crosses,#D48ACB
+CGL,Conglomerate,#F1C69A,circles,Small circles,#EFA968
+CHT,Chert,#A9B3BD,triangles,Triangles,#67B3A9
+DMT,Diamictite (glacial),#D8D5AE,diamict,Circles and dashes,#B8916A
+PHS,Phosphorite,#E4BDB7,pellets,Filled pellets,#79AD67
+VOL,Volcanic rocks,#EAA195,vee,V marks,#E36F62
+MET,Metamorphic rocks,#CDB9D6,wavy,Wavy lines,#9787AD

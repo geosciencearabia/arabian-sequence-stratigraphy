@@ -1,0 +1,14 @@
+iso3,column_order,area_name,basis,approximate,wkt
+JOR,1,Western and southern Jordan,"Outcrop belt along the Dead Sea rift and south Jordan, with subsurface units",true,"MULTIPOLYGON(((35 29.3,36.1 29.2,36.7 30.6,36.4 32.2,35.7 32.7,35.5 31.6,35.2 30.5,35 29.3)))"
+SYR,2,East Syria and Palmyra,"Eastern subsurface, Palmyra and Euphrates areas",true,"MULTIPOLYGON(((37 33.7,38.8 33.4,40.9 34.4,41.3 36.1,40 36.6,38.6 35.7,37.3 34.9,37 33.7)))"
+IRQ,3,Northern and southern Iraq,"North Iraq outcrop and subsurface, and the South Iraq subsurface",true,"MULTIPOLYGON(((42.4 36.9,44.8 37,45.8 35.2,46.4 33.5,47.8 31.6,48.4 30.1,47.2 29.6,46 30.4,44.2 31.6,43 33.2,42.2 35.3,42.4 36.9)))"
+IRN,4,"Zagros, southwest Iran","Lurestan, Khuzestan and Fars in the Zagros",true,"MULTIPOLYGON(((46.2 34.6,48 34.3,50.6 31.6,53.6 29.6,56.6 27.6,56.1 26.6,53 27,50.6 28.8,48.6 30.3,47.1 32.5,46.2 34.6)))"
+OMN,5,Interior and north Oman,Interior Oman subsurface and the Oman Mountains,true,"MULTIPOLYGON(((55.4 21,55.9 23.8,56.6 24.9,58.6 23.7,59.6 22.4,57.8 19.8,55.6 19.2,55.4 21)))"
+YEM,6,Sab'atayn and Masila basins,Marib-Sab'atayn and Masila basins of central and eastern Yemen,true,"MULTIPOLYGON(((45.4 15.2,45.9 16.3,48 16.4,50.2 15.9,49.6 14.8,47.2 14.5,45.4 15.2)))"
+ARE,7,Abu Dhabi subsurface,"Mainly the Abu Dhabi subsurface, with notes on Dubai and the north",true,"MULTIPOLYGON(((52 24,52.6 22.9,55.1 22.7,55.7 24.3,54.5 24.7,53 24.4,52 24)))"
+QAT,8,Qatar subsurface,Qatar peninsula subsurface,true,"MULTIPOLYGON(((50.8 24.6,51.6 24.6,51.65 26.05,51.2 26.15,50.8 25.5,50.8 24.6)))"
+BHR,9,Not covered by the source,The source gives no correlation entries for Bahrain,true,
+SAU,10,Central Arabia,Interior outcrop belt and subsurface of central Saudi Arabia,true,"MULTIPOLYGON(((44.5 26.6,46.6 27.6,48.6 27,49.1 24,48 21,46 20.5,44.5 22.5,44 24.5,44.5 26.6)))"
+KWT,11,Kuwait subsurface,Kuwait subsurface,true,"MULTIPOLYGON(((46.6 29.1,47.4 29,47.7 28.6,48.35 28.55,48.1 29.4,47.7 30.05,46.6 30,46.6 29.1)))"
+LBN,12,Mount Lebanon,Mount Lebanon outcrop,true,"MULTIPOLYGON(((35.5 33.3,35.9 33.4,36.3 34.4,36 34.6,35.6 34,35.5 33.3)))"
+TUR,13,Southeast Turkey,"Mardin, Derik, Hazro and Hakkari areas",true,"MULTIPOLYGON(((39.5 36.8,42 37,44.3 37.2,44.1 37.9,42.5 38.2,40.5 38.2,39.5 37.6,39.5 36.8)))"

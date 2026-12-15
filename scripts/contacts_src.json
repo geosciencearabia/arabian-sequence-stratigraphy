@@ -1,0 +1,50 @@
+{
+ "_note": "Curated lateral relations and contact shapes, facts only after Sharland et al. (2001). Pages are the book's printed pages. Every shape built from this file is marked approximate: the book states the relation, not its exact geometry. 'contact' is the edge shape drawn where the two units meet in the chart.",
+ "links": [
+  {"iso3": "IRQ", "from": "Yamama Formation", "to": "Zangura Formation", "relation": "equivalent-to", "contact": "zigzag", "pages": "245", "note": "Zangura shelf carbonates are equivalent to the Yamama, showing lateral facies change"},
+  {"iso3": "IRQ", "from": "Zangura Formation", "to": "Sarmord Formation", "relation": "passes-laterally-into", "contact": "zigzag", "pages": "245", "note": "To the northeast the Zangura passes into Lower Sarmord slope facies"},
+  {"iso3": "IRQ", "from": "Sarmord Formation", "to": "Chia Gara Formation", "relation": "passes-laterally-into", "contact": "zigzag", "pages": "245", "note": "Slope facies pass into basinal Chia Gara further north and east"},
+  {"iso3": "IRQ", "from": "Garagu Formation", "to": "Balambo Formation", "relation": "passes-laterally-into", "contact": "zigzag", "pages": "246", "note": "Inner ramp facies pass laterally into basinal Balambo in northeast Iraq"},
+  {"iso3": "IRQ", "from": "Zubair Formation", "to": "Sarmord Formation", "relation": "passes-laterally-into", "contact": "zigzag", "pages": "249", "note": "Zubair deltaics pass laterally into Sarmord marls, then Balambo basinal facies"},
+  {"iso3": "IRQ", "from": "Sarmord Formation", "to": "Balambo Formation", "relation": "passes-laterally-into", "contact": "zigzag", "pages": "249;263", "note": "Slope to basin"},
+  {"iso3": "IRQ", "from": "Qamchuqa Formation", "to": "Sarmord Formation", "relation": "passes-laterally-into", "contact": "zigzag", "pages": "261;263", "note": "Qamchuqa reefal facies pass into Sarmord slope and Balambo basinal sediments"},
+  {"iso3": "IRQ", "from": "Mishrif Formation", "to": "Kometan Formation", "relation": "passes-laterally-into", "contact": "zigzag", "pages": "277", "note": "Basinal Kometan deposited in front of the Mishrif shelf"},
+  {"iso3": "IRQ", "from": "Kometan Formation", "to": "Balambo Formation", "relation": "passes-laterally-into", "contact": "zigzag", "pages": "277", "note": "Kometan passes northeast into the top of the Balambo"},
+  {"iso3": "IRQ", "from": "Najmah Formation", "to": "Naokelekan Formation", "relation": "equivalent-to", "contact": "zigzag", "pages": "211", "note": "Basal Naokelekan basinal facies correlate with the basal Najmah"},
+  {"iso3": "IRQ", "from": "Dammam Formation", "to": "Jaddala Formation", "relation": "passes-laterally-into", "contact": "zigzag", "pages": "290", "note": "Shelf carbonates pass eastwards into basinal Jaddala marls of central Iraq"},
+  {"iso3": "IRQ", "from": "Umm Er Radhuma Formation", "to": "Aaliji Formation", "relation": "equivalent-to", "contact": "zigzag", "pages": "286", "note": "Basal Aaliji is a lateral, deep water equivalent"},
+  {"iso3": "IRN", "from": "Asmari Formation", "to": "Pabdeh Formation", "relation": "progrades-over", "contact": "zigzag", "pages": "293", "note": "Asmari progrades into the Pabdeh basin and is laterally equivalent to it in places"},
+  {"iso3": "IRN", "from": "Gachsaran Formation", "to": "Mishan Formation", "relation": "diachronous-contact", "contact": "curved", "pages": "301", "note": "Mishan is diachronous and transgresses the Gachsaran"},
+  {"iso3": "IRN", "from": "Jahrum Formation", "to": "Pabdeh Formation", "relation": "equivalent-to", "contact": "pinch-out", "pages": "292", "note": "The same flooding surface lies within the Pabdeh or at the base of the Jahrum"},
+  {"iso3": "IRN", "from": "Tarbur Formation", "to": "Gurpi Formation", "relation": "equivalent-to", "contact": "pinch-out", "pages": "284", "note": "The same flooding surface lies within the upper Gurpi and within Tarbur carbonates"},
+  {"iso3": "OMN", "from": "Taqa Formation", "to": "Mughsayl Formation", "relation": "passes-laterally-into", "contact": "zigzag", "pages": "295", "note": "Limestones near the base Taqa pass into shales at the base Mughsayl"},
+  {"iso3": "OMN", "from": "Fiqa Formation", "to": "Muti Formation", "relation": "equivalent-to", "contact": "pinch-out", "pages": "275", "note": "The Laffan Formation, also called the Muti Formation, and the Fiqa"},
+  {"iso3": "OMN", "from": "Dammam Formation", "to": "Seeb Formation", "relation": "equivalent-to", "contact": "zigzag", "pages": "290", "note": "Base Seeb is age-equivalent to the base Dammam"},
+  {"iso3": "YEM", "from": "Harshiyat Formation", "to": "Fartaq Formation", "relation": "passes-laterally-into", "contact": "zigzag", "pages": "257", "note": "Deltaic Harshiyat clastics in the west pass eastwards into Fartaq carbonates"},
+  {"iso3": "ARE", "from": "Mishrif Formation", "to": "Ruwaydha Formation", "relation": "equivalent-to", "contact": "zigzag", "pages": "273;274", "note": "Deep water Ruwaydha limestones or uppermost Mishrif"},
+  {"iso3": "ARE", "from": "Hanifa Formation", "to": "Diyab Formation", "relation": "passes-laterally-into", "contact": "zigzag", "pages": "219", "note": "Basinal mudstones outboard of the Hanifa shelf break"},
+  {"iso3": "ARE", "from": "Jubaila Formation", "to": "Diyab Formation", "relation": "equivalent-to", "contact": "zigzag", "pages": "226", "note": "Arab D is equivalent to the upper Diyab and upper Jubaila"},
+  {"iso3": "ARE", "from": "Hawar Formation", "to": "Kharaib Formation", "relation": "pinches-out-into", "contact": "pinch-out", "pages": "37;38", "note": "K70 lies in Hawar shales in Abu Dhabi; the base Shu'aiba is diachronous"},
+  {"iso3": "SAU", "from": "Shilaif Formation", "to": "Wasia Formation", "relation": "equivalent-to", "contact": "pinch-out", "pages": "272;273", "note": "Basinal Shilaif facies beside the Mishrif carbonates of the Wasia"},
+  {"iso3": "SYR", "from": "Erek Formation", "to": "Soukhne Formation", "relation": "equivalent-to", "contact": "zigzag", "pages": "278", "note": "Base Erek Marl and basal Soukhne hold the same flooding surface"},
+  {"iso3": "SYR", "from": "Hayyan Formation", "to": "Rutbah Formation", "relation": "equivalent-to", "contact": "zigzag", "pages": "261", "note": "Basal Hayyan in Palmyra and upper Rutbah marine shales hold the same flooding surface"},
+  {"iso3": "JOR", "from": "Subeihi Formation", "to": "Kurnub Sandstone", "relation": "equivalent-to", "contact": "zigzag", "pages": "261", "note": "The same flooding surface lies within the Kurnub or the Subeihi"},
+  {"iso3": "JOR", "from": "Iraq Al Amir Formation", "to": "Salit Formation", "relation": "equivalent-to", "contact": "zigzag", "pages": "194", "note": "Base Salit in the northern subsurface and intra-Iraq Al Amir in the western outcrops"}
+ ],
+ "diachronous": [
+  {"iso3": "IRN", "lower": "Pabdeh Formation", "upper": "Asmari Formation", "left_ma": 33.5, "right_ma": 27.0, "contact": "zigzag", "pages": "293",
+   "note": "Asmari progrades over the Pabdeh, so their contact is younger towards the foredeep of southern Iran; slope drawn approximately"}
+ ],
+ "shapes": [
+  {"iso3": "ARE", "unit": "Hawar Formation", "sub": 2, "shape": "pinch-right", "tip": [0.7, 120.0], "pages": "37;38",
+   "note": "Hawar shale thins and pinches out away from the Abu Dhabi intra-shelf basin; position of the tip is approximate"},
+  {"iso3": "ARE", "unit": "Kharaib Formation", "sub": 2, "top_ma": 119.5, "pages": "37;38", "note": "Where the Hawar is absent, the Kharaib is overlain directly by the Shu'aiba"}
+ ],
+ "lane_order": {
+  "IRQ": ["Qamchuqa Formation", "Garagu Formation", "Zangura Formation", "Sarmord Formation", "Chia Gara Formation", "Kometan Formation", "Balambo Formation"],
+  "OMN": ["Taqa Formation", "Mughsayl Formation"],
+  "YEM": ["Harshiyat Formation", "Fartaq Formation"],
+  "ARE": ["Hanifa Formation", "Jubaila Formation", "Diyab Formation", "Mishrif Formation", "Ruwaydha Formation"],
+  "JOR": ["Subeihi Formation", "Kurnub Sandstone"]
+ }
+}

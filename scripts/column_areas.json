@@ -1,0 +1,18 @@
+{
+ "_note": "Approximate areas that each country column represents, drawn by hand from the regions the book names for the units in that column. Longitude, latitude (EPSG:4326). Not survey boundaries.",
+ "columns": [
+  {"iso3":"JOR","order":1,"area":"Western and southern Jordan","basis":"Outcrop belt along the Dead Sea rift and south Jordan, with subsurface units","ring":[[35.0,29.3],[36.1,29.2],[36.7,30.6],[36.4,32.2],[35.7,32.7],[35.5,31.6],[35.2,30.5]]},
+  {"iso3":"SYR","order":2,"area":"East Syria and Palmyra","basis":"Eastern subsurface, Palmyra and Euphrates areas","ring":[[37.0,33.7],[38.8,33.4],[40.9,34.4],[41.3,36.1],[40.0,36.6],[38.6,35.7],[37.3,34.9]]},
+  {"iso3":"IRQ","order":3,"area":"Northern and southern Iraq","basis":"North Iraq outcrop and subsurface, and the South Iraq subsurface","ring":[[42.4,36.9],[44.8,37.0],[45.8,35.2],[46.4,33.5],[47.8,31.6],[48.4,30.1],[47.2,29.6],[46.0,30.4],[44.2,31.6],[43.0,33.2],[42.2,35.3]]},
+  {"iso3":"IRN","order":4,"area":"Zagros, southwest Iran","basis":"Lurestan, Khuzestan and Fars in the Zagros","ring":[[46.2,34.6],[48.0,34.3],[50.6,31.6],[53.6,29.6],[56.6,27.6],[56.1,26.6],[53.0,27.0],[50.6,28.8],[48.6,30.3],[47.1,32.5]]},
+  {"iso3":"OMN","order":5,"area":"Interior and north Oman","basis":"Interior Oman subsurface and the Oman Mountains","ring":[[55.4,21.0],[55.9,23.8],[56.6,24.9],[58.6,23.7],[59.6,22.4],[57.8,19.8],[55.6,19.2]]},
+  {"iso3":"YEM","order":6,"area":"Sab'atayn and Masila basins","basis":"Marib-Sab'atayn and Masila basins of central and eastern Yemen","ring":[[45.4,15.2],[45.9,16.3],[48.0,16.4],[50.2,15.9],[49.6,14.8],[47.2,14.5]]},
+  {"iso3":"ARE","order":7,"area":"Abu Dhabi subsurface","basis":"Mainly the Abu Dhabi subsurface, with notes on Dubai and the north","ring":[[52.0,24.0],[52.6,22.9],[55.1,22.7],[55.7,24.3],[54.5,24.7],[53.0,24.4]]},
+  {"iso3":"QAT","order":8,"area":"Qatar subsurface","basis":"Qatar peninsula subsurface","ring":[[50.8,24.6],[51.6,24.6],[51.65,26.05],[51.2,26.15],[50.8,25.5]]},
+  {"iso3":"BHR","order":9,"area":"Not covered by the source","basis":"The source gives no correlation entries for Bahrain","ring":null},
+  {"iso3":"SAU","order":10,"area":"Central Arabia","basis":"Interior outcrop belt and subsurface of central Saudi Arabia","ring":[[44.5,26.6],[46.6,27.6],[48.6,27.0],[49.1,24.0],[48.0,21.0],[46.0,20.5],[44.5,22.5],[44.0,24.5]]},
+  {"iso3":"KWT","order":11,"area":"Kuwait subsurface","basis":"Kuwait subsurface","ring":[[46.6,29.1],[47.4,29.0],[47.7,28.6],[48.35,28.55],[48.1,29.4],[47.7,30.05],[46.6,30.0]]},
+  {"iso3":"LBN","order":12,"area":"Mount Lebanon","basis":"Mount Lebanon outcrop","ring":[[35.5,33.3],[35.9,33.4],[36.3,34.4],[36.0,34.6],[35.6,34.0]]},
+  {"iso3":"TUR","order":13,"area":"Southeast Turkey","basis":"Mardin, Derik, Hazro and Hakkari areas","ring":[[39.5,36.8],[42.0,37.0],[44.3,37.2],[44.1,37.9],[42.5,38.2],[40.5,38.2],[39.5,37.6]]}
+ ]
+}

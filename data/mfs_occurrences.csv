@@ -1,0 +1,622 @@
+id,mfs_code,country_iso3,formation_id,status,position,area_label,source_page
+1,Pc10,TUR,367,present,top,SE Turkey,127
+2,Pc10,JOR,317,present,top,,127
+3,Pc10,IRN,257,present,base,,127
+4,Pc10,SAU,1,present,within,,127
+5,Pc10,QAT,,absent,,,127
+6,Pc10,ARE,99,absent,lower,,127
+7,Pc10,OMN,140,present,middle,,127
+8,Pc10,OMN,141,present,upper,Oman Mtns,127
+9,Pc10,YEM,183,present,base,,127
+10,Pc20,JOR,,absent,,,130
+11,Pc20,TUR,368,present,base,SE Turkey,130
+12,Pc20,IRN,257,present,within,N.Iran,130
+13,Pc20,SAU,2,present,lower,,130
+14,Pc20,QAT,,absent,,,130
+15,Pc20,ARE,99,absent,lower,,130
+16,Pc20,OMN,143,present,lower,,130
+17,Pc20,YEM,184,present,lower,S. Yemen,130
+18,Cm10,TUR,368,present,within,SE Turkey,132
+19,Cm10,IRN,257,present,upper,,132
+20,Cm10,SAU,2,present,middle,,132
+21,Cm10,OMN,145,present,lower,,132
+22,Cm20,SYR,288,present,base,W Syria,134
+23,Cm20,TUR,370,present,base,SE Turkey,134
+24,Cm20,TUR,371,present,base,SE Turkey,134
+25,Cm20,TUR,369,present,upper,SE Turkey,134
+26,Cm20,IRN,258,present,lower,,134
+27,Cm20,SAU,3,uncertain,base,,134
+28,Cm30,SYR,288,present,base,W Syria,140
+29,Cm30,TUR,370,present,base,SE Turkey,140
+30,Cm30,TUR,371,present,base,SE Turkey,140
+31,Cm30,JOR,,absent,,,140
+32,Cm30,IRN,258,present,upper,,140
+33,Cm30,OMN,147,present,lower,,140
+34,O10,SYR,289,present,base,,142
+35,O10,TUR,371,present,lower,SE Turkey,142
+36,O10,JOR,320,present,base,,142
+37,O10,IRN,259,present,lower,,142
+38,O10,IRN,260,present,within,,142
+39,O10,SAU,3,present,within,,142
+40,O10,OMN,147,present,lower,,142
+41,O20,SYR,289,present,within,W Syria,143
+42,O20,TUR,371,present,middle,SE Turkey,143
+43,O20,JOR,321,present,base,,143
+44,O20,IRN,261,present,base,,143
+45,O20,SAU,3,present,lower,,143
+46,O20,OMN,147,uncertain,middle,,143
+47,O20,OMN,148,uncertain,lower,,143
+48,O30,SYR,290,present,base,,144
+49,O30,JOR,322,present,middle,,144
+50,O30,IRQ,202,present,within,N. Iraq,144
+51,O30,IRN,261,present,lower,,144
+52,O30,SAU,4,present,base,,144
+53,O30,QAT,,uncertain,,,144
+54,O30,OMN,150,present,base,,144
+55,O30,OMN,148,present,middle,,144
+56,O40,SYR,291,present,base,,148
+57,O40,TUR,372,present,base,SE Turkey,148
+58,O40,JOR,324,present,base,,148
+59,O40,IRQ,202,present,upper,,148
+60,O40,SAU,4,present,base,,148
+61,O40,OMN,151,present,lower,,148
+62,O40,OMN,148,present,middle,,148
+63,S10,TUR,373,present,lower,SE Turkey,150
+64,S10,SYR,292,present,base,E Syria,150
+65,S10,JOR,325,present,within,,150
+66,S10,IRQ,203,present,base,,150
+67,S10,IRN,262,present,within,,150
+68,S10,SAU,6,present,base,,150
+69,S10,QAT,69,present,base,,150
+70,S10,OMN,152,present,base,,150
+71,S20,TUR,374,present,base,SE Turkey,158
+72,S20,JOR,326,uncertain,top,,158
+73,S20,SAU,7,present,base,,158
+74,S20,QAT,70,present,base,,158
+75,D10,IRQ,,uncertain,,,161
+76,D10,KWT,36,uncertain,lower,,161
+77,D10,SAU,8,present,lower,,161
+78,D10,OMN,153,uncertain,lower,,161
+79,D20,IRN,263,present,within,,163
+80,D20,KWT,36,uncertain,lower,,163
+81,D20,SAU,8,present,within,,163
+82,D20,OMN,153,present,upper,,163
+83,D30,TUR,376,present,base,SE Turkey,165
+84,D30,SYR,293,present,base,E Syria,165
+85,D30,IRQ,204,present,base,,165
+86,D30,IRN,264,uncertain,within,,165
+87,D30,SAU,9,present,top,,165
+88,D30,ARE,,uncertain,within,,165
+89,C10,TUR,376,uncertain,within,SE Turkey,167
+90,C10,SYR,294,present,within,E Syria,167
+91,C10,SAU,10,present,within,,167
+92,P10,SYR,,uncertain,base,,169
+93,P10,IRQ,,uncertain,within,,169
+94,P10,IRQ,205,uncertain,within,,169
+95,P10,IRN,265,uncertain,lower,,169
+96,P10,SAU,11,uncertain,within,,169
+97,P10,ARE,100,uncertain,lower,,169
+98,P10,OMN,155,present,base,,169
+99,P20,SYR,295,present,base,W Syria,174
+100,P20,TUR,377,present,base,SE Turkey,174
+101,P20,SYR,295,present,base,E Syria,174
+102,P20,JOR,327,uncertain,within,,174
+103,P20,IRQ,206,present,lower,,174
+104,P20,IRN,266,present,lower,,174
+105,P20,SAU,12,absent,lower,,174
+106,P20,ARE,101,present,within,,174
+107,P20,OMN,157,present,lower,,174
+108,P20,OMN,156,present,within,,174
+109,P30,TUR,378,present,base,SE Turkey,179
+110,P30,SYR,295,present,middle,,179
+111,P30,IRQ,206,present,base,,179
+112,P30,IRN,266,present,base,,179
+113,P30,KWT,37,present,base,,179
+114,P30,SAU,12,present,base,,179
+115,P30,QAT,71,present,base,,179
+116,P30,ARE,101,present,base,,179
+117,P30,OMN,157,present,middle,,179
+118,P30,OMN,156,present,upper,,179
+119,P40,IRQ,206,present,upper,,183
+120,P40,SYR,295,present,upper,,183
+121,P40,IRN,266,present,upper,,183
+122,P40,KWT,37,present,middle,,183
+123,P40,SAU,12,present,base,,183
+124,P40,QAT,71,present,upper,,183
+125,P40,ARE,,present,,,183
+126,P40,OMN,157,present,middle,,183
+127,Tr10,SYR,296,present,base,W Syria,184
+128,Tr10,TUR,378,uncertain,top,SE Turkey,184
+129,Tr10,SYR,296,present,base,,184
+130,Tr10,JOR,329,present,base,,184
+131,Tr10,JOR,328,present,base,,184
+132,Tr10,IRQ,206,present,top,,184
+133,Tr10,IRN,267,present,base,,184
+134,Tr10,KWT,38,uncertain,base,,184
+135,Tr10,SAU,12,present,top,,184
+136,Tr10,ARE,101,present,base,,184
+137,Tr10,OMN,157,uncertain,top,,184
+138,Tr20,JOR,329,present,base,,186
+139,Tr20,JOR,330,present,base,,186
+140,Tr20,SYR,296,present,within,,186
+141,Tr20,IRQ,206,present,top,,186
+142,Tr20,IRN,267,uncertain,lower,,186
+143,Tr20,SAU,12,present,within,,186
+144,Tr20,ARE,101,present,upper,,186
+145,Tr20,OMN,158,present,base,,186
+146,Tr30,SYR,296,present,within,,188
+147,Tr30,TUR,379,present,base,SE Turkey,188
+148,Tr30,JOR,329,present,middle,,188
+149,Tr30,JOR,331,present,base,,188
+150,Tr30,IRQ,207,present,base,,188
+151,Tr30,IRN,267,uncertain,upper,,188
+152,Tr30,QAT,72,present,within,,188
+153,Tr30,SAU,13,uncertain,upper,,188
+154,Tr30,ARE,102,uncertain,upper,,188
+155,Tr30,OMN,158,uncertain,lower,,188
+156,Tr40,TUR,379,uncertain,top,SE Turkey,192
+157,Tr40,JOR,332,present,within,,192
+158,Tr40,SYR,297,present,base,,192
+159,Tr40,IRQ,208,present,base,,192
+160,Tr50,SYR,297,uncertain,within,,194
+161,Tr50,TUR,380,present,within,SE Turkey,194
+162,Tr50,JOR,334,present,base,,194
+163,Tr50,JOR,333,present,within,,194
+164,Tr50,IRQ,208,present,top,,194
+165,Tr50,IRN,268,uncertain,within,,194
+166,Tr50,SAU,14,uncertain,within,,194
+167,Tr50,QAT,73,uncertain,lower,,194
+168,Tr50,ARE,103,uncertain,lower,,194
+169,Tr50,OMN,159,uncertain,base,,194
+170,Tr60,TUR,381,present,base,SE Turkey,195
+171,Tr60,SYR,298,present,base,,195
+172,Tr60,JOR,334,present,upper,,195
+173,Tr60,IRQ,209,present,base,,195
+174,Tr60,IRN,268,present,within,,195
+175,Tr60,SAU,14,present,within,,195
+176,Tr60,QAT,73,present,middle,,195
+177,Tr60,ARE,103,present,middle,,195
+178,Tr60,OMN,159,present,middle,,195
+179,Tr70,TUR,381,present,base,SE Turkey,196
+180,Tr70,SYR,298,absent,within,E Syria,196
+181,Tr70,JOR,335,present,within,,196
+182,Tr70,IRQ,209,present,upper,,196
+183,Tr70,IRN,268,present,within,,196
+184,Tr70,ARE,103,present,within,,196
+185,Tr70,OMN,159,uncertain,top,,196
+186,Tr80,TUR,381,present,base,SE Turkey,197
+187,Tr80,SYR,299,present,base,E Syria,197
+188,Tr80,JOR,335,present,upper,,197
+189,Tr80,IRQ,210,present,base,,197
+190,Tr80,IRQ,211,present,base,,197
+191,Tr80,IRN,268,present,base,,197
+192,Tr80,KWT,40,present,middle,,197
+193,Tr80,ARE,104,uncertain,lower,,197
+194,J10,LBN,,uncertain,,,199
+195,J10,SYR,300,present,within,W Syria,199
+196,J10,TUR,382,present,base,SE Turkey,199
+197,J10,SYR,301,present,base,E Syria,199
+198,J10,SYR,300,present,base,E Syria,199
+199,J10,JOR,336,uncertain,base,,199
+200,J10,IRQ,213,present,base,,199
+201,J10,IRQ,212,present,within,,199
+202,J10,IRN,270,uncertain,base,,199
+203,J10,IRN,271,uncertain,base,,199
+204,J10,KWT,41,present,base,,199
+205,J10,SAU,16,present,lower,,199
+206,J10,ARE,104,uncertain,upper,,199
+207,J10,ARE,107,uncertain,lower,,199
+208,J10,OMN,160,present,upper,,199
+209,J10,OMN,161,present,lower,,199
+210,J20,LBN,356,present,base,,205
+211,J20,JOR,337,uncertain,base,,205
+212,J20,IRQ,214,present,base,,205
+213,J20,IRN,270,present,within,,205
+214,J20,IRN,271,present,within,,205
+215,J20,KWT,42,present,within,,205
+216,J20,SAU,17,present,lower,,205
+217,J20,QAT,75,present,lower,,205
+218,J20,ARE,105,present,lower,,205
+219,J20,ARE,106,present,lower,,205
+220,J20,ARE,107,present,within,,205
+221,J20,OMN,162,present,base,,205
+222,J30,LBN,356,present,lower,,207
+223,J30,SYR,301,present,base,W Syria,207
+224,J30,JOR,338,present,base,,207
+225,J30,IRQ,215,present,base,,207
+226,J30,IRQ,214,present,within,,207
+227,J30,IRN,270,present,within,,207
+228,J30,KWT,43,present,lower,,207
+229,J30,SAU,17,present,middle,,207
+230,J30,QAT,76,present,lower,,207
+231,J30,ARE,108,present,lower,,207
+232,J30,ARE,107,present,within,,207
+233,J30,OMN,162,present,middle,,207
+234,J40,LBN,356,present,lower,,210
+235,J40,SYR,301,present,within,W Syria,210
+236,J40,JOR,339,present,base,,210
+237,J40,JOR,340,present,base,,210
+238,J40,TUR,383,present,base,SE Turkey,210
+239,J40,SYR,302,present,base,E Syria,210
+240,J40,IRQ,216,present,base,,210
+241,J40,IRQ,217,present,within,,210
+242,J40,IRN,270,present,within,,210
+243,J40,KWT,43,present,top,,210
+244,J40,KWT,44,present,base,,210
+245,J40,SAU,17,present,upper,,210
+246,J40,QAT,76,present,base,,210
+247,J40,ARE,108,present,base,,210
+248,J40,OMN,162,uncertain,upper,,210
+249,J40,OMN,163,uncertain,base,,210
+250,J40,OMN,161,uncertain,within,,210
+251,J40,YEM,185,present,base,,210
+252,J50,LBN,356,present,base,,216
+253,J50,JOR,339,present,top,,216
+254,J50,JOR,340,present,top,,216
+255,J50,IRQ,216,present,upper,,216
+256,J50,IRQ,217,present,upper,,216
+257,J50,KWT,44,present,lower,,216
+258,J50,IRN,270,present,within,,216
+259,J50,SAU,19,present,lower,,216
+260,J50,QAT,77,present,lower,,216
+261,J50,ARE,110,present,lower,,216
+262,J50,ARE,109,present,lower,,216
+263,J50,OMN,164,present,base,,216
+264,J50,YEM,186,present,lower,,216
+265,J60,LBN,356,present,middle,,218
+266,J60,JOR,340,present,top,,218
+267,J60,IRQ,217,present,top,,218
+268,J60,IRQ,216,present,top,,218
+269,J60,IRN,270,present,within,,218
+270,J60,KWT,44,present,base,,218
+271,J60,SAU,19,present,upper,,218
+272,J60,QAT,77,present,upper,,218
+273,J60,ARE,110,present,upper,,218
+274,J70,LBN,356,present,top,,220
+275,J70,JOR,,absent,,,220
+276,J70,IRN,270,present,upper,,220
+277,J70,IRQ,217,uncertain,top,,220
+278,J70,IRQ,216,uncertain,top,,220
+279,J70,KWT,44,present,upper,,220
+280,J70,SAU,20,present,lower,,220
+281,J70,QAT,78,present,upper,,220
+282,J70,ARE,111,present,upper,,220
+283,J70,ARE,109,present,upper,,220
+284,J70,OMN,165,present,base,,220
+285,J70,YEM,186,present,upper,,220
+286,J80,LBN,356,present,top,,222
+287,J80,JOR,,absent,,,222
+288,J80,IRQ,218,present,within,,222
+289,J80,IRQ,219,present,within,,222
+290,J80,KWT,45,present,base,,222
+291,J80,QAT,79,present,base,,222
+292,J80,SAU,21,present,base,,222
+293,J80,ARE,112,present,base,,222
+294,J80,YEM,186,present,upper,,222
+295,J90,LBN,356,present,top,,226
+296,J90,JOR,,absent,,,226
+297,J90,IRQ,218,uncertain,within,,226
+298,J90,IRQ,219,uncertain,within,,226
+299,J90,KWT,45,present,base,,226
+300,J90,QAT,79,present,base,,226
+301,J90,SAU,21,present,base,,226
+302,J90,ARE,112,present,base,,226
+303,J90,YEM,186,present,upper,,226
+304,J100,LBN,356,present,upper,,228
+305,J100,JOR,,absent,,,228
+306,J100,IRQ,218,uncertain,within,,228
+307,J100,IRQ,219,uncertain,within,,228
+308,J100,KWT,45,present,within,,228
+309,J100,QAT,79,present,base,,228
+310,J100,SAU,21,present,base,,228
+311,J100,ARE,112,present,base,,228
+312,J100,YEM,186,present,upper,,228
+313,J110,LBN,358,uncertain,within,,230
+314,J110,JOR,,absent,,,230
+315,J110,IRQ,220,present,base,N.Iraq,230
+316,J110,KWT,47,present,base,,230
+317,J110,IRN,272,absent,within,,230
+318,J110,SAU,22,absent,within,,230
+319,J110,QAT,80,absent,upper,,230
+320,J110,ARE,113,absent,base,,230
+321,J110,YEM,188,uncertain,lower,,230
+322,J110,YEM,187,uncertain,upper,,230
+323,K10,LBN,,absent,,Levant,237
+324,K10,IRQ,221,present,within,,237
+325,K10,IRQ,222,present,upper,,237
+326,K10,IRN,274,uncertain,lower,,237
+327,K10,IRN,273,uncertain,base,,237
+328,K10,KWT,47,present,upper,,237
+329,K10,SAU,23,present,lower,,237
+330,K10,QAT,81,present,lower,,237
+331,K10,ARE,114,present,base,,237
+332,K10,ARE,115,present,base,,237
+333,K10,OMN,166,present,base,,237
+334,K10,YEM,188,present,lower,,237
+335,K20,LBN,,absent,,Levant,240
+336,K20,IRQ,220,present,upper,N.Iraq,240
+337,K20,IRQ,228,present,lower,N.Iraq,240
+338,K20,IRQ,225,present,base,C.Iraq,240
+339,K20,IRQ,223,present,lower,S.Iraq,240
+340,K20,IRN,274,present,middle,,240
+341,K20,IRN,273,present,lower,,240
+342,K20,KWT,48,present,middle,,240
+343,K20,SAU,23,uncertain,lower,,240
+344,K20,ARE,114,present,base,,240
+345,K20,OMN,167,present,base,,240
+346,K20,YEM,188,present,top,,240
+347,K30,LBN,,absent,,Levant,241
+348,K30,IRQ,226,uncertain,within,,241
+349,K30,IRQ,227,uncertain,base,,241
+350,K30,IRN,274,present,upper,,241
+351,K30,IRN,273,present,within,,241
+352,K30,KWT,49,present,within,,241
+353,K30,SAU,24,present,middle,,241
+354,K30,ARE,114,present,base,,241
+355,K30,OMN,167,present,middle,,241
+356,K30,YEM,189,present,within,,241
+357,K40,LBN,,absent,,,246
+358,K40,JOR,,absent,,,246
+359,K40,IRQ,229,present,lower,,246
+360,K40,IRQ,228,present,lower,,246
+361,K40,IRQ,227,present,within,,246
+362,K40,IRN,274,present,within,,246
+363,K40,IRN,275,present,base,,246
+364,K40,KWT,50,present,lower,,246
+365,K40,SAU,25,present,base,,246
+366,K40,ARE,117,present,base,,246
+367,K40,OMN,169,present,base,,246
+368,K40,YEM,190,present,within,,246
+369,K50,LBN,359,present,base,,248
+370,K50,SYR,303,present,base,,248
+371,K50,JOR,,absent,,,248
+372,K50,IRQ,229,present,within,,248
+373,K50,IRQ,228,present,within,,248
+374,K50,IRQ,227,present,base,,248
+375,K50,IRQ,230,present,base,,248
+376,K50,IRN,275,present,lower,,248
+377,K50,KWT,50,present,lower,,248
+378,K50,SAU,25,uncertain,upper,,248
+379,K50,ARE,118,present,base,,248
+380,K50,OMN,169,present,top,,248
+381,K50,YEM,190,present,upper,,248
+382,K60,LBN,359,present,base,,249
+383,K60,JOR,,absent,,,249
+384,K60,SYR,303,present,within,,249
+385,K60,IRQ,229,present,upper,,249
+386,K60,IRQ,228,present,upper,,249
+387,K60,IRQ,230,present,top,,249
+388,K60,IRQ,227,present,lower,,249
+389,K60,IRN,275,present,within,,249
+390,K60,KWT,50,present,middle,,249
+391,K60,SAU,26,uncertain,within,,249
+392,K60,QAT,84,present,lower,,249
+393,K60,ARE,119,present,lower,,249
+394,K60,OMN,170,present,lower,,249
+395,K60,YEM,191,present,lower,,249
+396,K70,LBN,360,present,base,,250
+397,K70,JOR,341,present,within,,250
+398,K70,SYR,,present,,W Syria,250
+399,K70,IRQ,231,present,base,,250
+400,K70,IRQ,230,present,base,,250
+401,K70,IRQ,227,present,middle,,250
+402,K70,IRN,276,present,base,,250
+403,K70,KWT,51,present,base,,250
+404,K70,SAU,27,present,base,,250
+405,K70,QAT,85,present,upper,,250
+406,K70,ARE,120,present,upper,,250
+407,K70,OMN,170,present,top,,250
+408,K70,YEM,191,present,lower,,250
+409,K80,LBN,361,present,base,,254
+410,K80,JOR,341,present,within,,254
+411,K80,SYR,,present,,E.Syria,254
+412,K80,IRQ,231,absent,within,,254
+413,K80,IRQ,230,absent,middle,,254
+414,K80,IRQ,228,absent,within,,254
+415,K80,IRQ,227,absent,top,,254
+416,K80,IRN,276,present,middle,,254
+417,K80,KWT,51,present,middle,,254
+418,K80,ARE,121,present,within,,254
+419,K80,OMN,171,present,lower,,254
+420,K80,YEM,191,uncertain,upper,,254
+421,K90,TUR,384,present,base,SE Turkey,256
+422,K90,LBN,362,present,within,,256
+423,K90,JOR,342,absent,base,,256
+424,K90,SYR,,present,,W.Syria,256
+425,K90,SYR,305,present,base,NE Syria,256
+426,K90,SYR,304,present,middle,SE Syria,256
+427,K90,IRQ,232,absent,lower,,256
+428,K90,IRQ,230,absent,middle,,256
+429,K90,IRQ,227,absent,lower,,256
+430,K90,IRQ,228,absent,upper,,256
+431,K90,IRN,277,present,base,,256
+432,K90,KWT,,absent,,,256
+433,K90,SAU,28,uncertain,base,,256
+434,K90,QAT,87,present,base,,256
+435,K90,ARE,122,present,base,,256
+436,K90,OMN,172,present,base,,256
+437,K90,YEM,192,present,base,,256
+438,K90,YEM,193,present,base,,256
+439,K100,TUR,384,present,within,SE Turkey,259
+440,K100,LBN,363,present,base,,259
+441,K100,JOR,341,present,within,,259
+442,K100,JOR,342,present,within,,259
+443,K100,SYR,304,present,upper,SE.Syria,259
+444,K100,SYR,305,present,base,,259
+445,K100,IRQ,232,uncertain,within,,259
+446,K100,IRQ,230,uncertain,base,,259
+447,K100,IRQ,227,uncertain,middle,,259
+448,K100,IRN,277,present,within,,259
+449,K100,KWT,52,present,middle,,259
+450,K100,SAU,28,present,middle,,259
+451,K100,ARE,122,present,base,,259
+452,K100,OMN,172,present,middle,,259
+453,K100,YEM,192,present,middle,,259
+454,K100,YEM,193,present,within,,259
+455,K110,TUR,384,present,within,SE Turkey,263
+456,K110,LBN,364,present,base,,263
+457,K110,JOR,343,present,base,,263
+458,K110,SYR,305,present,top,E Syria,263
+459,K110,IRQ,233,uncertain,base,,263
+460,K110,IRQ,230,uncertain,top,,263
+461,K110,IRQ,227,uncertain,upper,,263
+462,K110,IRN,278,present,base,,263
+463,K110,KWT,53,present,base,,263
+464,K110,SAU,28,present,base,,263
+465,K110,QAT,88,present,base,,263
+466,K110,ARE,123,present,within,,263
+467,K110,OMN,173,present,base,,263
+468,K110,YEM,192,present,middle,,263
+469,K110,YEM,193,present,within,,263
+470,K120,TUR,385,present,base,SE Turkey,265
+471,K120,LBN,364,present,middle,,265
+472,K120,JOR,344,present,within,,265
+473,K120,SYR,306,present,base,W.Syria,265
+474,K120,SYR,306,present,within,E.Syria,265
+475,K120,IRQ,235,present,base,,265
+476,K120,IRQ,227,present,upper,,265
+477,K120,IRN,278,present,within,,265
+478,K120,KWT,55,present,base,,265
+479,K120,SAU,29,present,base,,265
+480,K120,QAT,89,present,base,,265
+481,K120,ARE,124,present,base,,265
+482,K120,OMN,173,present,base,,265
+483,K120,YEM,193,present,upper,,265
+484,K120,YEM,192,present,upper,,265
+485,K130,TUR,385,present,within,SE Turkey,271
+486,K130,LBN,364,present,middle,,271
+487,K130,SYR,306,uncertain,top,,271
+488,K130,JOR,345,present,within,,271
+489,K130,IRQ,236,present,base,,271
+490,K130,IRQ,227,present,upper,,271
+491,K130,IRN,278,present,within,,271
+492,K130,KWT,56,present,middle,,271
+493,K130,SAU,28,present,base,,271
+494,K130,ARE,125,present,middle,,271
+495,K130,ARE,124,present,within,,271
+496,K130,OMN,173,present,base,,271
+497,K130,YEM,193,uncertain,upper,,271
+498,K140,TUR,385,present,top,SE.Turkey,273
+499,K140,LBN,365,present,base,,273
+500,K140,JOR,346,present,base,,273
+501,K140,SYR,307,present,base,,273
+502,K140,IRQ,238,present,within,,273
+503,K140,IRQ,240,present,base,,273
+504,K140,IRQ,237,present,base,,273
+505,K140,IRN,278,present,upper,,273
+506,K140,KWT,57,present,upper,,273
+507,K140,SAU,28,present,within,,273
+508,K140,ARE,127,present,middle,,273
+509,K140,ARE,126,present,upper,,273
+510,K140,OMN,173,present,within,,273
+511,K140,YEM,193,present,upper,,273
+512,K150,TUR,,absent,,SE Turkey,276
+513,K150,LBN,366,present,base,,276
+514,K150,JOR,348,present,within,,276
+515,K150,SYR,308,present,base,,276
+516,K150,IRQ,239,present,base,,276
+517,K150,IRQ,240,present,within,,276
+518,K150,IRN,279,present,base,,276
+519,K150,KWT,58,present,base,,276
+520,K150,SAU,30,present,base,,276
+521,K150,QAT,91,present,base,,276
+522,K150,ARE,128,present,base,,276
+523,K150,OMN,174,present,base,,276
+524,K150,OMN,175,present,base,,276
+525,K150,YEM,194,uncertain,within,,276
+526,K160,TUR,386,present,upper,SE Turkey,278
+527,K160,JOR,348,present,within,,278
+528,K160,SYR,309,present,base,NE Syria,278
+529,K160,SYR,310,present,base,SE Syria,278
+530,K160,IRQ,242,present,base,,278
+531,K160,IRQ,240,present,upper,,278
+532,K160,IRN,279,present,top,,278
+533,K160,IRN,280,present,base,,278
+534,K160,KWT,60,present,base,,278
+535,K160,SAU,30,present,middle,,278
+536,K160,QAT,92,present,within,,278
+537,K160,ARE,129,present,within,,278
+538,K160,ARE,130,present,base,,278
+539,K160,OMN,175,present,base,,278
+540,K170,TUR,387,present,base,SE Turkey,280
+541,K170,SYR,310,present,within,,280
+542,K170,JOR,349,present,within,,280
+543,K170,IRQ,244,present,lower,,280
+544,K170,IRQ,243,present,base,,280
+545,K170,IRN,281,present,base,,280
+546,K170,KWT,61,present,base,,280
+547,K170,SAU,30,present,within,,280
+548,K170,ARE,131,present,base,,280
+549,K170,OMN,175,present,base,,280
+550,K170,YEM,194,present,lower,,280
+551,K180,TUR,388,present,upper,SE Turkey,282
+552,K180,TUR,389,present,within,SE Turkey,282
+553,K180,SYR,311,present,upper,,282
+554,K180,JOR,350,present,base,,282
+555,K180,JOR,351,present,within,,282
+556,K180,IRQ,245,present,base,,282
+557,K180,IRQ,244,present,base,,282
+558,K180,IRN,281,present,upper,,282
+559,K180,IRN,282,present,within,,282
+560,K180,KWT,62,present,middle,,282
+561,K180,SAU,30,present,base,,282
+562,K180,ARE,131,present,upper,,282
+563,K180,ARE,132,present,upper,,282
+564,K180,OMN,176,present,upper,,282
+565,K180,YEM,195,present,middle,,282
+566,Pg20,SYR,312,present,base,E Syria,290
+567,Pg20,JOR,353,present,base,,290
+568,Pg20,IRQ,248,present,base,,290
+569,Pg20,IRQ,249,present,base,,290
+570,Pg20,IRN,283,present,within,,290
+571,Pg20,IRN,284,present,base,,290
+572,Pg20,KWT,65,present,lower,,290
+573,Pg20,SAU,33,present,base,,290
+574,Pg20,QAT,97,present,base,,290
+575,Pg20,ARE,135,present,base,,290
+576,Pg20,OMN,180,present,base,,290
+577,Pg20,OMN,179,present,base,,290
+578,Pg20,YEM,198,present,lower,,290
+579,Pg30,SYR,313,present,base,E Syria,293
+580,Pg30,JOR,354,uncertain,within,,293
+581,Pg30,IRQ,250,present,base,,293
+582,Pg30,IRN,285,present,base,,293
+583,Pg30,IRN,283,present,within,,293
+584,Pg30,ARE,136,present,base,,293
+585,Pg30,OMN,181,present,base,,293
+586,Pg30,OMN,182,present,base,,293
+587,Pg30,YEM,199,present,base,,293
+588,Ng10,SYR,314,present,base,E Syria,295
+589,Ng10,IRQ,252,present,base,,295
+590,Ng10,IRQ,251,present,base,,295
+591,Ng10,IRN,285,present,base,,295
+592,Ng10,KWT,66,uncertain,base,,295
+593,Ng10,SAU,34,present,base,,295
+594,Ng10,ARE,137,uncertain,base,,295
+595,Ng10,OMN,,present,,,295
+596,Ng10,YEM,199,present,within,,295
+597,Ng10,YEM,200,present,base,,295
+598,Ng20,IRN,285,present,upper,,298
+599,Ng20,OMN,181,present,within,,298
+600,Ng20,OMN,182,present,within,,298
+601,Ng20,SAU,35,uncertain,base,,298
+602,Ng20,QAT,98,present,within,,298
+603,Ng20,ARE,138,present,within,,298
+604,Ng30,SYR,315,present,base,E Syria,299
+605,Ng30,JOR,355,present,upper,,299
+606,Ng30,IRQ,253,present,base,,299
+607,Ng30,IRQ,254,present,base,,299
+608,Ng30,IRN,285,present,top,,299
+609,Ng30,KWT,,absent,,,299
+610,Ng30,YEM,201,uncertain,base,,299
+611,Ng40,IRN,287,present,within,,301
+612,Ng40,KWT,67,present,lower,,301
+613,Ng40,ARE,139,present,base,,301
+614,Pg10,SAU,31,present,base,,286
+615,Pg10,OMN,177,present,base,,286
+616,Pg10,YEM,196,present,base,,286
+617,Pg10,IRQ,246,present,base,,286
+618,Pg10,IRN,283,present,lower,,286
+619,Pg10,KWT,63,uncertain,base,,286
+620,Pg10,QAT,95,uncertain,base,,286
+621,Pg10,ARE,133,uncertain,base,,286
