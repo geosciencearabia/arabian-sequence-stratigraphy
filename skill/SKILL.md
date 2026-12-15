@@ -16,7 +16,7 @@ All project files are under `/mnt/project-files/geoscience-arabia-strat/`:
   (it expects `data/` beside `sql/`), turns WKT into geometry and resets the identity sequences;
   `sql/test.sql` runs the checks listed under "Test the database".
 - `web/` the static site (plain HTML, CSS and JavaScript, no build step):
-  `index.html` (Home, Columns, Data and Sources, routed by `#home`, `#columns`, `#data`, `#sources`),
+  `index.html` (Columns, Data and Sources, routed by `#columns`, `#data`, `#sources`; no hash or an unknown one opens Columns; there is no Home page),
   `css/site.css`, `js/icons.js` (Lucide icons, inlined), `js/datasource.js`, `js/patterns.js`, `js/chart.js`,
   `js/map.js`, `js/export.js`, `js/app.js`, `data/strat.js` and `data/geo.js` (generated), `assets/logo.svg`,
   `vendor/` (jsPDF 2.5.1 and svg2pdf.js 2.2.3, MIT; licence files for Lucide (ISC) and the Natural Earth outlines).
@@ -134,7 +134,7 @@ non-preferred occurrence while a second preferred row is refused; and that `v_oc
 
 Check the site in a headless browser before publishing (Playwright with the @sparticuz/chromium binary works
 when the normal browser download is blocked): open `web/index.html` at 1440 × 900 and 390 × 844, check for console
-errors, screenshot Home and Columns, toggle one MFS and all MFS, switch flat colour and pattern, click a
+errors, screenshot Columns (the opening page) and Sources, toggle one MFS and all MFS, switch flat colour and pattern, click a
 sub-column header and check the map highlight, try edit mode (drag a corner, change a contact, undo, export),
 and save each export (SVG, PNG, PDF at single, double and full-page size). If no browser can be installed, say so.
 
@@ -180,7 +180,8 @@ the version as `base_version`). Keep the `downloads` capability declared, becaus
   issues are reviewed and then entered through the update rules above.
 - The Sources page is short and to the point and ends with the full Bibliography (Referenced and Other
   relevant, alphabetical), each with its DOI link where known. Credit is Sharland et al. (2001) and the works it cites.
-- A slim footer shows on every page with "© Geoscience Arabia" only, aligned left. On Columns it is fixed at the
+- A slim footer shows on every page: "© Geoscience Arabia" on the left; on the right info@geoarabia.com (mailto link)
+  and geoarabia.com (link to https://geoarabia.com). On Columns it is fixed at the
   bottom on desktop (`--footH`) and hidden on phones. Data and outline credits stay on the Sources page.
 - Keep all page text to the point; no repeated explanations.
 - Toolbar (Lucide icons with tooltips): Countries, Age range, Compare, Show all, zoom out, slider, zoom in,
@@ -197,7 +198,8 @@ the version as `base_version`). Keep the `downloads` capability declared, becaus
   Soft screen colours, never bright white: page `--bg #E9E7E1` (warm soft grey), panels, popups, bars and the
   chart area `--paper #F5F4EF` (muted off-white), text `--ink #22263A` and `--muted #50556A`. The chart's white
   fills show as `--paper` on screen through one CSS rule (`.app svg [fill="#FFFFFF"]`); exports keep white.
-- Top bar: logo and "Geoscience Arabia" on the left, the four page tabs (Home, Columns, Data, Sources) on the right.
+- Top bar: logo and "Geoscience Arabia" on the left, the three page tabs (Columns, Data, Sources) on the right;
+  the logo also opens Columns. The short intro sentence opens the Sources page.
 - Chart and exports in a journal figure style: Arial/Helvetica, a few fixed sizes (`SPEC` in `js/chart.js`,
   nothing under 6 pt in print), firm grid and frame, thin even strokes, heavier era and megasequence
   boundaries, no shadows or gradients.

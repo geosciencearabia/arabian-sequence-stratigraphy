@@ -38,21 +38,6 @@ button, input, select { font: inherit; color: inherit; }
 .btn:disabled { opacity: .5; cursor: default; }
 .row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
 
-.hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 36px; align-items: center; }
-.kicker { margin: 0 0 6px; font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
-.hero h1 { font-size: 32px; }
-.lead > p { color: var(--muted); font-size: 15px; max-width: 46ch; }
-.stats { display: grid; grid-template-columns: repeat(4, auto); justify-content: start; gap: 22px; margin-top: 18px; }
-.stats b { display: block; font-size: 22px; color: var(--navy); font-weight: 650; }
-.stats span { font-size: 12px; color: var(--muted); }
-.shot { padding: 0; border: 1px solid var(--line); border-radius: 10px; background: var(--paper); overflow: hidden; cursor: pointer; display: block; width: 100%; }
-.shot svg { display: block; width: 100%; height: auto; }
-.shot:hover { border-color: #B9BCC9; }
-.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 40px; }
-.steps > div { padding: 16px; background: var(--paper); border: 1px solid var(--line); border-radius: var(--r); }
-.steps p { margin: 0; color: var(--muted); font-size: 13.5px; }
-.steps .si { color: var(--navy); margin-bottom: 8px; display: block; }
-
 /* columns app */
 .app { position: fixed; inset: var(--topH) 0 var(--footH) 0; display: flex; flex-direction: column; background: var(--paper); }
 .bar { height: var(--barH); flex: none; display: flex; align-items: center; gap: 2px; padding: 0 10px; border-bottom: 1px solid var(--line); background: var(--paper); }
@@ -180,7 +165,7 @@ td.n { text-align: right; font-variant-numeric: tabular-nums; }
 
 /* phones: toolbar at the bottom, panels open from the bottom */
 /* footer and bibliography */
-.foot { display: flex; flex-wrap: wrap; gap: 4px 16px; justify-content: flex-start; padding: 10px 16px; border-top: 1px solid var(--line);
+.foot { display: flex; flex-wrap: wrap; gap: 4px 16px; justify-content: space-between; padding: 10px 16px; border-top: 1px solid var(--line);
   color: var(--muted); font-size: 11.5px; background: var(--paper); }
 body.cols { --footH: 26px; }
 body.cols .foot { position: fixed; left: 0; right: 0; bottom: 0; height: var(--footH); padding: 0 16px; align-items: center; z-index: 5; }
@@ -194,10 +179,6 @@ body.cols .foot { position: fixed; left: 0; right: 0; bottom: 0; height: var(--f
   body.cols .foot { display: none; }
   .top { gap: 10px; padding: 0 10px; }
   .brand span { display: none; }
-  .hero { grid-template-columns: 1fr; gap: 22px; }
-  .hero h1 { font-size: 26px; }
-  .stats { grid-template-columns: repeat(2, auto); gap: 14px 26px; }
-  .steps { grid-template-columns: 1fr; }
   .app { --barH: 56px; }
   .app .bar { order: 2; border-bottom: 0; border-top: 1px solid var(--line); justify-content: space-between; padding: 0 4px calc(env(safe-area-inset-bottom)) 4px; height: calc(var(--barH) + env(safe-area-inset-bottom)); }
   .tool { width: 34px; height: 40px; }
@@ -213,3 +194,6 @@ body.cols .foot { position: fixed; left: 0; right: 0; bottom: 0; height: var(--f
 
 /* softer screen: the chart's white fills show as off-white here only; exported figures keep white */
 .app svg [fill="#FFFFFF"] { fill: var(--paper); }
+.foot .links { display: flex; gap: 16px; }
+.foot a { color: var(--muted); text-decoration: none; }
+.foot a:hover { color: var(--navy); text-decoration: underline; }

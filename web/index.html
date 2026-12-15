@@ -10,32 +10,14 @@
 </head>
 <body>
 <header class="top">
-  <a class="brand" href="#home" aria-label="Geoscience Arabia home"><img src="assets/logo.svg" alt="" width="28" height="25"><span>Geoscience Arabia</span></a>
+  <a class="brand" href="#columns" aria-label="Geoscience Arabia, stratigraphic columns"><img src="assets/logo.svg" alt="" width="28" height="25"><span>Geoscience Arabia</span></a>
   <nav class="tabs" aria-label="Pages">
-    <a href="#home">Home</a><a href="#columns">Columns</a><a href="#data">Data</a><a href="#sources">Sources</a>
+    <a href="#columns">Columns</a><a href="#data">Data</a><a href="#sources">Sources</a>
   </nav>
 </header>
 
 <main>
-<section class="view page" id="v-home">
-  <div class="hero">
-    <div class="lead">
-      <p class="kicker">Arabian Plate sequence stratigraphy</p>
-      <h1>Stratigraphic columns of the Arabian Plate</h1>
-      <p>Thirteen countries split into named areas on one time scale, from the Neoproterozoic to the Neogene, with the eleven megasequences and the maximum flooding surfaces that tie them together.</p>
-      <div class="stats" id="stats"></div>
-      <div class="row"><a class="btn primary" href="#columns">Open the columns</a><a class="btn" href="#data">Browse the data</a></div>
-    </div>
-    <button class="shot" id="hero" type="button" aria-label="Preview of the Jurassic columns for Qatar, Saudi Arabia and Kuwait. Opens the Columns page."></button>
-  </div>
-  <div class="steps">
-    <div><span class="si" data-icon="chart-no-axes-gantt"></span><h3>Scroll through time</h3><p>Zoom with the slider, a pinch or Ctrl and the mouse wheel.</p></div>
-    <div><span class="si" data-icon="map-pin"></span><h3>See where each column is</h3><p>Click an area under a country name to see it on the map.</p></div>
-    <div><span class="si" data-icon="download"></span><h3>Export a figure</h3><p>SVG, PNG or PDF at journal figure widths.</p></div>
-  </div>
-</section>
-
-<section class="view app" id="v-columns" hidden>
+<section class="view app" id="v-columns">
   <div class="bar" role="toolbar" aria-label="Chart tools" id="toolbar">
     <button type="button" class="tool" data-tool="countries" data-tip="Countries" aria-label="Countries"></button>
     <button type="button" class="tool" data-tool="range" data-tip="Age range" aria-label="Age range"></button>
@@ -85,6 +67,7 @@
 
 <section class="view page doc" id="v-sources" hidden>
   <h1>Sources</h1>
+  <p>Thirteen countries split into named areas on one time scale, from the Neoproterozoic to the Neogene, with the eleven megasequences and the maximum flooding surfaces that tie them together.</p>
   <p>Compiled from Sharland et al. (2001) and the works it cites. Only facts were taken: unit names, occurrences, ages, lithologies, megasequences and flooding surfaces. No figures or text are reproduced.</p>
   <p class="cite" id="cite"></p>
   <p class="jump"><a href="#sources" id="tobib">Bibliography</a></p>
@@ -117,7 +100,7 @@
   <ul class="bib" id="bib-other"></ul>
 </section>
 </main>
-<footer class="foot"><span>© Geoscience Arabia</span></footer>
+<footer class="foot"><span>© Geoscience Arabia</span><span class="links"><a href="mailto:info@geoarabia.com" title="Contact us">info@geoarabia.com</a><a href="https://geoarabia.com" target="_blank" rel="noopener" title="Visit our website">geoarabia.com</a></span></footer>
 <div class="tip" id="tip" hidden></div>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" id="legdefs"></svg>
 

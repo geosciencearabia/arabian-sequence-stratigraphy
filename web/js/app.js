@@ -3,7 +3,7 @@
   const $ = s => document.querySelector(s);
   const $$ = s => [...document.querySelectorAll(s)];
   const C = StratChart, esc = C.esc;
-  const VIEWS = ['home', 'columns', 'data', 'sources'];
+  const VIEWS = ['columns', 'data', 'sources'];
   const PAD = 14;   // space above and below the time axis, px
   const store = {
     get: k => { try { return JSON.parse(localStorage.getItem('ga-strat-' + k)); } catch (e) { return null; } },
@@ -34,33 +34,21 @@
   const ICON = {countries: 'globe', range: 'hourglass', compare: 'columns-3', all: 'maximize-2', in: 'zoom-in', out: 'zoom-out', map: 'map', legend: 'list', export: 'download',
     mfs: 'waves', lith: 'palette', edit: 'pencil'};
   $$('#toolbar .tool').forEach(b => { b.innerHTML = icon(ICON[b.dataset.tool || b.dataset.act], 20); });
-  $$('[data-icon]').forEach(e => { e.innerHTML = icon(e.dataset.icon, e.closest('.steps') ? 22 : 16); });
+  $$('[data-icon]').forEach(e => { e.innerHTML = icon(e.dataset.icon, 16); });
   $('#pclose').innerHTML = icon('x', 18);
 
   /* ---------- routing ---------- */
   function route() {
-    const v = VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'home';
+    const v = VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'columns';
     VIEWS.forEach(n => { $('#v-' + n).hidden = n !== v; });
     document.body.classList.toggle('cols', v === 'columns');
     $$('.tabs a').forEach(a => { if (a.getAttribute('href') === '#' + v) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
     hideTip();
     if (!D) return;
     if (v === 'columns') draw(true);
-    if (v === 'home') drawHero();
     if (v === 'data') renderTable();
   }
   window.addEventListener('hashchange', route);
-
-  /* ---------- home ---------- */
-  const HERO = {young: 144.2, old: 205.7, isos: ['QAT', 'SAU', 'KWT']};
-  function drawHero() {
-    $('#hero').innerHTML = C.figure(D, HERO, C.SPEC.screen, 640, 330, {idp: 'h'}).svg;
-  }
-  $('#hero').addEventListener('click', () => {
-    state.isos = HERO.isos.slice(); state.young = 0; state.old = D.oldest; state.k = null;
-    state.at = HERO.young; state.fitTo = [HERO.young, HERO.old];
-    location.hash = 'columns';
-  });
 
   /* ---------- the zoomable chart ---------- */
   const vp = $('#vp');
@@ -878,8 +866,6 @@
     $('#cite').textContent = s.citation + ' ' + s.publisher + ', ' + s.year + '.';
     renderBib();
     $('#geosrc').textContent = StratMap.source() || 'Natural Earth';
-    $('#stats').innerHTML = [[d.sub_columns.length, 'column areas in ' + d.countries.length + ' countries'], [d.formations.length, 'formations and groups'], [d.mfs.length, 'flooding surfaces'], [d.tms.length, 'megasequences']]
-      .map(([n, l]) => `<div><b>${n}</b><span>${l}</span></div>`).join('');
     if (!Array.isArray(state.isos)) state.isos = d.countries.map(c => c.iso3);
     state.isos = d.countries.map(c => c.iso3).filter(i => state.isos.includes(i));
     if (state.old == null || state.old <= state.young) { state.young = 0; state.old = d.oldest; state.fitTo = [65, 205.7]; }
