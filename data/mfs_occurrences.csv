@@ -620,3 +620,5 @@ id,mfs_code,country_iso3,formation_id,status,position,area_label,source_page
 619,Pg10,KWT,63,uncertain,base,,286
 620,Pg10,QAT,95,uncertain,base,,286
 621,Pg10,ARE,133,uncertain,base,,286
+622,Ng20,SAU,395,present,within,Red Sea,298
+623,Ng30,SAU,396,uncertain,within,Red Sea,299

@@ -1,0 +1,26 @@
+{
+ "_note": "Works added for units beyond Sharland et al. (2001): the Saudi Red Sea coast. DOIs checked in Crossref. 'key' is the source code used in sources.csv and in formations_added.txt. A key that matches a work already in the book's bibliography (by short citation) reuses that row.",
+ "works": [
+  {"key": "HughesJohnson2005", "short": "Hughes and Johnson (2005)", "authors": "Hughes, G.W. and R.S. Johnson", "year": "2005",
+   "reference": "Hughes, G.W. and R.S. Johnson (2005). Lithostratigraphy of the Red Sea Region. GeoArabia, v. 10, no. 3, p. 49-126.",
+   "doi": "10.2113/geoarabia100349", "publisher": "Gulf PetroLink, Bahrain",
+   "notes": "Red Sea lithostratigraphy. Stage ages placed as in the Middle East Geologic Lexicon and moved to the Gradstein and Ogg (1996) scale."},
+  {"key": "Hughes1999", "short": "Hughes et al. (1999)", "authors": "Hughes, G.W., D.J. Grainger, A.-J. Abu-Bshait and M.J. Abdul-Rahman", "year": "1999",
+   "reference": "Hughes, G.W., D.J. Grainger, A.-J. Abu-Bshait and M.J. Abdul-Rahman (1999). Lithostratigraphy and Depositional History of Part of the Midyan Region, Northwestern Saudi Arabia. GeoArabia, v. 4, no. 4, p. 503-542.",
+   "doi": "10.2113/geoarabia0404503", "publisher": "Gulf PetroLink, Bahrain", "notes": "Midyan region, northwest Saudi Red Sea coast."},
+  {"key": "Fedorik2023", "short": "Fedorik et al. (2023)", "authors": "Fedorik, J., A. Delaunay, G. Losi, Y. Panara, N. Menegoni, A.M. Afifi, S. Arkadakskiy, M. Al Malallah, E. Oelkers, S.R. Gislason, Z. Ahmed and N. Kunnummal", "year": "2023",
+   "reference": "Fedorik, J., A. Delaunay, G. Losi, Y. Panara, N. Menegoni, A.M. Afifi, S. Arkadakskiy, M. Al Malallah, E. Oelkers, S.R. Gislason, Z. Ahmed and N. Kunnummal (2023). Structure and fracture characterization of the Jizan group: Implications for subsurface CO2 basalt mineralization. Frontiers in Earth Science, v. 10, 946532.",
+   "doi": "10.3389/feart.2022.946532", "publisher": "Frontiers Media", "notes": "Jizan Group, southwest Saudi Red Sea coast; radiometric ages."},
+  {"key": "Coleman1983", "short": "Coleman et al. (1983)", "authors": "Coleman, R.G., R.T. Gregory and G.F. Brown", "year": "1983",
+   "reference": "Coleman, R.G., R.T. Gregory and G.F. Brown (1983). Cenozoic Volcanic Rocks of Saudi Arabia. U.S. Geological Survey Open-File Report 83-788.",
+   "doi": "10.3133/ofr83788", "publisher": "U.S. Geological Survey", "notes": "Jizan Group and Baid formation."},
+  {"key": "HughesFilatoff1995", "short": "Hughes and Filatoff (1995)", "existing": true}
+ ],
+ "unconformities": [
+  {"unit": "Tayran Group", "key": "HughesJohnson2005", "note": "Rests on basement and unconformably on older units"},
+  {"unit": "Burqan Formation", "key": "HughesJohnson2005", "note": "Probably unconformable on the Tayran Group; nonconformable on the Jizan Group in the south"},
+  {"unit": "Jabal Kibrit Formation", "key": "HughesJohnson2005", "note": "Unconformable on the Burqan Formation"},
+  {"unit": "Lisan Group", "key": "HughesJohnson2005", "note": "Unconformable on the Ghawwas Formation"},
+  {"unit": "Jizan Group", "key": "Fedorik2023", "note": "On the pre-rift succession (Wajid, Khums and Amran remnants)"}
+ ]
+}

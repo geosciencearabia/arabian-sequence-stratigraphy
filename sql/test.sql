@@ -59,3 +59,10 @@ SELECT count(*) AS duplicate_dois FROM (SELECT doi FROM bibliography WHERE doi I
 SELECT count(DISTINCT formation_id) AS units_with_citations, count(DISTINCT bibliography_id) AS works_cited_for_units FROM formation_citations;
 SELECT country_iso3, name, n, left(citations, 120) AS citations FROM v_formation_citations WHERE name = 'Unayzah Formation';
 SELECT count(*) AS duplicate_links FROM (SELECT formation_id, bibliography_id FROM formation_citations GROUP BY 1, 2 HAVING count(*) > 1) d;
+\echo '11. Red Sea areas: units from other works, each with its own references; every unit has a rock type'
+SELECT f.source, count(*) AS units, min(f.top_ma) AS youngest, max(f.base_ma) AS oldest FROM formations f GROUP BY f.source ORDER BY 2 DESC;
+SELECT s.code, s.name, count(o.id) AS placements FROM sub_columns s LEFT JOIN unit_occurrences o ON o.sub_column_id = s.id
+  WHERE s.iso3 = 'SAU' GROUP BY s.id, s.code, s.name, s.sub_order ORDER BY s.sub_order;
+SELECT count(*) AS added_units_without_refs FROM formations f WHERE f.source <> 'Sharland2001'
+  AND NOT EXISTS (SELECT 1 FROM formation_citations c WHERE c.formation_id = f.id);
+SELECT rock_type, count(*) FROM formations GROUP BY rock_type;

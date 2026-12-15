@@ -22,7 +22,13 @@ All project files are under `/mnt/project-files/geoscience-arabia-strat/`:
   `vendor/` (jsPDF 2.5.1 and svg2pdf.js 2.2.3, MIT; licence files for Lucide (ISC) and the Natural Earth outlines).
 - `scripts/`:
   - `build_data.py` extracts and validates units, MFS, megasequences and hiatuses from the source text,
-    reading the curated unit list `formations_src.txt`.
+    reading the curated unit list `formations_src.txt`, then appends units from other works listed in
+    `formations_added.txt` (today the Saudi Red Sea areas). Hiatuses come from the book's units only.
+  - `formations_added.txt` (one unit per line, 12 `|` fields: name, rank, base Ma, top Ma, lith1, lith2, region,
+    members, source code, reference keys, MFS ties as `code=status`, basis) and `refs_added.json` (each added work
+    with short citation, full reference and a DOI checked in Crossref; `existing: true` reuses a book bibliography
+    row; plus base unconformities for added units). Added units take ids after the book's units, with
+    `age_quality = published`, their own `source` and their own references.
   - `subcolumns.json` names the areas each country is split into (from the regions the book names), their
     approximate outlines, and which region text of a unit maps to which sub-columns.
   - `contacts_src.json` holds the curated lateral relations from the book: which units pass laterally into or are
@@ -48,8 +54,8 @@ A top age is the younger age and is always smaller than the base age. Every row 
 
 | Table | Key | Holds |
 |---|---|---|
-| sources | code | Citation of each reference. Today only `Sharland2001`. |
-| bibliography | id | Every work listed in the book's bibliography plus the book itself: `short_citation` (Author (year), A and B (year), A et al. (year)), `authors`, `pub_year`, full `reference`, `doi` (NULL when none found), `list` (source, cited, other relevant), `source_page`. |
+| sources | code | Citation of each reference: `Sharland2001` and the works used for the Red Sea areas (`HughesJohnson2005`, `Hughes1999`, `Fedorik2023`, `Coleman1983`). |
+| bibliography | id | Every work listed in the book's bibliography plus the book itself: `short_citation` (Author (year), A and B (year), A et al. (year)), `authors`, `pub_year`, full `reference`, `doi` (NULL when none found), `list` (source, cited, other relevant, added), `source_page`. |
 | formation_citations | id | Unit to work links found in the book's text: `formation_id`, `bibliography_id`, `source_page`, `basis`. Unique per pair. |
 | countries | iso3 | Name, `display_order`, centroid, `covered_by_source`, `area` MultiPolygon from Natural Earth. |
 | column_locations | iso3 | The area a whole country column represents, `approximate`, `area` MultiPolygon. |
@@ -58,7 +64,7 @@ A top age is the younger age and is always smaller than the base age. Every row 
 | lithologies | code | LST DOL SST SLT SH MRL CHK ANH HAL CGL CHT DMT PHS VOL MET: name, soft `colour`, pattern, `flat_colour` (distinct per rock type). |
 | megasequences | code | AP1 to AP11 with setting, ages, initiating event, page. |
 | mfs | code | 63 MFS codes (Pc10 to Ng40): TMS, age, preservation 1 to 3, page. |
-| formations | id | Unit per country: name, rank, region text, base/top Ma, lithologies, `age_quality`, TMS, pages, source. |
+| formations | id | Unit per country: name, rank, region text, base/top Ma, lithologies, `age_quality`, TMS, pages, source, `rock_type` (sedimentary today; hard rocks planned). |
 | members | id | Members listed under a formation (no ages yet). |
 | unit_occurrences | id | Where a formation is drawn: `country_iso3`, `sub_column_id`, `piece`, the four corners as x (0 to 1 across the sub-column: `x_tl x_tr x_bl x_br`) and age (`top_left_ma top_right_ma base_left_ma base_right_ma`), lithologies, `draw_order`, `approximate`, `basis`, `is_preferred`. A unit across several sub-columns has one row per sub-column. Only one preferred row per formation and sub-column (unique index). |
 | contacts | id | Edge shape of an occurrence: `side` (top, base, left, right), `type` (straight, zigzag, curved, pinch-out, unconformity), `points` as JSON [[x, age], …], `teeth`, `amplitude`, `neighbour_occurrence_id`, `approximate`, `basis`; `geom` LineString built by trigger in a chart space (x = sub-column position, y = Ma). |
@@ -80,7 +86,13 @@ Saudi Arabia, Kuwait, Lebanon, Turkey. Bahrain has a column but no units (`cover
 "Not covered by the source". A new country gets the next `display_order`, a `column_locations` row and at least
 one `sub_columns` row.
 
-`age_quality`: `bracketed` (two or more MFS inside), `one-mfs`, `estimated`, `uncertain` (drawn dashed with "?").
+`age_quality`: `bracketed` (two or more MFS inside), `one-mfs`, `estimated`, `uncertain` (drawn dashed with "?"),
+`published` (units from other works: stage ages moved to GO1996 by stage boundaries, radiometric ages as published).
+
+Saudi Arabia has five areas, left to right: NW Red Sea (Midyan to Yanbu), SW Red Sea (Jizan and the Tihama),
+North, Central, Eastern Province. The two Red Sea areas are marked `added` in `subcolumns.json`, take ids after the
+book's sub-columns, and have approximate outlines. Occurrences and contacts of added units are numbered after the
+book's, so existing ids never move.
 
 ## Validation rules (run before every rebuild)
 
@@ -88,7 +100,8 @@ one `sub_columns` row.
 2. Every linked MFS with status `present` lies inside its formation's age range (a database trigger enforces this too).
 3. Every lithology code, `country_iso3`, `tms`, `source`, sub-column and neighbour occurrence exists.
 4. No two units in one country with the same name and region.
-5. Ids stay stable: never renumber existing rows; new rows take the next free id.
+5. Ids stay stable: never renumber existing rows; new rows take the next free id. After a rebuild, compare with the
+   previous CSVs and check that no existing id changed.
 6. Hiatuses are regenerated from coverage, not edited by hand.
 7. Every country has one `column_locations` row and one or more `sub_columns` rows; areas stay `approximate`
    unless a source gives an outline.
@@ -116,7 +129,8 @@ and `test.sql` with `psql -v ON_ERROR_STOP=1`. `test.sql` checks: row counts aga
 area valid and mostly inside its country; every contact has a line, the right country and x in range; that an
 edit writes `change_history` with editor and reason; that UPDATE and DELETE on `change_history` are refused;
 `row_as_of` and `rollback_to`; `undo_change` for an edit and for a delete; that a second source can be added as a
-non-preferred occurrence while a second preferred row is refused; and that `v_occurrences` returns the preferred rows.
+non-preferred occurrence while a second preferred row is refused; that `v_occurrences` returns the preferred rows; and that every added unit has references and a rock type.
+Exactly three ERROR lines are expected (two append-only refusals and the second preferred row).
 
 ## Adding data from a new reference
 
@@ -136,7 +150,9 @@ Check the site in a headless browser before publishing (Playwright with the @spa
 when the normal browser download is blocked): open `web/index.html` at 1440 × 900 and 390 × 844, check for console
 errors, screenshot Columns (the opening page) and Sources, toggle one MFS and all MFS, switch flat colour and pattern, click a
 sub-column header and check the map highlight, try edit mode (drag a corner, change a contact, undo, export),
-and save each export (SVG, PNG, PDF at single, double and full-page size). If no browser can be installed, say so.
+and save each export (SVG, PNG, PDF at single, double and full-page size). Also open a country's area menu and hide
+areas, open a share link, change each setting and Reset, search for a formation and pick it, and check that the
+feedback and "+" forms build the right issue URL. If no browser can be installed, say so.
 
 Then publish the files in `web/` with `mcp__claude-artifacts__publish_files` to slug
 `36ac110a-c460-4875-b60c-05e056bc500f` (get the live version first with `get_artifact`, call `list_files`, and pass
@@ -152,17 +168,20 @@ the version as `base_version`). Keep the `downloads` capability declared, becaus
 - Two-level header: the country on top, its named areas (sub-columns) below, all sub-columns the same width.
   When a sub-column is too narrow for its name, the lower row stays thin with no labels. Clicking an area name
   opens the map with that area highlighted; clicking the country opens the map with all its areas.
+  A country with several areas has a small arrow beside its name (only where the column is wide enough) that opens
+  a menu of its areas with checkboxes and All areas; the arrow is marked orange while some areas are hidden. The
+  Countries panel has the same choice. At least one area stays on. Hidden areas are left out of the chart and exports.
 - Units are polygons from the four corners of each occurrence and fill their sub-column. Contacts are drawn on
   the edge they belong to: zigzag as teeth, curved as a bulge, pinch-out as a wedge, unconformity as a low wavy line
   (about 0.45 of the contact amplitude, capped so it never looks like a zigzag). Edges without a contact row are straight. Shared edges inside one unit are not stroked.
 - Unit names are plain text without "Fm" and without boxes, horizontal or rotated, shown when they fit.
 - Gaps stay white. A named unconformity is a wavy line; a not-compiled interval shows grey text.
 - MFS lines are hidden by default. Clicking a code in the MFS column toggles its line; the waves icon in the
-  toolbar and the legend's Show all / Hide all toggle every line.
-- Lithology display: flat colour by default (one clearly different colour per rock type); the palette icon or the
-  legend's Flat colour / Pattern control switches to soft colour with a pattern. Patterns are the same symbols drawn
+  toolbar toggles every line.
+- Lithology display: flat colour by default (one clearly different colour per rock type); the Flat colour / Pattern
+  control in Settings, Legend switches to soft colour with a pattern. Patterns are the same symbols drawn
   at twice their base size and spacing (`K = 2` in `patterns.js`) with the line weight unchanged; never make them bolder. The choice is kept between
-  visits and the exports follow it. On phones the palette icon is hidden and the legend holds the control.
+  visits and the exports follow it.
 - Zoom changes the pixels per Ma and redraws, keeping the age under the pointer in place: slider, zoom buttons,
   Ctrl or Cmd and the wheel, pinch. Clicking a time-scale cell or megasequence fits it to the screen.
 - Panels (drawers) open over the right side of the chart on desktop and from the bottom on phones. They never
@@ -172,8 +191,10 @@ the version as `base_version`). Keep the `downloads` capability declared, becaus
   age basis, references: Sharland et al. (2001) first with its pages, as "Sharland et al. (2001, p. 103, 295)",
   then the works cited for the unit by year, at most eight more then "and N more", each linked to
   https://doi.org/ where a DOI is known). MFS and megasequence popups show the same reference with pages.
-  There is no separate source line.
-- Formation, MFS and megasequence popups end in a footer with a round "+" (pin the popup by clicking first).
+  There is no separate source line. Units from other works (the Red Sea areas) list only their own references.
+  Popups and toolbar labels appear above the pointer, below only where there is no room above.
+- Formation, MFS and megasequence popups end in a footer with a feedback button and a round "+" (pin the popup by
+  clicking first). Feedback opens a one-field form and a prefilled issue labelled `feedback`.
   It opens a short form: type (Age, Lithology, Reference, Correction), note, and DOI or citation. Submit opens a
   prefilled issue at https://github.com/geosciencearabia/strata/issues/new with the unit, its id, country and
   area, and the type as label (`age`, `lithology`, `reference`, `correction`). Nothing is stored by the site;
@@ -189,8 +210,20 @@ the version as `base_version`). Keep the `downloads` capability declared, becaus
   widen as you zoom in, up to the normal width (`subMin`), keeping the middle columns in place (`fitSpec` and
   `keepX` in `js/app.js`). The user's last view is kept in localStorage `ga-strat-view3`; Show all returns to the
   whole chart.
-- Toolbar (Lucide icons with tooltips): Countries, Age range, Compare, Show all, zoom out, slider, zoom in,
-  MFS lines, Lithology display, Map, Legend, Edit contacts, Export.
+- Two kinds of controls. The toolbar holds what changes while browsing (Lucide icons with labels): Countries and
+  areas, Age range, Find a formation, Compare, Show all, zoom out, slider, zoom in, MFS lines, Map, Share this view,
+  Export, Edit contacts, and Settings (gear, far right). Settings holds fixed choices, kept in localStorage
+  `ga-strat-display`: rock type (Sedimentary; Hard rocks shown as coming later), time-scale levels (Era, Period,
+  Epoch, Age, All), AP megasequence and MFS columns, text size (Small 0.88, Medium, Large 1.15 for chart labels,
+  popups and panels; exports keep print sizes), Legend (Flat colour / Pattern and what is in view), and Reset
+  (whole chart and first settings; edits are kept). Hidden time-scale columns are left out of exports too.
+- Find a formation searches unit and member names and, on a pick, adds the country, area and ages if needed,
+  zooms to the unit, outlines it in orange and pins its popup.
+- Share this view gives a link whose address after `#columns?` holds the view: `c` countries, `a` areas
+  (`SAU-1-2`), `y` and `o` ages, `z` zoom over the fitted view, `t` top age in view, `h` hidden columns, `m` MFS lines
+  (`all` or codes), `l=p` patterns, `s` text size. The address bar follows the view as it changes.
+- One font, Arial, Helvetica, sans-serif, on the page and in the figures. The `.grid` is `width: max-content` so the
+  sticky time scale and headings hold when the chart is wider than the screen.
 - Edit mode (pencil): click a unit to select one occurrence, drag its corner handles, or type the four ages;
   set each side's contact type, teeth and size. Give a name and reason. Edits are kept in the browser
   (localStorage `ga-strat-edits`) as change-history records, shown in the Data page's history tab, and can be
@@ -199,7 +232,7 @@ the version as `base_version`). Keep the `downloads` capability declared, becaus
 
 ## Style rules
 
-- Site: one sans-serif family, navy `#1B1F3C` ink, orange `#F1A93B` only for the active tool and highlights.
+- Site: Arial, Helvetica, sans-serif throughout, navy `#1B1F3C` ink, orange `#F1A93B` only for the active tool and highlights.
   Soft screen colours, never bright white: page `--bg #E9E7E1` (warm soft grey), panels, popups, bars and the
   chart area `--paper #F5F4EF` (muted off-white), text `--ink #22263A` and `--muted #50556A`. The chart's white
   fills show as `--paper` on screen through one CSS rule (`.app svg [fill="#FFFFFF"]`); exports keep white.
@@ -212,7 +245,7 @@ the version as `base_version`). Keep the `downloads` capability declared, becaus
   `#0072B2`, local `#009E73`), with a triangle where the MFS is identified in a country (hollow when uncertain).
 - Legend lists only what the current view holds, in a panel on screen and below the chart in exports.
 - Exports: what is in view, on white, at single column (89 mm), double column (183 mm) or full page
-  (183 × 247 mm), with the logo small in the top-left corner, title, legend and source line saying that
+  (183 × 247 mm), with the logo small in the top-left corner, title, legend and source line (naming the Red Sea works when those areas show) saying that
   sub-column areas and lateral contacts are approximate. Only MFS lines that are on are drawn. SVG and PDF are
   vector; PNG is 300 dpi. In a single-column export of all countries, names shorten to codes when they do not fit.
 - Credit only the sources in the `sources` table and Natural Earth for outlines. The column order and general

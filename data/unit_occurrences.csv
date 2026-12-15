@@ -472,88 +472,88 @@ id,formation_id,country_iso3,sub_column_id,sub_order,piece,x_tl,x_tr,x_bl,x_br,t
 471,96,QAT,23,1,1,0,1,0,1,49.5,49.5,52,52,ANH,,estimated,0,false,Region in source: Subsurface,Sharland2001,55,true
 472,97,QAT,23,1,1,0,1,0,1,40,40,49.5,49.5,LST,,one-mfs,0,false,Region in source: Subsurface,Sharland2001,50;290,true
 473,98,QAT,23,1,1,0,1,0,1,15,15,19,19,LST,MRL,one-mfs,0,false,Region in source: Outcrop and subsurface,Sharland2001,103;298,true
-474,1,SAU,25,1,1,0,1,0,1,568,568,610,610,LST,SST,uncertain,0,false,Region in source: NW Arabian Shield,Sharland2001,62;127,true
-475,3,SAU,25,1,1,0,1,0,1,478,478,515,515,SST,,bracketed,0,false,Region in source: Interior,Sharland2001,62;134;142;143,true
-476,4,SAU,25,1,1,0,1,0,1,446,446,472,472,SH,SST,bracketed,0,false,Region in source: Interior,Sharland2001,50;144;148,true
-477,5,SAU,25,1,1,0,1,0,1,443.5,443.5,446,446,DMT,SST,estimated,0,false,Region in source: Interior,Sharland2001,57,true
-478,6,SAU,25,1,1,0,1,0,1,424,424,443,443,SH,SLT,one-mfs,0,false,Region in source: Interior,Sharland2001,45;150,true
-479,7,SAU,25,1,1,0,1,0,1,409,409,418.5,418.5,SST,,one-mfs,0,false,Region in source: Interior,Sharland2001,48;158,true
-480,8,SAU,25,1,1,0,1,0,1,391,391,408,408,SST,LST,bracketed,0,false,Region in source: North Arabia,Sharland2001,48;161;163,true
-481,9,SAU,25,1,1,0,1,0,1,354.5,354.5,391,391,SST,,one-mfs,0,false,Region in source: North Arabia,Sharland2001,48;165,true
-482,10,SAU,25,1,1,0,1,0,1,326,326,350,350,SH,LST,one-mfs,0,false,Region in source: North Arabia,Sharland2001,48;167,true
-483,11,SAU,25,1,1,0,1,0,1,262,262,305,305,SST,SH,one-mfs,0,false,Region in source: Interior,Sharland2001,51;169,true
-484,12,SAU,25,1,1,0,1,0,1,245.8,245.8,255,255,LST,ANH,bracketed,0,false,Region in source: Interior,Sharland2001,49;174;179;183;184;186,true
-485,13,SAU,25,1,1,0,1,0,1,241,241,245.8,245.8,SH,DOL,one-mfs,0,false,Region in source: Interior,Sharland2001,91;188,true
-486,14,SAU,25,1,1,0,1,0,1,221,221,241,241,LST,SST,bracketed,0,false,Region in source: Interior,Sharland2001,91;194;195,true
-487,15,SAU,25,1,1,0,1,0,1,205.7,205.7,221,221,SST,SH,estimated,0,false,Region in source: Interior,Sharland2001,91,true
-488,16,SAU,25,1,1,0,1,0,1,180.1,180.1,193,193,LST,SH,one-mfs,0,false,Region in source: Interior,Sharland2001,90;199,true
-489,17,SAU,25,1,1,0,1,0,1,161.5,161.5,176.5,176.5,LST,SH,bracketed,0,false,Region in source: Interior,Sharland2001,50;205;207;210,true
-490,18,SAU,25,1,1,0,1,0,1,157,157,161.5,161.5,LST,,estimated,0,false,Region in source: Interior,Sharland2001,97,true
-491,19,SAU,25,1,1,0,1,0,1,153.5,153.5,157,157,LST,SH,bracketed,0,false,Region in source: Interior,Sharland2001,45;216;218,true
-492,20,SAU,25,1,1,0,1,0,1,152,152,153.5,153.5,LST,,one-mfs,0,false,Region in source: Interior,Sharland2001,97;220,true
-493,23,SAU,25,1,1,0,1,0,1,137.5,137.5,146,146,LST,,bracketed,0,false,Region in source: Interior,Sharland2001,54;237;240,true
-494,24,SAU,25,1,1,0,1,0,1,130,130,137.5,137.5,LST,,one-mfs,0,false,Region in source: Interior,Sharland2001,100;241,true
-495,25,SAU,25,1,1,0,1,0,1,125.5,125.5,130,130,LST,SH,bracketed,0,false,Region in source: Interior,Sharland2001,103;246;248,true
-496,26,SAU,25,1,1,0,1,0,1,120.5,120.5,125.5,125.5,SST,SH,one-mfs,0,false,Region in source: Interior,Sharland2001,103;249,true
-497,30,SAU,25,1,1,0,1,0,1,65,65,88.6,88.6,LST,MRL,bracketed,0,false,Region in source: Interior,Sharland2001,54;276;278;280;282,true
-498,31,SAU,25,1,1,0,1,0,1,52,52,58.5,58.5,DOL,LST,one-mfs,0,false,Region in source: Interior,Sharland2001,54;286,true
-499,32,SAU,25,1,1,0,1,0,1,49.5,49.5,52,52,ANH,DOL,estimated,0,false,Region in source: Interior,Sharland2001,55,true
-500,33,SAU,25,1,1,0,1,0,1,39,39,49.5,49.5,LST,MRL,one-mfs,0,false,Region in source: Interior,Sharland2001,50;290,true
-501,2,SAU,26,2,1,0,1,0,1,530,530,562,562,SH,LST,uncertain,0,false,Region in source: Central Arabian Shield,Sharland2001,67;130;132,true
-502,3,SAU,26,2,1,0,1,0,1,478,478,515,515,SST,,bracketed,0,false,Region in source: Interior,Sharland2001,62;134;142;143,true
-503,4,SAU,26,2,1,0,1,0,1,446,446,472,472,SH,SST,bracketed,0,false,Region in source: Interior,Sharland2001,50;144;148,true
-504,5,SAU,26,2,1,0,1,0,1,443.5,443.5,446,446,DMT,SST,estimated,0,false,Region in source: Interior,Sharland2001,57,true
-505,6,SAU,26,2,1,0,1,0,1,424,424,443,443,SH,SLT,one-mfs,0,false,Region in source: Interior,Sharland2001,45;150,true
-506,7,SAU,26,2,1,0,1,0,1,409,409,418.5,418.5,SST,,one-mfs,0,false,Region in source: Interior,Sharland2001,48;158,true
-507,11,SAU,26,2,1,0,1,0,1,262,262,305,305,SST,SH,one-mfs,0,false,Region in source: Interior,Sharland2001,51;169,true
-508,12,SAU,26,2,1,0,1,0,1,245.8,245.8,255,255,LST,ANH,bracketed,0,false,Region in source: Interior,Sharland2001,49;174;179;183;184;186,true
-509,13,SAU,26,2,1,0,1,0,1,241,241,245.8,245.8,SH,DOL,one-mfs,0,false,Region in source: Interior,Sharland2001,91;188,true
-510,14,SAU,26,2,1,0,1,0,1,221,221,241,241,LST,SST,bracketed,0,false,Region in source: Interior,Sharland2001,91;194;195,true
-511,15,SAU,26,2,1,0,1,0,1,205.7,205.7,221,221,SST,SH,estimated,0,false,Region in source: Interior,Sharland2001,91,true
-512,16,SAU,26,2,1,0,1,0,1,180.1,180.1,193,193,LST,SH,one-mfs,0,false,Region in source: Interior,Sharland2001,90;199,true
-513,17,SAU,26,2,1,0,1,0,1,161.5,161.5,176.5,176.5,LST,SH,bracketed,0,false,Region in source: Interior,Sharland2001,50;205;207;210,true
-514,18,SAU,26,2,1,0,1,0,1,157,157,161.5,161.5,LST,,estimated,0,false,Region in source: Interior,Sharland2001,97,true
-515,19,SAU,26,2,1,0,1,0,1,153.5,153.5,157,157,LST,SH,bracketed,0,false,Region in source: Interior,Sharland2001,45;216;218,true
-516,20,SAU,26,2,1,0,1,0,1,152,152,153.5,153.5,LST,,one-mfs,0,false,Region in source: Interior,Sharland2001,97;220,true
-517,23,SAU,26,2,1,0,1,0,1,137.5,137.5,146,146,LST,,bracketed,0,false,Region in source: Interior,Sharland2001,54;237;240,true
-518,24,SAU,26,2,1,0,1,0,1,130,130,137.5,137.5,LST,,one-mfs,0,false,Region in source: Interior,Sharland2001,100;241,true
-519,25,SAU,26,2,1,0,1,0,1,125.5,125.5,130,130,LST,SH,bracketed,0,false,Region in source: Interior,Sharland2001,103;246;248,true
-520,26,SAU,26,2,1,0,1,0,1,120.5,120.5,125.5,125.5,SST,SH,one-mfs,0,false,Region in source: Interior,Sharland2001,103;249,true
-521,28,SAU,26,2,1,0,1,0,1,92,92,111.5,111.5,SST,LST,bracketed,0,false,Region in source: Interior and Eastern Province,Sharland2001,54;256;259;263;271;273,true
-522,30,SAU,26,2,1,0,1,0,1,65,65,88.6,88.6,LST,MRL,bracketed,0,false,Region in source: Interior,Sharland2001,54;276;278;280;282,true
-523,31,SAU,26,2,1,0,1,0,1,52,52,58.5,58.5,DOL,LST,one-mfs,0,false,Region in source: Interior,Sharland2001,54;286,true
-524,32,SAU,26,2,1,0,1,0,1,49.5,49.5,52,52,ANH,DOL,estimated,0,false,Region in source: Interior,Sharland2001,55,true
-525,33,SAU,26,2,1,0,1,0,1,39,39,49.5,49.5,LST,MRL,one-mfs,0,false,Region in source: Interior,Sharland2001,50;290,true
-526,3,SAU,27,3,1,0,1,0,1,478,478,515,515,SST,,bracketed,0,false,Region in source: Interior,Sharland2001,62;134;142;143,true
-527,4,SAU,27,3,1,0,1,0,1,446,446,472,472,SH,SST,bracketed,0,false,Region in source: Interior,Sharland2001,50;144;148,true
-528,5,SAU,27,3,1,0,1,0,1,443.5,443.5,446,446,DMT,SST,estimated,0,false,Region in source: Interior,Sharland2001,57,true
-529,6,SAU,27,3,1,0,1,0,1,424,424,443,443,SH,SLT,one-mfs,0,false,Region in source: Interior,Sharland2001,45;150,true
-530,7,SAU,27,3,1,0,1,0,1,409,409,418.5,418.5,SST,,one-mfs,0,false,Region in source: Interior,Sharland2001,48;158,true
-531,11,SAU,27,3,1,0,1,0,1,262,262,305,305,SST,SH,one-mfs,0,false,Region in source: Interior,Sharland2001,51;169,true
-532,12,SAU,27,3,1,0,1,0,1,245.8,245.8,255,255,LST,ANH,bracketed,0,false,Region in source: Interior,Sharland2001,49;174;179;183;184;186,true
-533,13,SAU,27,3,1,0,1,0,1,241,241,245.8,245.8,SH,DOL,one-mfs,0,false,Region in source: Interior,Sharland2001,91;188,true
-534,14,SAU,27,3,1,0,1,0,1,221,221,241,241,LST,SST,bracketed,0,false,Region in source: Interior,Sharland2001,91;194;195,true
-535,15,SAU,27,3,1,0,1,0,1,205.7,205.7,221,221,SST,SH,estimated,0,false,Region in source: Interior,Sharland2001,91,true
-536,16,SAU,27,3,1,0,1,0,1,180.1,180.1,193,193,LST,SH,one-mfs,0,false,Region in source: Interior,Sharland2001,90;199,true
-537,17,SAU,27,3,1,0,1,0,1,161.5,161.5,176.5,176.5,LST,SH,bracketed,0,false,Region in source: Interior,Sharland2001,50;205;207;210,true
-538,18,SAU,27,3,1,0,1,0,1,157,157,161.5,161.5,LST,,estimated,0,false,Region in source: Interior,Sharland2001,97,true
-539,19,SAU,27,3,1,0,1,0,1,153.5,153.5,157,157,LST,SH,bracketed,0,false,Region in source: Interior,Sharland2001,45;216;218,true
-540,20,SAU,27,3,1,0,1,0,1,152,152,153.5,153.5,LST,,one-mfs,0,false,Region in source: Interior,Sharland2001,97;220,true
-541,21,SAU,27,3,1,0,1,0,1,150.5,150.5,152,152,LST,ANH,bracketed,0,false,Region in source: Eastern Province,Sharland2001,100;222;226;228,true
-542,22,SAU,27,3,1,0,1,0,1,146,146,150.5,150.5,ANH,,estimated,0,false,Region in source: Eastern Province,Sharland2001,54;230,true
-543,23,SAU,27,3,1,0,1,0,1,137.5,137.5,146,146,LST,,bracketed,0,false,Region in source: Interior,Sharland2001,54;237;240,true
-544,24,SAU,27,3,1,0,1,0,1,130,130,137.5,137.5,LST,,one-mfs,0,false,Region in source: Interior,Sharland2001,100;241,true
-545,25,SAU,27,3,1,0,1,0,1,125.5,125.5,130,130,LST,SH,bracketed,0,false,Region in source: Interior,Sharland2001,103;246;248,true
-546,26,SAU,27,3,1,0,1,0,1,120.5,120.5,125.5,125.5,SST,SH,one-mfs,0,false,Region in source: Interior,Sharland2001,103;249,true
-547,27,SAU,27,3,1,0,1,0,1,114,114,120.5,120.5,LST,,one-mfs,0,false,Region in source: Eastern Province,Sharland2001,42;250,true
-548,28,SAU,27,3,1,0,1,0,1,92,92,111.5,111.5,SST,LST,bracketed,0,false,Region in source: Interior and Eastern Province,Sharland2001,54;256;259;263;271;273,true
-549,29,SAU,27,3,1,0,0.45,0,0.45,95.4,95.4,98.3,98.3,SH,LST,one-mfs,1,true,Region in source: Southeast (Shaybah); drawn as a lens within Wasia Formation; pinches out into Wasia Formation,Sharland2001,54;265,true
-550,30,SAU,27,3,1,0,1,0,1,65,65,88.6,88.6,LST,MRL,bracketed,0,false,Region in source: Interior,Sharland2001,54;276;278;280;282,true
-551,31,SAU,27,3,1,0,1,0,1,52,52,58.5,58.5,DOL,LST,one-mfs,0,false,Region in source: Interior,Sharland2001,54;286,true
-552,32,SAU,27,3,1,0,1,0,1,49.5,49.5,52,52,ANH,DOL,estimated,0,false,Region in source: Interior,Sharland2001,55,true
-553,33,SAU,27,3,1,0,1,0,1,39,39,49.5,49.5,LST,MRL,one-mfs,0,false,Region in source: Interior,Sharland2001,50;290,true
-554,34,SAU,27,3,1,0,1,0,1,19,19,23.4,23.4,SST,MRL,one-mfs,0,false,Region in source: Eastern Province,Sharland2001,54;295,true
-555,35,SAU,27,3,1,0,1,0,1,15,15,19,19,LST,MRL,one-mfs,0,false,Region in source: Eastern Province,Sharland2001,103;298,true
+474,1,SAU,25,3,1,0,1,0,1,568,568,610,610,LST,SST,uncertain,0,false,Region in source: NW Arabian Shield,Sharland2001,62;127,true
+475,3,SAU,25,3,1,0,1,0,1,478,478,515,515,SST,,bracketed,0,false,Region in source: Interior,Sharland2001,62;134;142;143,true
+476,4,SAU,25,3,1,0,1,0,1,446,446,472,472,SH,SST,bracketed,0,false,Region in source: Interior,Sharland2001,50;144;148,true
+477,5,SAU,25,3,1,0,1,0,1,443.5,443.5,446,446,DMT,SST,estimated,0,false,Region in source: Interior,Sharland2001,57,true
+478,6,SAU,25,3,1,0,1,0,1,424,424,443,443,SH,SLT,one-mfs,0,false,Region in source: Interior,Sharland2001,45;150,true
+479,7,SAU,25,3,1,0,1,0,1,409,409,418.5,418.5,SST,,one-mfs,0,false,Region in source: Interior,Sharland2001,48;158,true
+480,8,SAU,25,3,1,0,1,0,1,391,391,408,408,SST,LST,bracketed,0,false,Region in source: North Arabia,Sharland2001,48;161;163,true
+481,9,SAU,25,3,1,0,1,0,1,354.5,354.5,391,391,SST,,one-mfs,0,false,Region in source: North Arabia,Sharland2001,48;165,true
+482,10,SAU,25,3,1,0,1,0,1,326,326,350,350,SH,LST,one-mfs,0,false,Region in source: North Arabia,Sharland2001,48;167,true
+483,11,SAU,25,3,1,0,1,0,1,262,262,305,305,SST,SH,one-mfs,0,false,Region in source: Interior,Sharland2001,51;169,true
+484,12,SAU,25,3,1,0,1,0,1,245.8,245.8,255,255,LST,ANH,bracketed,0,false,Region in source: Interior,Sharland2001,49;174;179;183;184;186,true
+485,13,SAU,25,3,1,0,1,0,1,241,241,245.8,245.8,SH,DOL,one-mfs,0,false,Region in source: Interior,Sharland2001,91;188,true
+486,14,SAU,25,3,1,0,1,0,1,221,221,241,241,LST,SST,bracketed,0,false,Region in source: Interior,Sharland2001,91;194;195,true
+487,15,SAU,25,3,1,0,1,0,1,205.7,205.7,221,221,SST,SH,estimated,0,false,Region in source: Interior,Sharland2001,91,true
+488,16,SAU,25,3,1,0,1,0,1,180.1,180.1,193,193,LST,SH,one-mfs,0,false,Region in source: Interior,Sharland2001,90;199,true
+489,17,SAU,25,3,1,0,1,0,1,161.5,161.5,176.5,176.5,LST,SH,bracketed,0,false,Region in source: Interior,Sharland2001,50;205;207;210,true
+490,18,SAU,25,3,1,0,1,0,1,157,157,161.5,161.5,LST,,estimated,0,false,Region in source: Interior,Sharland2001,97,true
+491,19,SAU,25,3,1,0,1,0,1,153.5,153.5,157,157,LST,SH,bracketed,0,false,Region in source: Interior,Sharland2001,45;216;218,true
+492,20,SAU,25,3,1,0,1,0,1,152,152,153.5,153.5,LST,,one-mfs,0,false,Region in source: Interior,Sharland2001,97;220,true
+493,23,SAU,25,3,1,0,1,0,1,137.5,137.5,146,146,LST,,bracketed,0,false,Region in source: Interior,Sharland2001,54;237;240,true
+494,24,SAU,25,3,1,0,1,0,1,130,130,137.5,137.5,LST,,one-mfs,0,false,Region in source: Interior,Sharland2001,100;241,true
+495,25,SAU,25,3,1,0,1,0,1,125.5,125.5,130,130,LST,SH,bracketed,0,false,Region in source: Interior,Sharland2001,103;246;248,true
+496,26,SAU,25,3,1,0,1,0,1,120.5,120.5,125.5,125.5,SST,SH,one-mfs,0,false,Region in source: Interior,Sharland2001,103;249,true
+497,30,SAU,25,3,1,0,1,0,1,65,65,88.6,88.6,LST,MRL,bracketed,0,false,Region in source: Interior,Sharland2001,54;276;278;280;282,true
+498,31,SAU,25,3,1,0,1,0,1,52,52,58.5,58.5,DOL,LST,one-mfs,0,false,Region in source: Interior,Sharland2001,54;286,true
+499,32,SAU,25,3,1,0,1,0,1,49.5,49.5,52,52,ANH,DOL,estimated,0,false,Region in source: Interior,Sharland2001,55,true
+500,33,SAU,25,3,1,0,1,0,1,39,39,49.5,49.5,LST,MRL,one-mfs,0,false,Region in source: Interior,Sharland2001,50;290,true
+501,2,SAU,26,4,1,0,1,0,1,530,530,562,562,SH,LST,uncertain,0,false,Region in source: Central Arabian Shield,Sharland2001,67;130;132,true
+502,3,SAU,26,4,1,0,1,0,1,478,478,515,515,SST,,bracketed,0,false,Region in source: Interior,Sharland2001,62;134;142;143,true
+503,4,SAU,26,4,1,0,1,0,1,446,446,472,472,SH,SST,bracketed,0,false,Region in source: Interior,Sharland2001,50;144;148,true
+504,5,SAU,26,4,1,0,1,0,1,443.5,443.5,446,446,DMT,SST,estimated,0,false,Region in source: Interior,Sharland2001,57,true
+505,6,SAU,26,4,1,0,1,0,1,424,424,443,443,SH,SLT,one-mfs,0,false,Region in source: Interior,Sharland2001,45;150,true
+506,7,SAU,26,4,1,0,1,0,1,409,409,418.5,418.5,SST,,one-mfs,0,false,Region in source: Interior,Sharland2001,48;158,true
+507,11,SAU,26,4,1,0,1,0,1,262,262,305,305,SST,SH,one-mfs,0,false,Region in source: Interior,Sharland2001,51;169,true
+508,12,SAU,26,4,1,0,1,0,1,245.8,245.8,255,255,LST,ANH,bracketed,0,false,Region in source: Interior,Sharland2001,49;174;179;183;184;186,true
+509,13,SAU,26,4,1,0,1,0,1,241,241,245.8,245.8,SH,DOL,one-mfs,0,false,Region in source: Interior,Sharland2001,91;188,true
+510,14,SAU,26,4,1,0,1,0,1,221,221,241,241,LST,SST,bracketed,0,false,Region in source: Interior,Sharland2001,91;194;195,true
+511,15,SAU,26,4,1,0,1,0,1,205.7,205.7,221,221,SST,SH,estimated,0,false,Region in source: Interior,Sharland2001,91,true
+512,16,SAU,26,4,1,0,1,0,1,180.1,180.1,193,193,LST,SH,one-mfs,0,false,Region in source: Interior,Sharland2001,90;199,true
+513,17,SAU,26,4,1,0,1,0,1,161.5,161.5,176.5,176.5,LST,SH,bracketed,0,false,Region in source: Interior,Sharland2001,50;205;207;210,true
+514,18,SAU,26,4,1,0,1,0,1,157,157,161.5,161.5,LST,,estimated,0,false,Region in source: Interior,Sharland2001,97,true
+515,19,SAU,26,4,1,0,1,0,1,153.5,153.5,157,157,LST,SH,bracketed,0,false,Region in source: Interior,Sharland2001,45;216;218,true
+516,20,SAU,26,4,1,0,1,0,1,152,152,153.5,153.5,LST,,one-mfs,0,false,Region in source: Interior,Sharland2001,97;220,true
+517,23,SAU,26,4,1,0,1,0,1,137.5,137.5,146,146,LST,,bracketed,0,false,Region in source: Interior,Sharland2001,54;237;240,true
+518,24,SAU,26,4,1,0,1,0,1,130,130,137.5,137.5,LST,,one-mfs,0,false,Region in source: Interior,Sharland2001,100;241,true
+519,25,SAU,26,4,1,0,1,0,1,125.5,125.5,130,130,LST,SH,bracketed,0,false,Region in source: Interior,Sharland2001,103;246;248,true
+520,26,SAU,26,4,1,0,1,0,1,120.5,120.5,125.5,125.5,SST,SH,one-mfs,0,false,Region in source: Interior,Sharland2001,103;249,true
+521,28,SAU,26,4,1,0,1,0,1,92,92,111.5,111.5,SST,LST,bracketed,0,false,Region in source: Interior and Eastern Province,Sharland2001,54;256;259;263;271;273,true
+522,30,SAU,26,4,1,0,1,0,1,65,65,88.6,88.6,LST,MRL,bracketed,0,false,Region in source: Interior,Sharland2001,54;276;278;280;282,true
+523,31,SAU,26,4,1,0,1,0,1,52,52,58.5,58.5,DOL,LST,one-mfs,0,false,Region in source: Interior,Sharland2001,54;286,true
+524,32,SAU,26,4,1,0,1,0,1,49.5,49.5,52,52,ANH,DOL,estimated,0,false,Region in source: Interior,Sharland2001,55,true
+525,33,SAU,26,4,1,0,1,0,1,39,39,49.5,49.5,LST,MRL,one-mfs,0,false,Region in source: Interior,Sharland2001,50;290,true
+526,3,SAU,27,5,1,0,1,0,1,478,478,515,515,SST,,bracketed,0,false,Region in source: Interior,Sharland2001,62;134;142;143,true
+527,4,SAU,27,5,1,0,1,0,1,446,446,472,472,SH,SST,bracketed,0,false,Region in source: Interior,Sharland2001,50;144;148,true
+528,5,SAU,27,5,1,0,1,0,1,443.5,443.5,446,446,DMT,SST,estimated,0,false,Region in source: Interior,Sharland2001,57,true
+529,6,SAU,27,5,1,0,1,0,1,424,424,443,443,SH,SLT,one-mfs,0,false,Region in source: Interior,Sharland2001,45;150,true
+530,7,SAU,27,5,1,0,1,0,1,409,409,418.5,418.5,SST,,one-mfs,0,false,Region in source: Interior,Sharland2001,48;158,true
+531,11,SAU,27,5,1,0,1,0,1,262,262,305,305,SST,SH,one-mfs,0,false,Region in source: Interior,Sharland2001,51;169,true
+532,12,SAU,27,5,1,0,1,0,1,245.8,245.8,255,255,LST,ANH,bracketed,0,false,Region in source: Interior,Sharland2001,49;174;179;183;184;186,true
+533,13,SAU,27,5,1,0,1,0,1,241,241,245.8,245.8,SH,DOL,one-mfs,0,false,Region in source: Interior,Sharland2001,91;188,true
+534,14,SAU,27,5,1,0,1,0,1,221,221,241,241,LST,SST,bracketed,0,false,Region in source: Interior,Sharland2001,91;194;195,true
+535,15,SAU,27,5,1,0,1,0,1,205.7,205.7,221,221,SST,SH,estimated,0,false,Region in source: Interior,Sharland2001,91,true
+536,16,SAU,27,5,1,0,1,0,1,180.1,180.1,193,193,LST,SH,one-mfs,0,false,Region in source: Interior,Sharland2001,90;199,true
+537,17,SAU,27,5,1,0,1,0,1,161.5,161.5,176.5,176.5,LST,SH,bracketed,0,false,Region in source: Interior,Sharland2001,50;205;207;210,true
+538,18,SAU,27,5,1,0,1,0,1,157,157,161.5,161.5,LST,,estimated,0,false,Region in source: Interior,Sharland2001,97,true
+539,19,SAU,27,5,1,0,1,0,1,153.5,153.5,157,157,LST,SH,bracketed,0,false,Region in source: Interior,Sharland2001,45;216;218,true
+540,20,SAU,27,5,1,0,1,0,1,152,152,153.5,153.5,LST,,one-mfs,0,false,Region in source: Interior,Sharland2001,97;220,true
+541,21,SAU,27,5,1,0,1,0,1,150.5,150.5,152,152,LST,ANH,bracketed,0,false,Region in source: Eastern Province,Sharland2001,100;222;226;228,true
+542,22,SAU,27,5,1,0,1,0,1,146,146,150.5,150.5,ANH,,estimated,0,false,Region in source: Eastern Province,Sharland2001,54;230,true
+543,23,SAU,27,5,1,0,1,0,1,137.5,137.5,146,146,LST,,bracketed,0,false,Region in source: Interior,Sharland2001,54;237;240,true
+544,24,SAU,27,5,1,0,1,0,1,130,130,137.5,137.5,LST,,one-mfs,0,false,Region in source: Interior,Sharland2001,100;241,true
+545,25,SAU,27,5,1,0,1,0,1,125.5,125.5,130,130,LST,SH,bracketed,0,false,Region in source: Interior,Sharland2001,103;246;248,true
+546,26,SAU,27,5,1,0,1,0,1,120.5,120.5,125.5,125.5,SST,SH,one-mfs,0,false,Region in source: Interior,Sharland2001,103;249,true
+547,27,SAU,27,5,1,0,1,0,1,114,114,120.5,120.5,LST,,one-mfs,0,false,Region in source: Eastern Province,Sharland2001,42;250,true
+548,28,SAU,27,5,1,0,1,0,1,92,92,111.5,111.5,SST,LST,bracketed,0,false,Region in source: Interior and Eastern Province,Sharland2001,54;256;259;263;271;273,true
+549,29,SAU,27,5,1,0,0.45,0,0.45,95.4,95.4,98.3,98.3,SH,LST,one-mfs,1,true,Region in source: Southeast (Shaybah); drawn as a lens within Wasia Formation; pinches out into Wasia Formation,Sharland2001,54;265,true
+550,30,SAU,27,5,1,0,1,0,1,65,65,88.6,88.6,LST,MRL,bracketed,0,false,Region in source: Interior,Sharland2001,54;276;278;280;282,true
+551,31,SAU,27,5,1,0,1,0,1,52,52,58.5,58.5,DOL,LST,one-mfs,0,false,Region in source: Interior,Sharland2001,54;286,true
+552,32,SAU,27,5,1,0,1,0,1,49.5,49.5,52,52,ANH,DOL,estimated,0,false,Region in source: Interior,Sharland2001,55,true
+553,33,SAU,27,5,1,0,1,0,1,39,39,49.5,49.5,LST,MRL,one-mfs,0,false,Region in source: Interior,Sharland2001,50;290,true
+554,34,SAU,27,5,1,0,1,0,1,19,19,23.4,23.4,SST,MRL,one-mfs,0,false,Region in source: Eastern Province,Sharland2001,54;295,true
+555,35,SAU,27,5,1,0,1,0,1,15,15,19,19,LST,MRL,one-mfs,0,false,Region in source: Eastern Province,Sharland2001,103;298,true
 556,36,KWT,28,1,1,0,1,0,1,391,391,408,408,SST,LST,bracketed,0,false,Region in source: Subsurface,Sharland2001,48;161;163,true
 557,37,KWT,28,1,1,0,1,0,1,248.3,248.3,255,255,LST,ANH,bracketed,0,false,Region in source: Subsurface,Sharland2001,49;179;183,true
 558,38,KWT,28,1,1,0,1,0,1,241,241,248.3,248.3,SH,DOL,one-mfs,0,false,Region in source: Subsurface,Sharland2001,91;184,true
@@ -634,3 +634,16 @@ id,formation_id,country_iso3,sub_column_id,sub_order,piece,x_tl,x_tr,x_bl,x_br,t
 633,389,TUR,31,2,2,0,0.5,0,0.5,65,65,72,72,MRL,SH,one-mfs,0,true,Region in source: Southeast Turkey; drawn in 2 steps beside overlapping units,Sharland2001,54;282,true
 634,390,TUR,31,2,1,0,1,0,1,45,45,55,55,SST,CGL,estimated,0,false,Region in source: Southeast Turkey,Sharland2001,103,true
 635,391,TUR,31,2,1,0,1,0,1,37,37,45,45,LST,,estimated,0,false,Region in source: Southeast Turkey,Sharland2001,103,true
+636,392,SAU,32,1,1,0,1,0,1,76,76,101.2,101.2,SST,SH,published,0,false,Region in source: NW Red Sea,Hughes1999,,true
+637,393,SAU,32,1,1,0,1,0,1,21.5,21.5,25.5,25.5,CGL,LST,published,0,false,Region in source: NW Red Sea,HughesJohnson2005,,true
+638,394,SAU,32,1,1,0,1,0,1,18.5,18.5,21.5,21.5,SST,SH,published,0,false,Region in source: Red Sea coast,HughesJohnson2005,,true
+639,395,SAU,32,1,1,0,1,0,1,15.4,15.4,18.5,18.5,LST,MRL,published,0,false,Region in source: NW Red Sea,HughesJohnson2005,,true
+640,396,SAU,32,1,1,0,1,0,1,10.8,10.8,15.4,15.4,SH,ANH,published,0,false,Region in source: Red Sea coast,HughesJohnson2005,,true
+641,397,SAU,32,1,1,0,1,0,1,9.2,9.2,10.8,10.8,HAL,ANH,published,0,false,Region in source: Red Sea coast,HughesJohnson2005,,true
+642,398,SAU,32,1,1,0,1,0,1,6.2,6.2,9.2,9.2,SST,CGL,published,0,false,Region in source: Red Sea coast,HughesJohnson2005,,true
+643,399,SAU,32,1,1,0,1,0,1,0,0,4.4,4.4,SST,LST,published,0,false,Region in source: NW Red Sea,HughesJohnson2005,,true
+644,394,SAU,33,2,1,0,1,0,1,18.5,18.5,21.5,21.5,SST,SH,published,0,false,Region in source: Red Sea coast,HughesJohnson2005,,true
+645,396,SAU,33,2,1,0,1,0,1,10.8,10.8,15.4,15.4,SH,ANH,published,0,false,Region in source: Red Sea coast,HughesJohnson2005,,true
+646,397,SAU,33,2,1,0,1,0,1,9.2,9.2,10.8,10.8,HAL,ANH,published,0,false,Region in source: Red Sea coast,HughesJohnson2005,,true
+647,398,SAU,33,2,1,0,1,0,1,6.2,6.2,9.2,9.2,SST,CGL,published,0,false,Region in source: Red Sea coast,HughesJohnson2005,,true
+648,400,SAU,33,2,1,0,1,0,1,21,21,30,30,VOL,SH,published,0,false,Region in source: SW Red Sea,Fedorik2023,,true

@@ -1,74 +1,1572 @@
 {
- "_note": "Sub-columns: the named areas each country column is split into, from the regions Sharland et al. (2001) name in their regional descriptions and correlation entries. Order is left to right in the chart. Rings are approximate areas drawn by hand (longitude, latitude, EPSG:4326), not survey boundaries. 'regions' maps the region text of each formation row to the sub-columns it occupies (first and last, 1-based).",
+ "_note": "Sub-columns: the named areas each country column is split into, from the regions Sharland et al. (2001) name in their regional descriptions and correlation entries. Order is left to right in the chart. Rings are approximate areas drawn by hand (longitude, latitude, EPSG:4326), not survey boundaries. 'regions' maps the region text of each formation row to the sub-columns it occupies (first and last, 1-based). Sub-columns marked added come from works beyond Sharland et al. (2001); their ids follow all others so earlier ids stay the same.",
  "countries": {
-  "JOR": {"subs": [
-    {"code": "W", "name": "West and south", "basis": "Outcrops along the Dead Sea rift and in south Jordan", "ring": [[35.0,29.3],[35.9,29.2],[36.3,30.0],[36.1,31.2],[35.9,32.3],[35.6,32.7],[35.5,31.6],[35.2,30.5]]},
-    {"code": "NE", "name": "Northeast", "basis": "Subsurface of the northern and northeastern highlands", "ring": [[36.1,31.2],[36.3,30.0],[37.5,30.3],[38.8,31.6],[39.2,32.3],[37.5,32.6],[35.9,32.3]]}],
-   "regions": {"Southwest outcrop": [1,1], "South Jordan": [1,1], "Dead Sea outcrop": [1,1], "Western outcrop": [1,1], "Western Jordan": [1,1], "Southwest": [1,1],
-     "Subsurface": [2,2], "Northern highlands subsurface": [2,2], "Northeast highlands": [2,2],
-     "Western outcrop and subsurface": [1,2], "Widespread": [1,2], "Ajlun Group": [1,2], "Belqa Group": [1,2]}},
-  "SYR": {"subs": [
-    {"code": "W", "name": "West", "basis": "Western outcrops and the Levant margin", "ring": [[35.8,33.3],[36.6,33.6],[36.9,34.6],[36.7,35.9],[36.2,36.4],[35.8,35.6],[35.9,34.6]]},
-    {"code": "P", "name": "Palmyra", "basis": "Palmyra fold belt and Sinjar trend", "ring": [[36.9,34.0],[38.6,34.2],[39.8,34.9],[39.6,35.5],[38.2,35.3],[37.0,34.9]]},
-    {"code": "E", "name": "East", "basis": "Eastern subsurface, Euphrates graben and northeast Syria", "ring": [[38.3,33.4],[40.9,34.4],[41.3,36.4],[42.2,37.1],[40.5,36.9],[39.6,35.5],[39.8,34.9],[38.6,34.2]]}],
-   "regions": {"West Syria": [1,1], "Western outcrop": [1,1], "Subsurface": [1,3], "East Syria (Tanf Group)": [3,3], "East Syria": [3,3], "Northeast Syria": [3,3], "Southeast subsurface": [3,3],
-     "Palmyra-Sinjar basins": [2,2], "Palmyra": [2,2], "Palmyra-Sinjar": [2,2], "Palmyra and Euphrates": [2,3], "Sinjar and Palmyra": [2,2],
-     "Southeast subsurface and Palmyra": [2,3], "West and Euphrates graben": [1,3], "Southeast and west": [1,3]}},
-  "IRQ": {"subs": [
-    {"code": "W", "name": "West", "basis": "Western Desert and the western shelf", "ring": [[39.5,32.2],[41.2,31.5],[42.7,30.0],[43.5,31.2],[42.8,33.0],[41.2,34.4],[39.5,33.4]]},
-    {"code": "S", "name": "South", "basis": "South Iraq subsurface", "ring": [[43.5,31.2],[44.8,29.7],[46.5,29.1],[48.4,29.9],[47.8,31.6],[46.4,32.6],[44.8,32.5]]},
-    {"code": "C", "name": "Central", "basis": "Central Iraq and the Kirkuk embayment", "ring": [[42.8,33.0],[44.8,32.5],[46.4,32.6],[45.9,34.2],[44.6,35.5],[43.4,35.4],[42.4,34.6]]},
-    {"code": "N", "name": "North", "basis": "North and northeast Iraq outcrop and basin", "ring": [[42.4,34.6],[43.4,35.4],[44.6,35.5],[45.9,34.2],[46.2,35.6],[45.0,37.2],[42.4,37.2],[41.3,36.4]]}],
-   "regions": {"Western Desert and north": [1,4], "Western Desert": [1,1], "Western shelf": [1,1], "Western Iraq": [1,1],
-     "South Iraq": [2,2], "Shelf": [2,3], "Platform": [1,3], "Subsurface": [1,3],
-     "Central Iraq": [3,3], "Kirkuk embayment": [3,3], "Central and north Iraq": [3,4], "North and central Iraq": [3,4],
-     "North Iraq": [4,4], "North Iraq outcrop": [4,4], "Basin": [3,4], "Northeast basin": [4,4], "Foreland": [2,4]}},
-  "IRN": {"subs": [
-    {"code": "L", "name": "Lurestan", "basis": "Lurestan, northwest Zagros", "ring": [[46.0,33.9],[47.2,33.2],[48.6,32.9],[49.2,33.8],[47.8,34.6],[46.4,34.8]]},
-    {"code": "K", "name": "Khuzestan", "basis": "Khuzestan and the Dezful embayment", "ring": [[47.6,31.0],[48.9,30.0],[50.3,30.2],[50.6,31.3],[49.2,32.4],[48.2,32.2]]},
-    {"code": "F", "name": "Fars", "basis": "Interior and coastal Fars", "ring": [[50.3,30.2],[51.6,28.4],[53.6,27.0],[56.2,26.8],[55.8,28.4],[53.4,29.9],[51.6,31.0],[50.6,31.3]]},
-    {"code": "A", "name": "Alborz and central Iran", "basis": "Alborz range and central Iran", "ring": [[50.0,36.6],[52.6,36.0],[55.0,35.8],[55.6,33.2],[53.0,32.6],[51.0,33.6],[49.8,35.2]]}],
-   "regions": {"Zagros": [1,3], "Zagros foredeep": [1,3], "Alborz and central Iran": [4,4], "Alborz and Zagros": [1,4], "Alborz": [4,4], "Central Iran": [4,4],
-     "Coastal Fars": [3,3], "Fars and Khuzestan": [2,3], "Lurestan (Garau basin)": [1,1], "Khuzestan": [2,2], "Fars": [3,3]}},
-  "OMN": {"subs": [
-    {"code": "D", "name": "Dhofar", "basis": "Dhofar, south Oman", "ring": [[53.1,16.7],[54.8,16.9],[55.8,17.7],[55.5,18.6],[53.8,18.9],[52.8,18.0]]},
-    {"code": "I", "name": "Interior", "basis": "Interior Oman subsurface and the South Oman Salt Basin", "ring": [[55.2,19.5],[57.4,19.0],[57.8,20.8],[57.2,22.0],[55.6,22.4],[55.0,21.0]]},
-    {"code": "N", "name": "North Oman", "basis": "North Oman subsurface and foreland", "ring": [[55.6,22.4],[57.2,22.0],[58.4,22.4],[57.6,23.1],[56.4,23.3],[55.8,23.0]]},
-    {"code": "M", "name": "Oman Mountains", "basis": "Oman Mountains outcrop and foredeep", "ring": [[56.2,24.4],[57.0,23.4],[58.4,22.9],[59.5,22.5],[59.7,22.9],[58.6,23.7],[57.2,24.0],[56.4,24.8]]}],
-   "regions": {"Dhofar": [1,1], "Dhofar (basinal)": [1,1], "Interior": [2,3], "South Oman Salt Basin": [2,2], "Interior and foredeep": [2,4],
-     "North Oman": [3,3], "North Oman outcrop": [3,4], "Oman Mountains": [4,4], "Oman Mountains foredeep": [4,4]}},
-  "YEM": {"subs": [
-    {"code": "W", "name": "Marib and Sab'atayn", "basis": "Marib and Sab'atayn basins", "ring": [[44.9,15.1],[46.1,14.8],[47.3,15.2],[47.4,16.2],[46.2,16.4],[45.0,16.0]]},
-    {"code": "E", "name": "Masila and east", "basis": "Masila basin and eastern Yemen", "ring": [[47.6,14.9],[49.1,14.6],[50.6,15.2],[51.4,16.2],[50.0,16.6],[48.2,16.2]]}],
-   "regions": {"South Yemen": [1,2], "Sab’atayn and Marib basins": [1,1], "Sab’atayn basin": [1,1], "Sab’atayn and Masila basins": [1,2],
-     "Masila basin": [2,2], "Eastern Yemen": [2,2], "Shihr Group": [2,2]}},
-  "ARE": {"subs": [
-    {"code": "AD", "name": "Abu Dhabi", "basis": "Abu Dhabi subsurface", "ring": [[51.6,24.2],[53.0,24.1],[54.4,24.3],[55.0,24.0],[55.3,23.2],[54.0,22.9],[52.6,23.0]]},
-    {"code": "DN", "name": "Dubai and north", "basis": "Dubai and the northern Emirates", "ring": [[54.7,24.7],[55.5,25.3],[56.0,25.8],[56.0,24.9],[55.6,24.3],[55.0,24.2]]},
-    {"code": "EM", "name": "East and Musandam", "basis": "Eastern UAE and Musandam outcrops", "ring": [[56.0,24.9],[56.4,24.9],[56.45,25.7],[56.25,26.3],[56.0,25.8]]}],
-   "regions": {"Subsurface": [1,2], "Abu Dhabi": [1,1], "Bab basin": [1,1], "Subsurface (west)": [1,1], "Dubai and north": [2,2], "North UAE": [2,3],
-     "East UAE": [3,3], "Musandam outcrop": [3,3], "Foredeep": [2,3], "Onshore and outcrop": [1,3]}},
-  "QAT": {"subs": [
-    {"code": "Q", "name": "Qatar", "basis": "Qatar peninsula subsurface", "ring": [[50.8,24.6],[51.6,24.6],[51.65,26.05],[51.2,26.15],[50.8,25.5]]}],
-   "regions": {"Subsurface": [1,1], "Outcrop and subsurface": [1,1]}},
-  "BHR": {"subs": [
-    {"code": "B", "name": "Bahrain", "basis": "Not covered by the source", "ring": null}],
-   "regions": {}},
-  "SAU": {"subs": [
-    {"code": "N", "name": "North", "basis": "North Arabia and the northwest Arabian Shield", "ring": [[37.0,29.5],[39.5,28.0],[42.5,28.8],[43.5,30.5],[41.0,31.8],[38.5,31.4]]},
-    {"code": "C", "name": "Central", "basis": "Central Arabia outcrop belt and interior subsurface", "ring": [[42.0,22.0],[45.5,21.5],[47.5,23.5],[47.0,26.5],[44.5,27.5],[42.5,26.0]]},
-    {"code": "E", "name": "Eastern Province", "basis": "Eastern Province subsurface", "ring": [[47.5,23.5],[49.5,23.0],[51.0,24.3],[50.2,26.8],[48.5,28.0],[47.0,26.5]]}],
-   "regions": {"NW Arabian Shield": [1,1], "Central Arabian Shield": [2,2], "Interior": [1,3], "North Arabia": [1,1], "Eastern Province": [3,3],
-     "Interior and Eastern Province": [2,3], "Southeast (Shaybah)": [3,3]}},
-  "KWT": {"subs": [
-    {"code": "K", "name": "Kuwait", "basis": "Kuwait subsurface", "ring": [[46.6,29.1],[47.4,29.0],[47.7,28.6],[48.35,28.55],[48.1,29.4],[47.7,30.05],[46.6,30.0]]}],
-   "regions": {"Subsurface": [1,1]}},
-  "LBN": {"subs": [
-    {"code": "ML", "name": "Mount Lebanon", "basis": "Mount Lebanon outcrop", "ring": [[35.5,33.3],[35.9,33.4],[36.3,34.4],[36.0,34.6],[35.6,34.0]]}],
-   "regions": {"Mount Lebanon": [1,1]}},
-  "TUR": {"subs": [
-    {"code": "M", "name": "Mardin and Derik", "basis": "Mardin high, Derik and Hazro areas", "ring": [[39.8,37.0],[41.8,37.1],[41.6,38.3],[40.0,38.3],[39.6,37.6]]},
-    {"code": "H", "name": "Hakkari", "basis": "Hakkari province", "ring": [[42.4,37.2],[44.3,37.0],[44.5,37.8],[43.4,38.0],[42.5,37.7]]}],
-   "regions": {"Derik-Mardin": [1,1], "Mardin high": [1,1], "Hazro area": [1,1], "Hakkari": [2,2], "Southeast Turkey": [1,2]}}
+  "JOR": {
+   "subs": [
+    {
+     "code": "W",
+     "name": "West and south",
+     "basis": "Outcrops along the Dead Sea rift and in south Jordan",
+     "ring": [
+      [
+       35.0,
+       29.3
+      ],
+      [
+       35.9,
+       29.2
+      ],
+      [
+       36.3,
+       30.0
+      ],
+      [
+       36.1,
+       31.2
+      ],
+      [
+       35.9,
+       32.3
+      ],
+      [
+       35.6,
+       32.7
+      ],
+      [
+       35.5,
+       31.6
+      ],
+      [
+       35.2,
+       30.5
+      ]
+     ]
+    },
+    {
+     "code": "NE",
+     "name": "Northeast",
+     "basis": "Subsurface of the northern and northeastern highlands",
+     "ring": [
+      [
+       36.1,
+       31.2
+      ],
+      [
+       36.3,
+       30.0
+      ],
+      [
+       37.5,
+       30.3
+      ],
+      [
+       38.8,
+       31.6
+      ],
+      [
+       39.2,
+       32.3
+      ],
+      [
+       37.5,
+       32.6
+      ],
+      [
+       35.9,
+       32.3
+      ]
+     ]
+    }
+   ],
+   "regions": {
+    "Southwest outcrop": [
+     1,
+     1
+    ],
+    "South Jordan": [
+     1,
+     1
+    ],
+    "Dead Sea outcrop": [
+     1,
+     1
+    ],
+    "Western outcrop": [
+     1,
+     1
+    ],
+    "Western Jordan": [
+     1,
+     1
+    ],
+    "Southwest": [
+     1,
+     1
+    ],
+    "Subsurface": [
+     2,
+     2
+    ],
+    "Northern highlands subsurface": [
+     2,
+     2
+    ],
+    "Northeast highlands": [
+     2,
+     2
+    ],
+    "Western outcrop and subsurface": [
+     1,
+     2
+    ],
+    "Widespread": [
+     1,
+     2
+    ],
+    "Ajlun Group": [
+     1,
+     2
+    ],
+    "Belqa Group": [
+     1,
+     2
+    ]
+   }
+  },
+  "SYR": {
+   "subs": [
+    {
+     "code": "W",
+     "name": "West",
+     "basis": "Western outcrops and the Levant margin",
+     "ring": [
+      [
+       35.8,
+       33.3
+      ],
+      [
+       36.6,
+       33.6
+      ],
+      [
+       36.9,
+       34.6
+      ],
+      [
+       36.7,
+       35.9
+      ],
+      [
+       36.2,
+       36.4
+      ],
+      [
+       35.8,
+       35.6
+      ],
+      [
+       35.9,
+       34.6
+      ]
+     ]
+    },
+    {
+     "code": "P",
+     "name": "Palmyra",
+     "basis": "Palmyra fold belt and Sinjar trend",
+     "ring": [
+      [
+       36.9,
+       34.0
+      ],
+      [
+       38.6,
+       34.2
+      ],
+      [
+       39.8,
+       34.9
+      ],
+      [
+       39.6,
+       35.5
+      ],
+      [
+       38.2,
+       35.3
+      ],
+      [
+       37.0,
+       34.9
+      ]
+     ]
+    },
+    {
+     "code": "E",
+     "name": "East",
+     "basis": "Eastern subsurface, Euphrates graben and northeast Syria",
+     "ring": [
+      [
+       38.3,
+       33.4
+      ],
+      [
+       40.9,
+       34.4
+      ],
+      [
+       41.3,
+       36.4
+      ],
+      [
+       42.2,
+       37.1
+      ],
+      [
+       40.5,
+       36.9
+      ],
+      [
+       39.6,
+       35.5
+      ],
+      [
+       39.8,
+       34.9
+      ],
+      [
+       38.6,
+       34.2
+      ]
+     ]
+    }
+   ],
+   "regions": {
+    "West Syria": [
+     1,
+     1
+    ],
+    "Western outcrop": [
+     1,
+     1
+    ],
+    "Subsurface": [
+     1,
+     3
+    ],
+    "East Syria (Tanf Group)": [
+     3,
+     3
+    ],
+    "East Syria": [
+     3,
+     3
+    ],
+    "Northeast Syria": [
+     3,
+     3
+    ],
+    "Southeast subsurface": [
+     3,
+     3
+    ],
+    "Palmyra-Sinjar basins": [
+     2,
+     2
+    ],
+    "Palmyra": [
+     2,
+     2
+    ],
+    "Palmyra-Sinjar": [
+     2,
+     2
+    ],
+    "Palmyra and Euphrates": [
+     2,
+     3
+    ],
+    "Sinjar and Palmyra": [
+     2,
+     2
+    ],
+    "Southeast subsurface and Palmyra": [
+     2,
+     3
+    ],
+    "West and Euphrates graben": [
+     1,
+     3
+    ],
+    "Southeast and west": [
+     1,
+     3
+    ]
+   }
+  },
+  "IRQ": {
+   "subs": [
+    {
+     "code": "W",
+     "name": "West",
+     "basis": "Western Desert and the western shelf",
+     "ring": [
+      [
+       39.5,
+       32.2
+      ],
+      [
+       41.2,
+       31.5
+      ],
+      [
+       42.7,
+       30.0
+      ],
+      [
+       43.5,
+       31.2
+      ],
+      [
+       42.8,
+       33.0
+      ],
+      [
+       41.2,
+       34.4
+      ],
+      [
+       39.5,
+       33.4
+      ]
+     ]
+    },
+    {
+     "code": "S",
+     "name": "South",
+     "basis": "South Iraq subsurface",
+     "ring": [
+      [
+       43.5,
+       31.2
+      ],
+      [
+       44.8,
+       29.7
+      ],
+      [
+       46.5,
+       29.1
+      ],
+      [
+       48.4,
+       29.9
+      ],
+      [
+       47.8,
+       31.6
+      ],
+      [
+       46.4,
+       32.6
+      ],
+      [
+       44.8,
+       32.5
+      ]
+     ]
+    },
+    {
+     "code": "C",
+     "name": "Central",
+     "basis": "Central Iraq and the Kirkuk embayment",
+     "ring": [
+      [
+       42.8,
+       33.0
+      ],
+      [
+       44.8,
+       32.5
+      ],
+      [
+       46.4,
+       32.6
+      ],
+      [
+       45.9,
+       34.2
+      ],
+      [
+       44.6,
+       35.5
+      ],
+      [
+       43.4,
+       35.4
+      ],
+      [
+       42.4,
+       34.6
+      ]
+     ]
+    },
+    {
+     "code": "N",
+     "name": "North",
+     "basis": "North and northeast Iraq outcrop and basin",
+     "ring": [
+      [
+       42.4,
+       34.6
+      ],
+      [
+       43.4,
+       35.4
+      ],
+      [
+       44.6,
+       35.5
+      ],
+      [
+       45.9,
+       34.2
+      ],
+      [
+       46.2,
+       35.6
+      ],
+      [
+       45.0,
+       37.2
+      ],
+      [
+       42.4,
+       37.2
+      ],
+      [
+       41.3,
+       36.4
+      ]
+     ]
+    }
+   ],
+   "regions": {
+    "Western Desert and north": [
+     1,
+     4
+    ],
+    "Western Desert": [
+     1,
+     1
+    ],
+    "Western shelf": [
+     1,
+     1
+    ],
+    "Western Iraq": [
+     1,
+     1
+    ],
+    "South Iraq": [
+     2,
+     2
+    ],
+    "Shelf": [
+     2,
+     3
+    ],
+    "Platform": [
+     1,
+     3
+    ],
+    "Subsurface": [
+     1,
+     3
+    ],
+    "Central Iraq": [
+     3,
+     3
+    ],
+    "Kirkuk embayment": [
+     3,
+     3
+    ],
+    "Central and north Iraq": [
+     3,
+     4
+    ],
+    "North and central Iraq": [
+     3,
+     4
+    ],
+    "North Iraq": [
+     4,
+     4
+    ],
+    "North Iraq outcrop": [
+     4,
+     4
+    ],
+    "Basin": [
+     3,
+     4
+    ],
+    "Northeast basin": [
+     4,
+     4
+    ],
+    "Foreland": [
+     2,
+     4
+    ]
+   }
+  },
+  "IRN": {
+   "subs": [
+    {
+     "code": "L",
+     "name": "Lurestan",
+     "basis": "Lurestan, northwest Zagros",
+     "ring": [
+      [
+       46.0,
+       33.9
+      ],
+      [
+       47.2,
+       33.2
+      ],
+      [
+       48.6,
+       32.9
+      ],
+      [
+       49.2,
+       33.8
+      ],
+      [
+       47.8,
+       34.6
+      ],
+      [
+       46.4,
+       34.8
+      ]
+     ]
+    },
+    {
+     "code": "K",
+     "name": "Khuzestan",
+     "basis": "Khuzestan and the Dezful embayment",
+     "ring": [
+      [
+       47.6,
+       31.0
+      ],
+      [
+       48.9,
+       30.0
+      ],
+      [
+       50.3,
+       30.2
+      ],
+      [
+       50.6,
+       31.3
+      ],
+      [
+       49.2,
+       32.4
+      ],
+      [
+       48.2,
+       32.2
+      ]
+     ]
+    },
+    {
+     "code": "F",
+     "name": "Fars",
+     "basis": "Interior and coastal Fars",
+     "ring": [
+      [
+       50.3,
+       30.2
+      ],
+      [
+       51.6,
+       28.4
+      ],
+      [
+       53.6,
+       27.0
+      ],
+      [
+       56.2,
+       26.8
+      ],
+      [
+       55.8,
+       28.4
+      ],
+      [
+       53.4,
+       29.9
+      ],
+      [
+       51.6,
+       31.0
+      ],
+      [
+       50.6,
+       31.3
+      ]
+     ]
+    },
+    {
+     "code": "A",
+     "name": "Alborz and central Iran",
+     "basis": "Alborz range and central Iran",
+     "ring": [
+      [
+       50.0,
+       36.6
+      ],
+      [
+       52.6,
+       36.0
+      ],
+      [
+       55.0,
+       35.8
+      ],
+      [
+       55.6,
+       33.2
+      ],
+      [
+       53.0,
+       32.6
+      ],
+      [
+       51.0,
+       33.6
+      ],
+      [
+       49.8,
+       35.2
+      ]
+     ]
+    }
+   ],
+   "regions": {
+    "Zagros": [
+     1,
+     3
+    ],
+    "Zagros foredeep": [
+     1,
+     3
+    ],
+    "Alborz and central Iran": [
+     4,
+     4
+    ],
+    "Alborz and Zagros": [
+     1,
+     4
+    ],
+    "Alborz": [
+     4,
+     4
+    ],
+    "Central Iran": [
+     4,
+     4
+    ],
+    "Coastal Fars": [
+     3,
+     3
+    ],
+    "Fars and Khuzestan": [
+     2,
+     3
+    ],
+    "Lurestan (Garau basin)": [
+     1,
+     1
+    ],
+    "Khuzestan": [
+     2,
+     2
+    ],
+    "Fars": [
+     3,
+     3
+    ]
+   }
+  },
+  "OMN": {
+   "subs": [
+    {
+     "code": "D",
+     "name": "Dhofar",
+     "basis": "Dhofar, south Oman",
+     "ring": [
+      [
+       53.1,
+       16.7
+      ],
+      [
+       54.8,
+       16.9
+      ],
+      [
+       55.8,
+       17.7
+      ],
+      [
+       55.5,
+       18.6
+      ],
+      [
+       53.8,
+       18.9
+      ],
+      [
+       52.8,
+       18.0
+      ]
+     ]
+    },
+    {
+     "code": "I",
+     "name": "Interior",
+     "basis": "Interior Oman subsurface and the South Oman Salt Basin",
+     "ring": [
+      [
+       55.2,
+       19.5
+      ],
+      [
+       57.4,
+       19.0
+      ],
+      [
+       57.8,
+       20.8
+      ],
+      [
+       57.2,
+       22.0
+      ],
+      [
+       55.6,
+       22.4
+      ],
+      [
+       55.0,
+       21.0
+      ]
+     ]
+    },
+    {
+     "code": "N",
+     "name": "North Oman",
+     "basis": "North Oman subsurface and foreland",
+     "ring": [
+      [
+       55.6,
+       22.4
+      ],
+      [
+       57.2,
+       22.0
+      ],
+      [
+       58.4,
+       22.4
+      ],
+      [
+       57.6,
+       23.1
+      ],
+      [
+       56.4,
+       23.3
+      ],
+      [
+       55.8,
+       23.0
+      ]
+     ]
+    },
+    {
+     "code": "M",
+     "name": "Oman Mountains",
+     "basis": "Oman Mountains outcrop and foredeep",
+     "ring": [
+      [
+       56.2,
+       24.4
+      ],
+      [
+       57.0,
+       23.4
+      ],
+      [
+       58.4,
+       22.9
+      ],
+      [
+       59.5,
+       22.5
+      ],
+      [
+       59.7,
+       22.9
+      ],
+      [
+       58.6,
+       23.7
+      ],
+      [
+       57.2,
+       24.0
+      ],
+      [
+       56.4,
+       24.8
+      ]
+     ]
+    }
+   ],
+   "regions": {
+    "Dhofar": [
+     1,
+     1
+    ],
+    "Dhofar (basinal)": [
+     1,
+     1
+    ],
+    "Interior": [
+     2,
+     3
+    ],
+    "South Oman Salt Basin": [
+     2,
+     2
+    ],
+    "Interior and foredeep": [
+     2,
+     4
+    ],
+    "North Oman": [
+     3,
+     3
+    ],
+    "North Oman outcrop": [
+     3,
+     4
+    ],
+    "Oman Mountains": [
+     4,
+     4
+    ],
+    "Oman Mountains foredeep": [
+     4,
+     4
+    ]
+   }
+  },
+  "YEM": {
+   "subs": [
+    {
+     "code": "W",
+     "name": "Marib and Sab'atayn",
+     "basis": "Marib and Sab'atayn basins",
+     "ring": [
+      [
+       44.9,
+       15.1
+      ],
+      [
+       46.1,
+       14.8
+      ],
+      [
+       47.3,
+       15.2
+      ],
+      [
+       47.4,
+       16.2
+      ],
+      [
+       46.2,
+       16.4
+      ],
+      [
+       45.0,
+       16.0
+      ]
+     ]
+    },
+    {
+     "code": "E",
+     "name": "Masila and east",
+     "basis": "Masila basin and eastern Yemen",
+     "ring": [
+      [
+       47.6,
+       14.9
+      ],
+      [
+       49.1,
+       14.6
+      ],
+      [
+       50.6,
+       15.2
+      ],
+      [
+       51.4,
+       16.2
+      ],
+      [
+       50.0,
+       16.6
+      ],
+      [
+       48.2,
+       16.2
+      ]
+     ]
+    }
+   ],
+   "regions": {
+    "South Yemen": [
+     1,
+     2
+    ],
+    "Sab’atayn and Marib basins": [
+     1,
+     1
+    ],
+    "Sab’atayn basin": [
+     1,
+     1
+    ],
+    "Sab’atayn and Masila basins": [
+     1,
+     2
+    ],
+    "Masila basin": [
+     2,
+     2
+    ],
+    "Eastern Yemen": [
+     2,
+     2
+    ],
+    "Shihr Group": [
+     2,
+     2
+    ]
+   }
+  },
+  "ARE": {
+   "subs": [
+    {
+     "code": "AD",
+     "name": "Abu Dhabi",
+     "basis": "Abu Dhabi subsurface",
+     "ring": [
+      [
+       51.6,
+       24.2
+      ],
+      [
+       53.0,
+       24.1
+      ],
+      [
+       54.4,
+       24.3
+      ],
+      [
+       55.0,
+       24.0
+      ],
+      [
+       55.3,
+       23.2
+      ],
+      [
+       54.0,
+       22.9
+      ],
+      [
+       52.6,
+       23.0
+      ]
+     ]
+    },
+    {
+     "code": "DN",
+     "name": "Dubai and north",
+     "basis": "Dubai and the northern Emirates",
+     "ring": [
+      [
+       54.7,
+       24.7
+      ],
+      [
+       55.5,
+       25.3
+      ],
+      [
+       56.0,
+       25.8
+      ],
+      [
+       56.0,
+       24.9
+      ],
+      [
+       55.6,
+       24.3
+      ],
+      [
+       55.0,
+       24.2
+      ]
+     ]
+    },
+    {
+     "code": "EM",
+     "name": "East and Musandam",
+     "basis": "Eastern UAE and Musandam outcrops",
+     "ring": [
+      [
+       56.0,
+       24.9
+      ],
+      [
+       56.4,
+       24.9
+      ],
+      [
+       56.45,
+       25.7
+      ],
+      [
+       56.25,
+       26.3
+      ],
+      [
+       56.0,
+       25.8
+      ]
+     ]
+    }
+   ],
+   "regions": {
+    "Subsurface": [
+     1,
+     2
+    ],
+    "Abu Dhabi": [
+     1,
+     1
+    ],
+    "Bab basin": [
+     1,
+     1
+    ],
+    "Subsurface (west)": [
+     1,
+     1
+    ],
+    "Dubai and north": [
+     2,
+     2
+    ],
+    "North UAE": [
+     2,
+     3
+    ],
+    "East UAE": [
+     3,
+     3
+    ],
+    "Musandam outcrop": [
+     3,
+     3
+    ],
+    "Foredeep": [
+     2,
+     3
+    ],
+    "Onshore and outcrop": [
+     1,
+     3
+    ]
+   }
+  },
+  "QAT": {
+   "subs": [
+    {
+     "code": "Q",
+     "name": "Qatar",
+     "basis": "Qatar peninsula subsurface",
+     "ring": [
+      [
+       50.8,
+       24.6
+      ],
+      [
+       51.6,
+       24.6
+      ],
+      [
+       51.65,
+       26.05
+      ],
+      [
+       51.2,
+       26.15
+      ],
+      [
+       50.8,
+       25.5
+      ]
+     ]
+    }
+   ],
+   "regions": {
+    "Subsurface": [
+     1,
+     1
+    ],
+    "Outcrop and subsurface": [
+     1,
+     1
+    ]
+   }
+  },
+  "BHR": {
+   "subs": [
+    {
+     "code": "B",
+     "name": "Bahrain",
+     "basis": "Not covered by the source",
+     "ring": null
+    }
+   ],
+   "regions": {}
+  },
+  "SAU": {
+   "subs": [
+    {
+     "code": "NWR",
+     "name": "NW Red Sea",
+     "basis": "Midyan, Al Wajh and Yanbu coast and offshore basins (Hughes et al., 1999; Hughes and Johnson, 2005)",
+     "added": true,
+     "source": "HughesJohnson2005",
+     "ring": [
+      [
+       34.7,
+       28.4
+      ],
+      [
+       34.95,
+       29.3
+      ],
+      [
+       35.9,
+       28.9
+      ],
+      [
+       36.8,
+       27.2
+      ],
+      [
+       37.9,
+       25.4
+      ],
+      [
+       38.4,
+       24.2
+      ],
+      [
+       38.0,
+       24.1
+      ],
+      [
+       37.2,
+       25.1
+      ],
+      [
+       36.4,
+       26.3
+      ],
+      [
+       35.6,
+       27.4
+      ],
+      [
+       35.0,
+       28.0
+      ]
+     ]
+    },
+    {
+     "code": "SWR",
+     "name": "SW Red Sea",
+     "basis": "Jizan coastal plain and the Tihama (Hughes and Johnson, 2005; Fedorik et al., 2023)",
+     "added": true,
+     "source": "HughesJohnson2005",
+     "ring": [
+      [
+       41.0,
+       19.2
+      ],
+      [
+       41.6,
+       19.4
+      ],
+      [
+       42.3,
+       18.2
+      ],
+      [
+       43.0,
+       17.3
+      ],
+      [
+       43.2,
+       16.5
+      ],
+      [
+       42.75,
+       16.4
+      ],
+      [
+       42.5,
+       16.9
+      ],
+      [
+       42.1,
+       17.6
+      ],
+      [
+       41.4,
+       18.6
+      ]
+     ]
+    },
+    {
+     "code": "N",
+     "name": "North",
+     "basis": "North Arabia and the northwest Arabian Shield",
+     "ring": [
+      [
+       37.0,
+       29.5
+      ],
+      [
+       39.5,
+       28.0
+      ],
+      [
+       42.5,
+       28.8
+      ],
+      [
+       43.5,
+       30.5
+      ],
+      [
+       41.0,
+       31.8
+      ],
+      [
+       38.5,
+       31.4
+      ]
+     ]
+    },
+    {
+     "code": "C",
+     "name": "Central",
+     "basis": "Central Arabia outcrop belt and interior subsurface",
+     "ring": [
+      [
+       42.0,
+       22.0
+      ],
+      [
+       45.5,
+       21.5
+      ],
+      [
+       47.5,
+       23.5
+      ],
+      [
+       47.0,
+       26.5
+      ],
+      [
+       44.5,
+       27.5
+      ],
+      [
+       42.5,
+       26.0
+      ]
+     ]
+    },
+    {
+     "code": "E",
+     "name": "Eastern Province",
+     "basis": "Eastern Province subsurface",
+     "ring": [
+      [
+       47.5,
+       23.5
+      ],
+      [
+       49.5,
+       23.0
+      ],
+      [
+       51.0,
+       24.3
+      ],
+      [
+       50.2,
+       26.8
+      ],
+      [
+       48.5,
+       28.0
+      ],
+      [
+       47.0,
+       26.5
+      ]
+     ]
+    }
+   ],
+   "regions": {
+    "NW Arabian Shield": [
+     3,
+     3
+    ],
+    "Central Arabian Shield": [
+     4,
+     4
+    ],
+    "Interior": [
+     3,
+     5
+    ],
+    "North Arabia": [
+     3,
+     3
+    ],
+    "Eastern Province": [
+     5,
+     5
+    ],
+    "Interior and Eastern Province": [
+     4,
+     5
+    ],
+    "Southeast (Shaybah)": [
+     5,
+     5
+    ],
+    "NW Red Sea": [
+     1,
+     1
+    ],
+    "SW Red Sea": [
+     2,
+     2
+    ],
+    "Red Sea coast": [
+     1,
+     2
+    ]
+   }
+  },
+  "KWT": {
+   "subs": [
+    {
+     "code": "K",
+     "name": "Kuwait",
+     "basis": "Kuwait subsurface",
+     "ring": [
+      [
+       46.6,
+       29.1
+      ],
+      [
+       47.4,
+       29.0
+      ],
+      [
+       47.7,
+       28.6
+      ],
+      [
+       48.35,
+       28.55
+      ],
+      [
+       48.1,
+       29.4
+      ],
+      [
+       47.7,
+       30.05
+      ],
+      [
+       46.6,
+       30.0
+      ]
+     ]
+    }
+   ],
+   "regions": {
+    "Subsurface": [
+     1,
+     1
+    ]
+   }
+  },
+  "LBN": {
+   "subs": [
+    {
+     "code": "ML",
+     "name": "Mount Lebanon",
+     "basis": "Mount Lebanon outcrop",
+     "ring": [
+      [
+       35.5,
+       33.3
+      ],
+      [
+       35.9,
+       33.4
+      ],
+      [
+       36.3,
+       34.4
+      ],
+      [
+       36.0,
+       34.6
+      ],
+      [
+       35.6,
+       34.0
+      ]
+     ]
+    }
+   ],
+   "regions": {
+    "Mount Lebanon": [
+     1,
+     1
+    ]
+   }
+  },
+  "TUR": {
+   "subs": [
+    {
+     "code": "M",
+     "name": "Mardin and Derik",
+     "basis": "Mardin high, Derik and Hazro areas",
+     "ring": [
+      [
+       39.8,
+       37.0
+      ],
+      [
+       41.8,
+       37.1
+      ],
+      [
+       41.6,
+       38.3
+      ],
+      [
+       40.0,
+       38.3
+      ],
+      [
+       39.6,
+       37.6
+      ]
+     ]
+    },
+    {
+     "code": "H",
+     "name": "Hakkari",
+     "basis": "Hakkari province",
+     "ring": [
+      [
+       42.4,
+       37.2
+      ],
+      [
+       44.3,
+       37.0
+      ],
+      [
+       44.5,
+       37.8
+      ],
+      [
+       43.4,
+       38.0
+      ],
+      [
+       42.5,
+       37.7
+      ]
+     ]
+    }
+   ],
+   "regions": {
+    "Derik-Mardin": [
+     1,
+     1
+    ],
+    "Mardin high": [
+     1,
+     1
+    ],
+    "Hazro area": [
+     1,
+     1
+    ],
+    "Hakkari": [
+     2,
+     2
+    ],
+    "Southeast Turkey": [
+     1,
+     2
+    ]
+   }
+  }
  }
 }

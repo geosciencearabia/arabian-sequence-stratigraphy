@@ -19,8 +19,9 @@
 <main>
 <section class="view app" id="v-columns">
   <div class="bar" role="toolbar" aria-label="Chart tools" id="toolbar">
-    <button type="button" class="tool" data-tool="countries" data-tip="Countries" aria-label="Countries"></button>
+    <button type="button" class="tool" data-tool="countries" data-tip="Countries and areas" aria-label="Countries and areas"></button>
     <button type="button" class="tool" data-tool="range" data-tip="Age range" aria-label="Age range"></button>
+    <button type="button" class="tool" data-tool="search" data-tip="Find a formation" aria-label="Find a formation"></button>
     <button type="button" class="tool" data-tool="compare" data-tip="Compare countries" aria-label="Compare countries"></button>
     <button type="button" class="tool" data-act="all" data-tip="Show all" aria-label="Show all"></button>
     <span class="sep" aria-hidden="true"></span>
@@ -28,13 +29,13 @@
     <input type="range" id="zoom" min="0" max="1000" value="0" aria-label="Zoom">
     <button type="button" class="tool" data-act="in" data-tip="Zoom in" aria-label="Zoom in"></button>
     <span class="sep" aria-hidden="true"></span>
-    <button type="button" class="tool" data-tool="map" data-tip="Map" aria-label="Map"></button>
     <button type="button" class="tool" data-act="mfs" data-tip="Show all MFS lines" aria-label="Show or hide all MFS lines" aria-pressed="false"></button>
-    <button type="button" class="tool lith" data-act="lith" data-tip="Lithology as patterns" aria-label="Lithology as patterns or flat colour" aria-pressed="false"></button>
-    <button type="button" class="tool" data-tool="legend" data-tip="Legend" aria-label="Legend"></button>
-    <button type="button" class="tool" data-tool="edit" data-tip="Edit contacts" aria-label="Edit contacts"></button>
+    <button type="button" class="tool" data-tool="map" data-tip="Map" aria-label="Map"></button>
+    <button type="button" class="tool" data-tool="share" data-tip="Share this view" aria-label="Share this view"></button>
     <button type="button" class="tool" data-tool="export" data-tip="Export" aria-label="Export"></button>
+    <button type="button" class="tool" data-tool="edit" data-tip="Edit contacts" aria-label="Edit contacts"></button>
     <span class="readout" id="readout" aria-live="polite"></span>
+    <button type="button" class="tool" data-tool="settings" data-tip="Settings" aria-label="Settings"></button>
   </div>
   <div class="stage">
     <div class="vp" id="vp" tabindex="0" aria-label="Stratigraphic chart. Scroll to move through time.">
@@ -68,20 +69,22 @@
 <section class="view page doc" id="v-sources" hidden>
   <h1>Sources</h1>
   <p>Thirteen countries split into named areas on one time scale, from the Neoproterozoic to the Neogene, with the eleven megasequences and the maximum flooding surfaces that tie them together.</p>
-  <p>Compiled from Sharland et al. (2001) and the works it cites. Only facts were taken: unit names, occurrences, ages, lithologies, megasequences and flooding surfaces. No figures or text are reproduced.</p>
+  <p>Compiled from Sharland et al. (2001) and the works it cites. The Saudi Red Sea areas add units from Hughes et al. (1999), Hughes and Johnson (2005), Fedorik et al. (2023) and Coleman et al. (1983). Only facts were taken: unit names, occurrences, ages, lithologies, megasequences and flooding surfaces. No figures or text are reproduced.</p>
+  <p>All units are sedimentary for now. Hard rocks are planned as a second rock type.</p>
   <p class="cite" id="cite"></p>
   <p class="jump"><a href="#sources" id="tobib">Bibliography</a></p>
   <h2>Time scale</h2>
-  <p>Ages are in Ma on the Gradstein and Ogg (1996) scale used by the source, with its stage names. Colours follow the international chart scheme.</p>
+  <p>Ages are in Ma on the Gradstein and Ogg (1996) scale used by the source, with its stage names. Colours follow the international chart scheme. Stage ages of the Red Sea units were moved to this scale by their stage boundaries; radiometric ages of the Jizan Group are as published.</p>
   <h2>Age basis</h2>
   <ul>
     <li><b>Bracketed:</b> two or more dated flooding surfaces in the unit.</li>
     <li><b>One MFS:</b> one dated flooding surface; the ends follow its neighbours.</li>
     <li><b>Estimated:</b> from stated stages or neighbouring units.</li>
     <li><b>Uncertain:</b> no firm age; dashed outline and a question mark.</li>
+    <li><b>From the cited works:</b> Red Sea units, from the stages or ages in their own references.</li>
   </ul>
   <h2>Areas, contacts and map</h2>
-  <p>Countries are split into areas where the source places units separately. Interfingering, gradational, pinch-out and unconformable contacts are drawn where the source describes them. Area outlines and contact shapes are approximate. Country outlines: <span id="geosrc">Natural Earth</span>.</p>
+  <p>Countries are split into areas where the source places units separately. Saudi Arabia adds the NW Red Sea (Midyan to Yanbu) and SW Red Sea (Jizan and the Tihama) areas. Interfingering, gradational, pinch-out and unconformable contacts are drawn where the source describes them. Area outlines and contact shapes are approximate. Country outlines: <span id="geosrc">Natural Earth</span>.</p>
   <h2>Editing</h2>
   <p>Edits stay in your browser and export as JSON or CSV. In PostgreSQL each change is logged in an append-only history.</p>
   <h2>Not covered yet</h2>
@@ -96,12 +99,15 @@
   <p class="note" id="bibnote"></p>
   <h3>Referenced bibliography</h3>
   <ul class="bib" id="bib-cited"></ul>
+  <h3>Added for the Red Sea areas</h3>
+  <ul class="bib" id="bib-added"></ul>
   <h3>Other relevant bibliography</h3>
   <ul class="bib" id="bib-other"></ul>
 </section>
 </main>
 <footer class="foot"><span>© Geoscience Arabia</span><span class="links"><a href="mailto:info@geoarabia.com" title="Contact us">info@geoarabia.com</a><a href="https://geoarabia.com" target="_blank" rel="noopener" title="Visit our website">geoarabia.com</a></span></footer>
 <div class="tip" id="tip" hidden></div>
+<div class="rmenu" id="rmenu" hidden role="dialog" aria-label="Areas to show"></div>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" id="legdefs"></svg>
 
 <script src="data/strat.js"></script>

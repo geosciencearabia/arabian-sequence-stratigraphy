@@ -157,20 +157,21 @@ def main(data_dir, sub_json, contacts_json):
     fby = {int(f['id']): f for f in F}
 
     # ---- sub-columns
+    # ids: the book's sub-columns first, then those added from other works, so earlier ids stay the same
     subs, sub_id = [], {}
-    for c in sorted(C, key=lambda r: int(r['display_order'])):
-        iso = c['iso3']
-        for i, s in enumerate(SUB[iso]['subs'], 1):
-            ring = s.get('ring')
-            wkt = None
-            if ring:
-                pts = ring + [ring[0]] if ring[0] != ring[-1] else ring
-                wkt = 'MULTIPOLYGON(((' + ','.join('%g %g' % (x, y) for x, y in pts) + ')))'
-            sid = len(subs) + 1
-            sub_id[(iso, i)] = sid
-            subs.append(dict(id=sid, iso3=iso, sub_order=i, code=s['code'], name=s['name'],
-                             basis=s.get('basis', ''), approximate=True, source=SRC,
-                             source_pages=s.get('pages', ''), wkt=wkt))
+    order = [(c['iso3'], i, s) for c in sorted(C, key=lambda r: int(r['display_order'])) for i, s in enumerate(SUB[c['iso3']]['subs'], 1)]
+    order = [x for x in order if not x[2].get('added')] + [x for x in order if x[2].get('added')]
+    for iso, i, s in order:
+        ring = s.get('ring')
+        wkt = None
+        if ring:
+            pts = ring + [ring[0]] if ring[0] != ring[-1] else ring
+            wkt = 'MULTIPOLYGON(((' + ','.join('%g %g' % (x, y) for x, y in pts) + ')))'
+        sid = len(subs) + 1
+        sub_id[(iso, i)] = sid
+        subs.append(dict(id=sid, iso3=iso, sub_order=i, code=s['code'], name=s['name'],
+                         basis=s.get('basis', ''), approximate=True, source=s.get('source', SRC),
+                         source_pages=s.get('pages', ''), wkt=wkt))
 
     def sub_range(f):
         d = SUB[f['country_iso3']]
@@ -281,17 +282,23 @@ def main(data_dir, sub_json, contacts_json):
                              age_quality=f['age_quality'], draw_order=draw,
                              approximate=(x0, x1) != (0.0, 1.0) or draw > 0 or len(plist) > 1,
                              basis=basis + ('; drawn in %d steps beside overlapping units' % len(plist) if len(plist) > 1 else ''),
-                             source=SRC, source_pages=f['source_pages'], is_preferred=True,
+                             source=f['source'], source_pages=f['source_pages'], is_preferred=True,
                              host=lens_host[u['id']]['id'] if u['id'] in lens_host else None)
                     occ.append(o)
                     occ_at.setdefault((u['id'], s), []).append(o)
 
+    # ids: occurrences of the book's units first, then those of units added from other works (stable ids)
+    added = lambda o: fby[o['formation_id']]['source'] != SRC
+    occ.sort(key=lambda o: (added(o), o['id']))
+    for i, o in enumerate(occ, 1):
+        o['id'] = i
+
     contacts = []
 
-    def add_contact(o, side, typ, pts, neighbour=None, teeth=None, amp=None, pages='', note=''):
+    def add_contact(o, side, typ, pts, neighbour=None, teeth=None, amp=None, pages='', note='', src=SRC):
         contacts.append(dict(id=len(contacts) + 1, occurrence_id=o['id'], side=side, type=typ, points=pts,
                              teeth=teeth, amplitude=amp, neighbour_occurrence_id=neighbour['id'] if neighbour else None,
-                             approximate=True, basis=note, source=SRC, source_pages=pages,
+                             approximate=True, basis=note, source=src, source_pages=pages,
                              sub_order=o['sub_order'], country_iso3=o['country_iso3']))
 
     def has_contact(o, side):
@@ -429,7 +436,19 @@ def main(data_dir, sub_json, contacts_json):
                             add_contact(L, 'right', l['contact'], [[1.0, ov_top], [1.0, ov_base]], R,
                                         teeth=teeth_for(ov_base - ov_top), amp=0.12, pages=l['pages'], note=l['note'])
 
-    # ---- unconformities: a base resting on a gap that matches a named unconformity
+    # ---- unconformities stated in the works added for units beyond the book (refs_added.json)
+    ref_json = os.path.join(os.path.dirname(os.path.abspath(sub_json)), 'refs_added.json')
+    for u in (json.load(open(ref_json, encoding='utf-8')).get('unconformities', []) if os.path.exists(ref_json) else []):
+        fi = fid[(u.get('iso3', 'SAU'), u['unit'])]
+        for (f_, s_), ps in sorted(occ_at.items()):
+            if f_ != fi:
+                continue
+            o = max(ps, key=base_of)
+            if not has_contact(o, 'base'):
+                add_contact(o, 'base', 'unconformity', [[o['x_bl'], o['base_left_ma']], [o['x_br'], o['base_right_ma']]],
+                            teeth=None, amp=0.05, pages='', note=u['note'], src=u['key'])
+
+    # ---- unconformities: a base resting on a gap that matches a named unconformity (the book's units)
     unc = defaultdict(list)
     for h in H:
         if h['kind'] == 'unconformity':
@@ -439,7 +458,7 @@ def main(data_dir, sub_json, contacts_json):
         by_sub[(o['country_iso3'], o['sub_order'])].append(o)
     for (iso, s), L in by_sub.items():
         for o in L:
-            if o['draw_order'] > 0 or has_contact(o, 'base'):
+            if o['draw_order'] > 0 or has_contact(o, 'base') or added(o):
                 continue
             b = min(o['base_left_ma'], o['base_right_ma'])
             # anything directly below within this sub-column?
@@ -453,6 +472,12 @@ def main(data_dir, sub_json, contacts_json):
                     add_contact(o, 'base', 'unconformity', [[o['x_bl'], o['base_left_ma']], [o['x_br'], o['base_right_ma']]],
                                 teeth=None, amp=0.05, pages='', note=name)
                     break
+
+    # contacts of the book's units first, then those of added units (stable ids)
+    occ_by = {o['id']: o for o in occ}
+    contacts.sort(key=lambda c: (added(occ_by[c['occurrence_id']]), c['id']))
+    for i, c in enumerate(contacts, 1):
+        c['id'] = i
 
     # chart-space geometry: x across the country column (sub-column order - 1 + x), y = age in Ma
     for c in contacts:

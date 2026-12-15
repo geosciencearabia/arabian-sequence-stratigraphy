@@ -100,17 +100,47 @@
     return {lines: [sc >= fs.h * 0.3 ? iso : ''], size: Math.max(sc, fs.h * 0.3)};
   }
 
-  /* Geometry for a view. o: {young, old, isos, k (units per Ma) or plotH, width (available for axis + columns)} */
+  /* The sub-columns shown for a country. picked: {iso: [sub_order, ...]} for countries showing only some areas */
+  function shownSubs(d, iso, picked) {
+    const all = subsOf(d, iso), want = picked && picked[iso];
+    if (!want || !want.length) return all;
+    const L = all.filter(s => want.includes(s.sub_order));
+    return L.length ? L : all;
+  }
+  // a spec with some axis columns hidden (width 0). show: {era, per, epo, stg, apm, mfs} booleans
+  function withCols(spec, show) {
+    if (!show) return spec;
+    const col = Object.assign({}, spec.col);
+    ['era', 'per', 'epo', 'stg', 'apm', 'mfs'].forEach(k => { if (show[k] === false) col[k] = 0; });
+    return Object.assign({}, spec, {col});
+  }
+  // a screen spec with all text and the text-bearing columns scaled (text size setting)
+  function scaled(spec, f) {
+    if (!f || f === 1) return spec;
+    const fs = {}, col = {};
+    Object.keys(spec.fs).forEach(k => { fs[k] = +(spec.fs[k] * f).toFixed(2); });
+    Object.keys(spec.col).forEach(k => { col[k] = Math.round(spec.col[k] * f); });
+    return Object.assign({}, spec, {fs, col, subMin: Math.round(spec.subMin * f)});
+  }
+
+  /* Geometry for a view. o: {young, old, isos, subs (areas shown, by country), k (units per Ma) or plotH,
+     width (available for axis + columns), menus (room for the area menu beside each country name)} */
   function geom(d, o, spec) {
     const young = Math.max(0, Math.min(o.young, o.old)), old = Math.max(o.young, o.old);
     const isos = d.countries.map(c => c.iso3).filter(i => o.isos.includes(i));
     const c = spec.col;
     const axisW = c.era + c.per + c.epo + c.stg + c.ma + c.apm + c.mfs;
-    const nSub = Math.max(1, isos.reduce((n, iso) => n + subsOf(d, iso).length, 0));
+    const shown = {}, pos = {};
+    isos.forEach(iso => { shown[iso] = shownSubs(d, iso, o.subs); pos[iso] = {}; shown[iso].forEach((s, i) => { pos[iso][s.sub_order] = i; }); });
+    const nSub = Math.max(1, isos.reduce((n, iso) => n + shown[iso].length, 0));
     const subW = Math.max(spec.subMin, ((o.width || 1000) - axisW) / nSub);
     const colX = {}, colW = {};
     let x = 0;
-    isos.forEach(iso => { colX[iso] = x; colW[iso] = subsOf(d, iso).length * subW; x += colW[iso]; });
+    isos.forEach(iso => { colX[iso] = x; colW[iso] = shown[iso].length * subW; x += colW[iso]; });
+    const menuW = spec.fs.h * 1.5;
+    // the menu needs room beside the country name, so very narrow columns go without it (the Countries panel has the same choice)
+    const menu = iso => !!o.menus && subsOf(d, iso).length > 1 && colW[iso] >= menuW * 3;
+    const nameW = iso => colW[iso] - (menu(iso) ? menuW : 0);
     const bodyW = x;
     const range = Math.max(0.2, old - young);
     const k = o.plotH ? o.plotH / range : o.k;
@@ -118,11 +148,11 @@
     const fs = spec.fs;
     // row 1: country names; row 2: sub-column names, read across when they fit, upright otherwise
     let l1 = 1;
-    isos.forEach(iso => { if (countryLines(d, iso, colW[iso], fs).lines.length > 1) l1 = 2; });
+    isos.forEach(iso => { if (countryLines(d, iso, nameW(iso), fs).lines.length > 1) l1 = 2; });
     const h1 = fs.h * (l1 === 1 ? 1.75 : 2.9);
     let l2 = 1, upright = false, longest = 0;
-    const subNames = subW >= fs.sub * 1.3;
-    isos.forEach(iso => subsOf(d, iso).forEach(s => {
+    const subNames = subW >= fs.sub * 1.1;
+    isos.forEach(iso => shown[iso].forEach(s => {
       const lab = subLabel(d, iso, s), lines = wrap(lab, fs.sub, subW - 6, 3);
       if (lines.some(l => !l || l.endsWith('…'))) upright = true;
       l2 = Math.max(l2, lines.length);
@@ -136,9 +166,10 @@
     const xs = {}; let ax = 0;
     ['era', 'per', 'epo', 'stg', 'ma', 'apm', 'mfs'].forEach(key => { xs[key] = ax; ax += c[key]; });
     const yu = ma => (ma - young) * k;
-    return {young, old, isos, headH, h1, h2, l1, upright, subNames, axisW, subW, colX, colW, bodyW, plotH, k, xs,
+    return {young, old, isos, headH, h1, h2, l1, upright, subNames, axisW, subW, colX, colW, bodyW, plotH, k, xs, menuW, menu, nameW,
       y: ma => (Math.min(old, Math.max(young, ma)) - young) * k, yu,
-      X: (iso, sub, xx) => colX[iso] + (sub - 1) * subW + xx * subW,
+      subs: iso => shown[iso], shows: (iso, sub) => pos[iso] != null && pos[iso][sub] != null,
+      X: (iso, sub, xx) => colX[iso] + (pos[iso][sub] != null ? pos[iso][sub] : sub - 1) * subW + xx * subW,
       inView: (b, t) => b > young + 1e-6 && t < old - 1e-6};
   }
 
@@ -202,10 +233,10 @@
   /* ---------- axis ---------- */
   function axisHead(spec, g) {
     const c = spec.col, fs = spec.fs.s, base = g.headH - 3;
-    const rot = (key, label) => `<text transform="translate(${f(g.xs[key] + c[key] / 2 + fs * 0.35)} ${f(base)}) rotate(-90)" font-size="${fs}" font-weight="bold">${label}</text>`;
+    const rot = (key, label) => !c[key] ? '' : `<text transform="translate(${f(g.xs[key] + c[key] / 2 + fs * 0.35)} ${f(base)}) rotate(-90)" font-size="${fs}" font-weight="bold">${label}</text>`;
     return `<g fill="${NAVY}">${rot('era', 'ERA')}${rot('per', 'PERIOD')}${rot('epo', 'EPOCH')}` +
-      T(g.xs.stg + 3, base, fs, 'AGE (STAGE)', ' font-weight="bold"') + rot('ma', 'Ma') + rot('apm', 'APM') + rot('mfs', 'MFS') + '</g>' +
-      ['per', 'epo', 'stg', 'ma', 'apm', 'mfs'].map(key => Ln(g.xs[key], 0, g.xs[key], g.headH, ` stroke="${LINE}" stroke-width="${spec.sw.thin}"`)).join('') +
+      (c.stg ? T(g.xs.stg + 3, base, fs, 'AGE (STAGE)', ' font-weight="bold"') : '') + rot('ma', 'Ma') + rot('apm', 'APM') + rot('mfs', 'MFS') + '</g>' +
+      ['per', 'epo', 'stg', 'ma', 'apm', 'mfs'].filter(key => g.xs[key] > 0 && (c[key] || key === 'ma')).map(key => Ln(g.xs[key], 0, g.xs[key], g.headH, ` stroke="${LINE}" stroke-width="${spec.sw.thin}"`)).join('') +
       Ln(0, g.headH - 0.5, g.axisW, g.headH - 0.5, ` stroke="${NAVY}" stroke-width="${spec.sw.frame}"`);
   }
 
@@ -222,7 +253,7 @@
       return b - a > fs.s * 3 ? [a, b - a] : [y1, y2 - y1];
     };
     out.push(R(0, 0, g.axisW, g.plotH, ' fill="#FFFFFF"'));
-    const cells = (rank, key) => d.time_scale.filter(t => t.rank === rank && g.inView(t.base_ma, t.top_ma)).forEach(t => {
+    const cells = (rank, key) => !c[key] ? null : d.time_scale.filter(t => t.rank === rank && g.inView(t.base_ma, t.top_ma)).forEach(t => {
       const x = g.xs[key], w = c[key], ry1 = g.y(t.top_ma), ry2 = g.y(t.base_ma), [y1, h] = part(ry1, ry2);
       const name = t.name.toUpperCase();
       let lab = '';
@@ -267,15 +298,15 @@
     });
     // APM megasequences with heavy boundaries
     const xa = g.xs.apm;
-    d.tms.filter(t => g.inView(t.base_ma, t.top_ma)).forEach(t => {
+    if (c.apm) d.tms.filter(t => g.inView(t.base_ma, t.top_ma)).forEach(t => {
       const ry1 = g.y(t.top_ma), ry2 = g.y(t.base_ma), [y1, h] = part(ry1, ry2);
       const lab = h > tw(t.code, fs.s) + 4 ? `<text transform="translate(${f(xa + c.apm / 2 + fs.s * 0.35)} ${f(y1 + h / 2)}) rotate(-90)" text-anchor="middle" font-size="${fs.s}" font-weight="bold" fill="${NAVY}">${esc(t.code)}</text>` : '';
       out.push(`<g data-k="a${t.code}" style="cursor:pointer">${R(xa, ry1, c.apm, ry2 - ry1, ' fill="#FFFFFF"')}${lab}</g>`);
     });
-    d.tms.forEach(t => { if (t.top_ma > g.young && t.top_ma < g.old) out.push(Ln(xa, g.y(t.top_ma), xa + c.apm, g.y(t.top_ma), ` stroke="${NAVY}" stroke-width="${sw.heavy}"`)); });
+    if (c.apm) d.tms.forEach(t => { if (t.top_ma > g.young && t.top_ma < g.old) out.push(Ln(xa, g.y(t.top_ma), xa + c.apm, g.y(t.top_ma), ` stroke="${NAVY}" stroke-width="${sw.heavy}"`)); });
     // MFS codes: every code can be switched on or off here; plate-wide ones are placed first
     const xf = g.xs.mfs, used = [];
-    d.mfs.filter(m => m.age_ma >= g.young && m.age_ma <= g.old).sort((a, b) => a.preservation - b.preservation || a.age_ma - b.age_ma).forEach(m => {
+    if (c.mfs) d.mfs.filter(m => m.age_ma >= g.young && m.age_ma <= g.old).sort((a, b) => a.preservation - b.preservation || a.age_ma - b.age_ma).forEach(m => {
       const yy = g.y(m.age_ma), isOn = on.has(m.code);
       const col = isOn ? MFS_STYLE[m.preservation].colour : '#B4B7C2';
       const tick = Ln(xf, yy, xf + c.mfs * 0.16, yy, ` stroke="${col}" stroke-width="${isOn ? sw.mfs * 1.3 : sw.thin}"`);
@@ -287,7 +318,7 @@
         (isOn ? Ln(tx, yy + fs.s * 0.62, tx + tw0, yy + fs.s * 0.62, ` stroke="${col}" stroke-width="${sw.thin}"`) : '') + '</g>');
     });
     // column rules and frame
-    ['per', 'epo', 'stg', 'ma', 'apm', 'mfs'].forEach(key => out.push(Ln(g.xs[key], 0, g.xs[key], g.plotH, ` stroke="${LINE}" stroke-width="${sw.thin}"`)));
+    ['per', 'epo', 'stg', 'ma', 'apm', 'mfs'].filter(key => g.xs[key] > 0 && (c[key] || key === 'ma')).forEach(key => out.push(Ln(g.xs[key], 0, g.xs[key], g.plotH, ` stroke="${LINE}" stroke-width="${sw.thin}"`)));
     out.push(Ln(g.axisW - sw.frame / 2, 0, g.axisW - sw.frame / 2, g.plotH, ` stroke="${NAVY}" stroke-width="${sw.frame}"`));
     return out.join('');
   }
@@ -299,12 +330,20 @@
     out.push(R(0, 0, g.bodyW, g.headH, ' fill="#FFFFFF"'));
     g.isos.forEach(iso => {
       const x = g.colX[iso], w = g.colW[iso], c = d.country[iso], cx = x + w / 2;
-      const {lines, size} = countryLines(d, iso, w, fs);
+      const menu = clickable && g.menu(iso), nw = menu ? g.nameW(iso) : w, ncx = x + nw / 2;
+      const {lines, size} = countryLines(d, iso, nw, fs);
       let s = '';
       const y0 = g.h1 / 2 - (lines.length - 1) * size * 0.55 + size * 0.36;
-      lines.forEach((l, i) => { s += T(cx, y0 + i * size * 1.1, f(size), l, ` text-anchor="middle" font-weight="bold" fill="${NAVY}"`); });
-      out.push(`<g data-k="c${iso}"${clickable ? ' style="cursor:pointer"' : ''}><title>${esc(c.name)}</title>${R(x, 0, w, g.h1, ' fill="#FFFFFF" class="hc"')}${s}</g>`);
-      subsOf(d, iso).forEach(sb => {
+      lines.forEach((l, i) => { s += T(menu ? ncx : cx, y0 + i * size * 1.1, f(size), l, ` text-anchor="middle" font-weight="bold" fill="${NAVY}"`); });
+      out.push(`<g data-k="c${iso}"${clickable ? ' style="cursor:pointer"' : ''}><title>${esc(c.name)}</title>${R(x, 0, nw, g.h1, ' fill="#FFFFFF" class="hc"')}${s}</g>`);
+      if (menu) {
+        // a small menu button: which areas of the country to show (filled when only some are shown)
+        const some = g.subs(iso).length < subsOf(d, iso).length, bx = x + w - g.menuW, a = fs.h * 0.3, my = g.h1 / 2;
+        out.push(`<g data-k="r${iso}" style="cursor:pointer"><title>Areas of ${esc(c.name)} to show</title>${R(bx, 0, g.menuW, g.h1, ' fill="#FFFFFF" class="hr"')}` +
+          (some ? `<circle cx="${f(bx + g.menuW / 2)}" cy="${f(my)}" r="${f(fs.h * 0.62)}" fill="${ORANGE}"/>` : '') +
+          `<path d="M${f(bx + g.menuW / 2 - a)} ${f(my - a * 0.45)}l${f(a)} ${f(a)}l${f(a)} ${f(-a)}" fill="none" stroke="${NAVY}" stroke-width="${f(sw.frame)}" stroke-linecap="round" stroke-linejoin="round"/></g>`);
+      }
+      g.subs(iso).forEach((sb, si) => {
         const sx = g.X(iso, sb.sub_order, 0), lab = subLabel(d, iso, sb), sel = opts.selSub === iso + '|' + sb.sub_order;
         let t = '';
         if (!g.subNames) t = '';
@@ -317,7 +356,7 @@
         }
         out.push(`<g data-k="s${iso}|${sb.sub_order}"${clickable ? ' style="cursor:pointer"' : ''}><title>${esc(c.name + ': ' + lab)}</title>` +
           R(sx, g.h1, g.subW, g.h2, ` fill="${sel ? '#FCE9C8' : '#FFFFFF'}" class="hs"`) + t + '</g>');
-        if (sb.sub_order > 1) out.push(Ln(sx, g.h1, sx, g.headH, ` stroke="${LINE}" stroke-width="${sw.thin}"`));
+        if (si > 0) out.push(Ln(sx, g.h1, sx, g.headH, ` stroke="${LINE}" stroke-width="${sw.thin}"`));
       });
       out.push(Ln(x, g.h1, x + w, g.h1, ` stroke="${LINE}" stroke-width="${sw.thin}"`));
     });
@@ -402,11 +441,19 @@
         const y1 = g.y(h.top_ma), hh = g.y(h.base_ma) - y1;
         back.push(`<g data-k="h${h.id}">${R(cx, y1, cw, hh, ' fill="#FFFFFF"')}</g>`);
         if (h.kind === 'not-compiled' && hh > fs.s * 3) {
-          seen.nc = true;
-          labels.push(T(cx + cw / 2, y1 + Math.min(hh / 2, fs.s * 3), fs.s, fit('Not compiled', fs.s, cw - 4), ' text-anchor="middle" fill="#9A9DAA"'));
+          // over the shown areas that hold no unit at the label's age
+          const ly = y1 + Math.min(hh / 2, fs.s * 3), ma = g.young + ly / g.k;
+          const free = g.subs(iso).filter(sb => !(d.occ[iso] || []).some(o => o.sub_order === sb.sub_order &&
+            Math.min(o.top_left_ma, o.top_right_ma) <= ma && Math.max(o.base_left_ma, o.base_right_ma) >= ma));
+          if (free.length) {
+            seen.nc = true;
+            const fx0 = g.X(iso, free[0].sub_order, 0), fx1 = g.X(iso, free[free.length - 1].sub_order, 1);
+            labels.push(T((fx0 + fx1) / 2, ly, fs.s, fit('Not compiled', fs.s, fx1 - fx0 - 4), ' text-anchor="middle" fill="#9A9DAA"'));
+          }
         }
       });
-      const list = (d.occ[iso] || []).filter(o => g.inView(Math.max(o.base_left_ma, o.base_right_ma), Math.min(o.top_left_ma, o.top_right_ma)));
+      const rockOk = o => !opts.rock || ((d.unit[o.formation_id] || {}).rock_type || 'sedimentary') === opts.rock;
+      const list = (d.occ[iso] || []).filter(o => g.shows(iso, o.sub_order) && rockOk(o) && g.inView(Math.max(o.base_left_ma, o.base_right_ma), Math.min(o.top_left_ma, o.top_right_ma)));
       const cons = o => d.contactOf[o.id];
       // owners of decorated edges draw after their neighbours, so the decoration lies on top
       const decorated = o => { const c = cons(o); return c && Object.values(c).some(x => x.type !== 'unconformity' && x.type !== 'straight'); };
@@ -565,7 +612,10 @@
       T(swW + fs.l * 0.6, swH * 0.5 + fs.s * 0.36, fs.s, fit(it.t, fs.s, colW - swW - fs.l), ` fill="${NAVY}"`) + '</g>').join('');
     const legH = Math.ceil(items.length / ncol) * rowH;
     const srcY = legTop + legH + fs.s * 1.6;
-    const src = wrap('Source: Sharland et al. (2001), Arabian Plate Sequence Stratigraphy, GeoArabia Special Publication 2. Ages in Ma on the Gradstein and Ogg (1996) time scale. Sub-column areas and lateral contacts are approximate. Compiled by Geoscience Arabia.', fs.s, W - 2 * m, 6);
+    const red = g.isos.some(iso => g.subs(iso).some(s => s.source && s.source !== 'Sharland2001'));
+    const src = wrap('Source: Sharland et al. (2001), Arabian Plate Sequence Stratigraphy, GeoArabia Special Publication 2' +
+      (red ? '; Red Sea areas from Hughes et al. (1999), Hughes and Johnson (2005), Fedorik et al. (2023) and Coleman et al. (1983)' : '') +
+      '. Ages in Ma on the Gradstein and Ogg (1996) time scale. Sub-column areas and lateral contacts are approximate. Compiled by Geoscience Arabia.', fs.s, W - 2 * m, 6);
     const H = Math.max(opts.minH || 0, srcY + src.length * fs.s * 1.3 + m * 0.6);
     const ls = logoH / 547;
     const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${opts.mm ? f(W / 2.834646) + 'mm' : f(W)}" height="${opts.mm ? f(H / 2.834646) + 'mm' : f(H)}" viewBox="0 0 ${f(W)} ${f(H)}" font-family="${FONT}">` +
@@ -584,5 +634,5 @@
   }
 
   window.StratChart = {SPEC, MFS_STYLE, LOGO, NAVY, ORANGE, esc, geom, axisHead, axisBody, colHead, body, legendItems, figure, tw,
-    corners, outline, unitName, subsOf, subLabel};
+    corners, outline, unitName, subsOf, subLabel, shownSubs, withCols, scaled};
 })();

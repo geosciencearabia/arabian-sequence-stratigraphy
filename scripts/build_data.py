@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Build the Geoscience Arabia stratigraphy CSV files from the Sharland et al. (2001) text
-and the curated formation list. Usage: build_data.py BOOK_TXT FORMATIONS_SRC OUT_DIR"""
+and the curated formation list, then append units added from other published works (formations_added.txt,
+refs_added.json beside the formation list). Usage: build_data.py BOOK_TXT FORMATIONS_SRC OUT_DIR"""
 import csv, json, re, sys, os
 from collections import defaultdict
 
@@ -337,6 +338,36 @@ for iso, *_ in COUNTRIES:
         hiatus.append(dict(country=iso, top_ma=0.0, base_ma=round(merged[0][0], 2), kind='not-compiled',
                            name='Younger units not compiled', tms='AP11', note='No younger unit compiled from the source'))
 
+# ---------- units added from other published works (Saudi Red Sea coast) ----------
+# appended after the book's units so their ids stay the same; their own source and references, no book pages
+here = os.path.dirname(os.path.abspath(src))
+ADDED = json.load(open(os.path.join(here, 'refs_added.json'), encoding='utf-8'))
+WORK = {w['key']: w for w in ADDED['works']}
+n_book = len(forms)
+country = None
+for l in open(os.path.join(here, 'formations_added.txt'), encoding='utf-8'):
+    l = l.rstrip('\n')
+    if not l.strip() or l.startswith('#'):
+        continue
+    if l.startswith('@'):
+        country = l[1:4]
+        continue
+    p = l.split('|')
+    assert len(p) == 12, l
+    name, rank, base, top, l1, l2, region, members, source, refs, mfs_t, basis = p
+    base, top = float(base), float(top)
+    assert base > top and l1 in LCODES and (not l2 or l2 in LCODES) and source in WORK, l
+    f = dict(id=len(forms) + 1, country=country, name=name, rank=rank, base_ma=base, top_ma=top, lith1=l1, lith2=l2, region=region,
+             members=[m for m in members.split(';') if m], aliases=[], flag='', pages=[], source=source,
+             refs=[r for r in refs.split(';') if r], basis=basis, age_quality='published', mfs=[])
+    for t in [t for t in mfs_t.split(';') if t]:
+        code, st = t.split('=')
+        assert f['top_ma'] <= MFS[code]['age_ma'] <= f['base_ma'], (name, code)
+        occ.append(dict(mfs=code, country=country, formation_id=f['id'], status=st, position='within', area='Red Sea', page=MFS[code]['page']))
+        f['mfs'].append(code)
+    assert all(r in WORK for r in f['refs']), l
+    forms.append(f)
+
 # ---------- write CSVs ----------
 def w(name, header, rows):
     with open(os.path.join(out, name), 'w', newline='', encoding='utf-8') as fh:
@@ -355,9 +386,10 @@ w('mfs.csv', ['code', 'tms', 'age_ma', 'age_text', 'period_text', 'stage_text', 
   [(m['code'], m['tms'], m['age_ma'], m['age_text'], m['period_text'], m['stage_text'], m['preservation'], m['page'])
    for m in sorted(mfs, key=lambda m: m['age_ma'])])
 w('formations.csv', ['id', 'country_iso3', 'name', 'rank', 'region', 'base_ma', 'top_ma', 'lith_primary', 'lith_secondary',
-                     'age_quality', 'tms', 'source_pages', 'source'],
+                     'age_quality', 'tms', 'source_pages', 'source', 'rock_type'],
   [(f['id'], f['country'], f['name'], f['rank'], f['region'], f['base_ma'], f['top_ma'], f['lith1'], f['lith2'],
-    f['age_quality'], tms_at((f['base_ma'] + f['top_ma']) / 2), ';'.join(map(str, f['pages'])), 'Sharland2001') for f in forms])
+    f['age_quality'], tms_at((f['base_ma'] + f['top_ma']) / 2), ';'.join(map(str, f['pages'])), f.get('source', 'Sharland2001'),
+    'sedimentary') for f in forms])
 mid = 0
 mrows = []
 for f in forms:
@@ -371,14 +403,15 @@ w('hiatuses.csv', ['id', 'country_iso3', 'top_ma', 'base_ma', 'kind', 'name', 't
   [(i, h['country'], h['top_ma'], h['base_ma'], h['kind'], h['name'], h['tms'], h['note']) for i, h in enumerate(hiatus, 1)])
 w('sources.csv', ['code', 'citation', 'publisher', 'year', 'notes'],
   [('Sharland2001', 'Sharland, P.R., Archer, R., Casey, D.M., Davies, R.B., Hall, S.H., Heward, A.P., Horbury, A.D. and Simmons, M.D. Arabian Plate Sequence Stratigraphy. GeoArabia Special Publication 2.',
-    'Gulf PetroLink, Bahrain', 2001, 'Ages on the Gradstein and Ogg (1996) time scale as adopted by the authors.')])
+    'Gulf PetroLink, Bahrain', 2001, 'Ages on the Gradstein and Ogg (1996) time scale as adopted by the authors.')] +
+  [(w['key'], w['reference'], w['publisher'], int(w['year']), w['notes']) for w in ADDED['works'] if not w.get('existing')])
 
-report = dict(countries=len(COUNTRIES), formations=len(forms), members=len(mrows), mfs=len(mfs), occurrences=len(occ),
+report = dict(countries=len(COUNTRIES), formations=len(forms), added=len(forms) - n_book, members=len(mrows), mfs=len(mfs), occurrences=len(occ),
               occ_linked=sum(1 for o in occ if o['formation_id']), hiatuses=len(hiatus), corr_codes=len(codes_found),
               corr_missing=missing, problems=problems, unmatched=unmatched,
               by_country={c[0]: len(byc[c[0]]) for c in COUNTRIES},
-              quality={q: sum(1 for f in forms if f['age_quality'] == q) for q in ('bracketed', 'one-mfs', 'estimated', 'uncertain')},
-              no_pages=[f['name'] + ' ' + f['country'] for f in forms if not f['pages']])
+              quality={q: sum(1 for f in forms if f['age_quality'] == q) for q in ('bracketed', 'one-mfs', 'estimated', 'uncertain', 'published')},
+              no_pages=[f['name'] + ' ' + f['country'] for f in forms if not f['pages'] and not f.get('source')])
 json.dump(report, open(os.path.join(out, '..', 'build_report.json'), 'w'), indent=1, ensure_ascii=False)
 print(json.dumps({k: v for k, v in report.items() if k not in ('unmatched',)}, indent=1, ensure_ascii=False))
 print('UNMATCHED', len(unmatched))

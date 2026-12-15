@@ -35,7 +35,7 @@
   /* Build the figure (units: pt) for one of the sizes. opts: {lith, mfsOn} so the file matches the screen. */
   function compose(d, view, size, opts) {
     const o = Object.assign({idp: 'e', mm: true}, opts || {});
-    const s = SIZES[size], spec = StratChart.SPEC.print;
+    const s = SIZES[size], spec = StratChart.withCols(StratChart.SPEC.print, o.cols);
     const W = s.w * PT_PER_MM;
     // the rest of the figure (title, headers, legend, source) does not depend on the plot height
     const probe = StratChart.figure(d, view, spec, W, 300, o);

@@ -8,7 +8,7 @@ and cites the work. When the sentence or its paragraph names countries, only uni
 
 Usage: build_refs.py BOOK_TXT DATA_DIR
 """
-import csv, re, sys, os, unicodedata
+import csv, json, re, sys, os, unicodedata
 from collections import defaultdict
 
 book, data = sys.argv[1], sys.argv[2]
@@ -163,7 +163,9 @@ def resolve(first, second, etal, year):
 NAME = r"(?:[A-Z][a-z]*[-’']?)?[A-Z][A-Za-z’'\-]+(?: (?:van|de|der|von) [A-Z][A-Za-z\-]+)?"
 CITE = re.compile(rf"({NAME})(?:,? (et al\.)|(?:,)? (?:and|&) ({NAME}))?,? \(?((?:19|20)\d\d[a-z]?)(?![\d])")
 
-formations = list(csv.DictReader(open(os.path.join(data, 'formations.csv'), encoding='utf-8')))
+formations_all = list(csv.DictReader(open(os.path.join(data, 'formations.csv'), encoding='utf-8')))
+# units added from other works are not matched in the book's text; their references come from formations_added.txt
+formations = [f for f in formations_all if f['source'] == 'Sharland2001']
 countries = list(csv.DictReader(open(os.path.join(data, 'countries.csv'), encoding='utf-8')))
 CNAME = {c['iso3']: [c['name']] for c in countries}
 CNAME.update({'ARE': ['United Arab Emirates', 'UAE', 'Abu Dhabi', 'Dubai', 'Sharjah', 'Emirates'], 'SAU': ['Saudi Arabia', 'Saudi'],
@@ -241,11 +243,39 @@ dp = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'dois.csv')
 if os.path.exists(dp):
     with open(dp, encoding='utf-8') as fh:
         DOI = {r['reference']: r['doi'] for r in csv.DictReader(fh)}
+# ---------- works added for units beyond the book (refs_added.json), appended so the book's ids stay the same ----------
+here = os.path.dirname(os.path.abspath(__file__))
+ADDED = json.load(open(os.path.join(here, 'refs_added.json'), encoding='utf-8'))
+key_id, extra = {}, []
+for wk in ADDED['works']:
+    if wk.get('existing'):
+        key_id[wk['key']] = next(b['id'] for b in uniq if b['short'] == wk['short'])
+    else:
+        bid = len(uniq) + len(extra) + 1
+        key_id[wk['key']] = bid
+        extra.append((bid, wk['short'], wk['authors'], wk['year'], wk['reference'], wk.get('doi', ''), 'added', wk['key'], ''))
+fid_of = {(f['country_iso3'], f['name']): int(f['id']) for f in formations_all}
+src_of = {int(f['id']): f['source'] for f in formations_all}
+added_links = []
+country = None
+for l in open(os.path.join(here, 'formations_added.txt'), encoding='utf-8'):
+    l = l.rstrip('\n')
+    if not l.strip() or l.startswith('#'):
+        continue
+    if l.startswith('@'):
+        country = l[1:4]
+        continue
+    p = l.split('|')
+    fi = fid_of[(country, p[0])]
+    for r in [r for r in p[9].split(';') if r]:
+        added_links.append((fi, key_id[r]))
+
 w('bibliography.csv', ['id', 'short_citation', 'authors', 'pub_year', 'reference', 'doi', 'list', 'source', 'source_page'],
-  [(b['id'], b['short'], b['authors'], b['year'], b['full'], DOI.get(b['full']) or DOI.get(b['orig'], ''), b['list'], 'Sharland2001', b['page']) for b in uniq])
+  [(b['id'], b['short'], b['authors'], b['year'], b['full'], DOI.get(b['full']) or DOI.get(b['orig'], ''), b['list'], 'Sharland2001', b['page']) for b in uniq] + extra)
 w('formation_citations.csv', ['id', 'formation_id', 'bibliography_id', 'source', 'source_page', 'basis'],
   [(i, f, r, 'Sharland2001', p, 'Unit named in the same sentence as the citation')
-   for i, ((f, r), p) in enumerate(sorted(links.items()), 1)])
+   for i, ((f, r), p) in enumerate(sorted(links.items()), 1)] +
+  [(len(links) + i, f, r, src_of[f], '', 'Unit described in this work') for i, (f, r) in enumerate(added_links, 1)])
 
 cited = len({r for f, r in links})
 print(f"bibliography {len(uniq)} ({sum(b['list']=='cited' for b in uniq)} cited list, {sum(b['list']=='other relevant' for b in uniq)} other)",

@@ -1,0 +1,19 @@
+# Units added beyond Sharland et al. (2001): the Saudi Red Sea coast.
+# Appended after the units of formations_src.txt, so the ids of those units do not change.
+# Ages in Ma on the chart's Gradstein & Ogg (1996) scale. Stage ages from the works cited (mainly Hughes and Johnson, 2005)
+# were placed by stage position, as the Middle East Geologic Lexicon places them on the Al-Husseini (2008) scale,
+# then moved to the chart scale stage by stage. Radiometric ages (Jizan Group) are used as published.
+# Where Sharland et al. (2001) tie a unit to an MFS (Ng20 in the Wadi Waqb Member, Ng30 in the Kial), the ages honour that tie.
+# Columns: name | rank | base_ma | top_ma | lith1 | lith2 | region | members (;) | source | references (;) | mfs (code=status;) | basis
+# Regions: NW Red Sea (Midyan to Al Wajh and Yanbu), SW Red Sea (Jizan and the Tihama), Red Sea coast (both)
+
+@SAU Saudi Arabia
+Adaffa Formation|Formation|101.2|76.0|SST|SH|NW Red Sea||Hughes1999|HughesJohnson2005;Hughes1999||Albian to Campanian; sandstone and grey-green shale with a basal conglomerate, faulted against basement and unconformably under younger rift units in the Midyan
+Tayran Group|Group|25.5|21.5|CGL|LST|NW Red Sea|Al Wajh Formation;Yanbu Formation;Musayr Formation|HughesJohnson2005|HughesJohnson2005;Hughes1999||Latest Oligocene to earliest Miocene; conglomerate, sandstone, shallow-marine carbonate and anhydrite resting on basement; not in the Jizan basin
+Burqan Formation|Formation|21.5|18.5|SST|SH|Red Sea coast|Nutaysh Member;Subayti Member|HughesJohnson2005|HughesJohnson2005;Hughes1999;Fedorik2023||Early Miocene; turbidite sandstones and conglomerates (Nutaysh Member) and calcareous mudstones (Subayti Member); over the Jizan Group in the south
+Jabal Kibrit Formation|Formation|18.5|15.4|LST|MRL|NW Red Sea|Wadi Waqb Member|HughesJohnson2005|HughesJohnson2005;Hughes1999;HughesFilatoff1995|Ng20=present|Burdigalian to Langhian; sandy limestone, calcarenite, marl and sandstone, unconformable on the Burqan
+Kial Formation|Formation|15.4|10.8|SH|ANH|Red Sea coast|Sabya Member|HughesJohnson2005|HughesJohnson2005;HughesFilatoff1995|Ng30=uncertain|Langhian to earliest Tortonian; claystone and anhydrite with sandstone and carbonate; the Sabya Member is in the Jizan area
+Mansiyah Formation|Formation|10.8|9.2|HAL|ANH|Red Sea coast||HughesJohnson2005|HughesJohnson2005||Early Tortonian; halite with gypsum and anhydrite; type well north of Jizan
+Ghawwas Formation|Formation|9.2|6.2|SST|CGL|Red Sea coast||HughesJohnson2005|HughesJohnson2005||Tortonian to Messinian; conglomerate and sandstone with minor claystone and carbonate; type well in the southern Saudi Red Sea
+Lisan Group|Group|4.4|0.0|SST|LST|NW Red Sea|Ifal Formation;Badr Formation|HughesJohnson2005|HughesJohnson2005;Hughes1999||Pliocene to Recent; Ifal clastics and Badr carbonates, unconformable on the Ghawwas
+Jizan Group|Group|30.0|21.0|VOL|SH|SW Red Sea|Baid Formation|Fedorik2023|Fedorik2023;Coleman1983;HughesJohnson2005||Late Oligocene to early Miocene (30 to 21 Ma, radiometric); bimodal basalt, tuffs and rhyolitic ignimbrites with lacustrine beds (Baid Formation) on the pre-rift succession
